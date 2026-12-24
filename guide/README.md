@@ -78,11 +78,10 @@ on manual dispatch):
 
 1. `npm ci`, `npm run build`, `npm run check` at the root;
 2. `npm ci`, `npm run build`, `npm run check` in `guide/`;
-3. force-pushes `guide/dist/` to the generated `gh-pages` branch;
-4. creates the repository Pages site if needed and points it at `gh-pages` /
-   `/` with custom domain `design.externa.li` through the GitHub API.
+3. force-pushes `guide/dist/` to the generated `gh-pages` branch.
 
-GitHub Pages repository settings (created or updated by the workflow):
+GitHub Pages repository settings (one-time repository-admin configuration; the
+workflow `GITHUB_TOKEN` cannot create or administer the Pages site):
 
 - **Source:** Deploy from a branch → `gh-pages` / `/ (root)`.
 - **Custom domain:** `design.externa.li` (already shipped via `guide/dist/CNAME`).

@@ -250,9 +250,11 @@ The workflow in [`.github/workflows/pages.yml`](../.github/workflows/pages.yml)
 runs on every push to `main` (and manual dispatch): Node 22, `npm ci`, root
 `npm run build` and `npm run check`, guide `npm ci`, `npm run build`, and
 `npm run check`, then force-pushes `guide/dist/` to the generated `gh-pages`
-branch. It creates the repository Pages site if absent and sets its source to
-`gh-pages` at `/` with custom domain `design.externa.li` through the GitHub
-API (permission `pages: write`). The tracked [`CNAME`](public/CNAME) contains
+branch. GitHub Pages repository settings are a one-time repository-admin
+configuration (the workflow `GITHUB_TOKEN` cannot create or administer the
+Pages site): **Source:** Deploy from a branch → `gh-pages` / `/ (root)`,
+**Custom domain:** `design.externa.li`, and **Enforce HTTPS** once DNS
+validation completes. The tracked [`CNAME`](public/CNAME) contains
 `design.externa.li`; [`guide/public/.nojekyll`](public/.nojekyll) keeps GitHub
 Pages from running Jekyll.
 
