@@ -1,0 +1,941 @@
+{
+  "checkedAt": "2026-12-24T13:55:02.706Z",
+  "url": "https://design.externa.li",
+  "commit": "568b709d6caadb8f18899e53d001569c4447cf35",
+  "designSystemVersion": "1.0.0",
+  "ok": true,
+  "summary": {
+    "guidePages": 61,
+    "examples": 23,
+    "staticFiles": 1,
+    "unknownRoutes": 1,
+    "totalRoutes": 86,
+    "assets": 14,
+    "redirects": 1,
+    "failed": 0
+  },
+  "homeChecks": {
+    "title": true,
+    "cspMeta": true,
+    "canonical": true,
+    "versionedThemeCss": true,
+    "noCdnScriptSrc": true,
+    "customDomain": true,
+    "noJekyll": true
+  },
+  "routes": [
+    {
+      "route": "/",
+      "category": "guide-page",
+      "kind": "home",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/principles/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/brand-and-voice/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/color/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/typography/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/spacing-layout/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/borders-surfaces/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/ascii-glyphs/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/motion/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/accessibility/",
+      "category": "guide-page",
+      "kind": "foundation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/app-shell/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/wordmark/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/footer/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/button/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/link/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/form-field/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/input/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/select/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/checkbox-radio/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/dropzone/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/table/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/card/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/badge/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/progress/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/file-preview/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/alert/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/modal/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/toast/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/empty-state/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/navigation/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/tabs/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/breadcrumb/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/pagination/",
+      "category": "guide-page",
+      "kind": "component",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/upload/",
+      "category": "guide-page",
+      "kind": "pattern",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/file-view/",
+      "category": "guide-page",
+      "kind": "pattern",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/gallery/",
+      "category": "guide-page",
+      "kind": "pattern",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/auth/",
+      "category": "guide-page",
+      "kind": "pattern",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/admin/",
+      "category": "guide-page",
+      "kind": "pattern",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/error-pages/",
+      "category": "guide-page",
+      "kind": "pattern",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/rules/must/",
+      "category": "guide-page",
+      "kind": "rule",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/rules/forbidden/",
+      "category": "guide-page",
+      "kind": "rule",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/rules/review-checklist/",
+      "category": "guide-page",
+      "kind": "rule",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/content/voice/",
+      "category": "guide-page",
+      "kind": "content",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/content/microcopy/",
+      "category": "guide-page",
+      "kind": "content",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/content/errors/",
+      "category": "guide-page",
+      "kind": "content",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/content/formats/",
+      "category": "guide-page",
+      "kind": "content",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/cdn/",
+      "category": "guide-page",
+      "kind": "resource",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/csp/",
+      "category": "guide-page",
+      "kind": "resource",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/deployment/",
+      "category": "guide-page",
+      "kind": "resource",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/integration-share/",
+      "category": "guide-page",
+      "kind": "resource",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/changelog/",
+      "category": "guide-page",
+      "kind": "changelog",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/foundations/",
+      "category": "guide-page",
+      "kind": "index",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/components/",
+      "category": "guide-page",
+      "kind": "index",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/patterns/",
+      "category": "guide-page",
+      "kind": "index",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/",
+      "category": "guide-page",
+      "kind": "index",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/rules/",
+      "category": "guide-page",
+      "kind": "index",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/content/",
+      "category": "guide-page",
+      "kind": "index",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/resources/tokens/",
+      "category": "guide-page",
+      "kind": "tokens",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/ai/",
+      "category": "guide-page",
+      "kind": "ai",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/about/",
+      "category": "guide-page",
+      "kind": "about",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/search/",
+      "category": "guide-page",
+      "kind": "search",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/app-shell/",
+      "category": "example",
+      "kind": "app-shell",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/wordmark/",
+      "category": "example",
+      "kind": "wordmark",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/footer/",
+      "category": "example",
+      "kind": "footer",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/button/",
+      "category": "example",
+      "kind": "button",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/link/",
+      "category": "example",
+      "kind": "link",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/form-field/",
+      "category": "example",
+      "kind": "form-field",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/input/",
+      "category": "example",
+      "kind": "input",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/select/",
+      "category": "example",
+      "kind": "select",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/checkbox-radio/",
+      "category": "example",
+      "kind": "checkbox-radio",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/dropzone/",
+      "category": "example",
+      "kind": "dropzone",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/table/",
+      "category": "example",
+      "kind": "table",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/card/",
+      "category": "example",
+      "kind": "card",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/badge/",
+      "category": "example",
+      "kind": "badge",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/progress/",
+      "category": "example",
+      "kind": "progress",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/file-preview/",
+      "category": "example",
+      "kind": "file-preview",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/alert/",
+      "category": "example",
+      "kind": "alert",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/modal/",
+      "category": "example",
+      "kind": "modal",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/toast/",
+      "category": "example",
+      "kind": "toast",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/empty-state/",
+      "category": "example",
+      "kind": "empty-state",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/navigation/",
+      "category": "example",
+      "kind": "navigation",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/tabs/",
+      "category": "example",
+      "kind": "tabs",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/breadcrumb/",
+      "category": "example",
+      "kind": "breadcrumb",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/examples/pagination/",
+      "category": "example",
+      "kind": "pagination",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/404.html",
+      "category": "static-file",
+      "kind": "404",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/definitely-missing-route/",
+      "category": "unknown-route",
+      "kind": "404",
+      "status": 404,
+      "expectedStatus": 404,
+      "ok": true,
+      "custom404": true,
+      "contentType": "text/html; charset=utf-8"
+    }
+  ],
+  "assets": [
+    {
+      "asset": "/CNAME",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/octet-stream",
+      "bodyCheck": true,
+      "detail": "design.externa.li"
+    },
+    {
+      "asset": "/.nojekyll",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/octet-stream",
+      "bodyCheck": true,
+      "detail": "bytes=0"
+    },
+    {
+      "asset": "/robots.txt",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/plain; charset=utf-8",
+      "bodyCheck": true,
+      "detail": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# AI Agents\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: FireCrawl\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: Google-Agent\nDisallow: /\n\nUser-agent: Google-GeminiNotebook\nUser-agent: Google-NotebookLM\nDisallow: /\n\nUser-agent: MistralAI-User\nDisallow: /\n\nUser-agent: Kimi-User\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: Retool\nDisallow: /\n\nUser-agent: Instapaper\nDisallow: /\n\nUser-agent: ChathiveCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: *\nAllow: /\nSitemap: https://design.externa.li/sitemap.xml"
+    },
+    {
+      "asset": "/sitemap.xml",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/xml",
+      "bodyCheck": true,
+      "detail": "bytes=4228"
+    },
+    {
+      "asset": "/search-index.json",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/json; charset=utf-8",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/styles/externali-guide.css",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/css; charset=utf-8",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/scripts/externali-guide.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/javascript; charset=utf-8",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/themes/ascii/v1.0.0/css/externali-ascii.min.css",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "text/css; charset=utf-8",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/javascript; charset=utf-8",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "application/javascript; charset=utf-8",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/themes/ascii/v1.0.0/fonts/ascii-mono.woff2",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "font/woff2",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/brand/externali-favicon.svg",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "image/svg+xml",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/brand/externali-apple-touch-icon.png",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bodyCheck": true,
+      "detail": null
+    },
+    {
+      "asset": "/brand/externali-og-ascii.png",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bodyCheck": true,
+      "detail": null
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/components/button",
+      "expectedStatus": 301,
+      "status": 301,
+      "location": "https://design.externa.li/components/button/",
+      "expectedLocation": "/components/button/",
+      "ok": true
+    }
+  ]
+}

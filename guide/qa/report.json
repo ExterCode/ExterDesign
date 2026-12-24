@@ -1,12 +1,12 @@
 {
   "schema": "design.externa.li/qa-report/v1",
-  "generatedAt": "2026-12-24T13:46:33.633Z",
+  "generatedAt": "2026-12-24T13:55:45.068Z",
   "site": "https://design.externa.li",
   "designSystemVersion": "1.0.0",
   "guideDesignSystemVersion": "1.0.0",
   "versionMatches": true,
-  "commit": "pending",
-  "sourceCommit": "pending",
+  "commit": "568b709d6caadb8f18899e53d001569c4447cf35",
+  "sourceCommit": "568b709d6caadb8f18899e53d001569c4447cf35",
   "evidenceCommit": null,
   "environment": {
     "node": "v26.13.1",
@@ -613,8 +613,8 @@
     "files": [
       {
         "path": "qa/build-log.txt",
-        "bytes": 5107,
-        "sha256": "2ab0ef3b33b796bfe6bc7bf7f38126e76e4b32b970528f41c744f5c1baddc948"
+        "bytes": 5104,
+        "sha256": "a3df5d39e4e7f7a541a1020a5aa143272f089ed0b0c364f889019ce338559ebc"
       },
       {
         "path": "qa/axe-report.json",
@@ -725,6 +725,11 @@
         "path": "qa/screenshots/tokens-320x568.png",
         "bytes": 19842,
         "sha256": "dc413f6908b0575386fd70d46f5731d9fae8ddd8be31a30d328a48bb767cc210"
+      },
+      {
+        "path": "qa/live-verification.json",
+        "bytes": 26719,
+        "sha256": "4bcf33be399dea2d3749e269a65e169f5b5f1a7eacacb0003f875e8c6bb1eb14"
       }
     ]
   },
@@ -736,8 +741,19 @@
     "Lighthouse performance is 98 on /resources/tokens/ mobile and 99 on /ai/ mobile; the other six runs score 100. All eight runs meet the >=95 performance threshold and score 100 for accessibility, best practices, and SEO."
   ],
   "deployment": {
-    "verified": false,
-    "status": "pending",
-    "note": "Live verification is recorded in qa/live-verification.json after the GitHub Pages workflow publishes."
+    "verified": true,
+    "url": "https://design.externa.li",
+    "checkedAt": "2026-12-24T13:55:02.706Z",
+    "evidence": "qa/live-verification.json",
+    "summary": {
+      "guidePages": 61,
+      "examples": 23,
+      "staticFiles": 1,
+      "unknownRoutes": 1,
+      "totalRoutes": 86,
+      "assets": 14,
+      "redirects": 1,
+      "failed": 0
+    }
   }
 }

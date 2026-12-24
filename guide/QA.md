@@ -18,7 +18,7 @@ summary_fr: Matrice de validation, commandes reproductibles et preuves QA pour d
 | --- | --- |
 | Site | <https://design.externa.li> |
 | Design-system version | `1.0.0` (`VERSION` and `guide/DESIGN_SYSTEM_VERSION` match) |
-| Verified implementation commit | Pending first commit; recorded in `qa/report.json` after the commit is created |
+| Verified implementation commit | `568b709d6caadb8f18899e53d001569c4447cf35` — workflow run [51598367370](https://github.com/ExterCode/ExterDesign/actions/runs/51598367370) deployed the same build as initial implementation commit `c3c5fe3fe0e7755e4e791b7be7aa897490ec2349` |
 | Guide output | Static Astro build in ignored `guide/dist/` (109 HTML files: 62 site pages including 404, 23 examples, 24 source views; 198 files total) |
 | Publication workflow | [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) pushes `guide/dist/` to `gh-pages` |
 | Hosting markers | [`guide/public/CNAME`](public/CNAME), [`guide/public/.nojekyll`](public/.nojekyll) |
@@ -30,6 +30,7 @@ summary_fr: Matrice de validation, commandes reproductibles et preuves QA pour d
 | Root build and check | PASS — `css: 33.7 KB source, 26.4 KB minified`; docs, CSS, examples, and tokens checks pass | `qa/build-log.txt` |
 | Guide build and output check | PASS — 62 pages built, 13,989 output checks pass | `qa/build-log.txt` |
 | Routes and status codes | PASS — 86 routes, 14 assets, 1 redirect, 0 failures | [`routes.txt`](qa/routes.txt), [`routes.json`](qa/routes.json) |
+| Live GitHub Pages verification | PASS — 86 routes, 14 assets, 1 redirect, 0 failures; HTTPS custom domain and custom 404 verified | [`live-verification.json`](qa/live-verification.json) |
 | Axe accessibility audit | PASS — 85 pages, 0 serious/critical violations, 0 total violation nodes | [`axe-report.json`](qa/axe-report.json) |
 | Keyboard-only audit | PASS — 15/15 representative templates, 0 focus-ring issues | [`keyboard-touch-report.json`](qa/keyboard-touch-report.json) |
 | Touch-target audit | PASS — 85/85 routes at 390×844 coarse pointer, 0 standalone targets below 44×44px | [`keyboard-touch-report.json`](qa/keyboard-touch-report.json) |
@@ -39,9 +40,9 @@ summary_fr: Matrice de validation, commandes reproductibles et preuves QA pour d
 | Visual/monochrome screenshots | PASS — 8 screenshots at 1440×900, 390×844, 320×568, print, and 200% zoom; 0 non-gray pixels | [`screenshots/`](qa/screenshots/) |
 | Design-system budgets | PASS — guide CSS 42.7 KB / 60 KB; guide JS 5.3 KB gzip / 20 KB | `qa/build-log.txt` |
 
-All checks are green for the local static build. `qa/report.json` is the
-machine-readable aggregate of the evidence files, and `qa/build-log.txt` records
-the final build commands and versions.
+All checks are green for the local static build and the live GitHub Pages
+deployment. `qa/report.json` is the machine-readable aggregate of the evidence
+files, and `qa/build-log.txt` records the final build commands and versions.
 
 ## Build and content verification
 
@@ -70,7 +71,7 @@ Observed results from the final run:
 - Guide output check: `ok: 61 pages, 23 examples, 8334 internal links, 66
   external links, 62 HTML pages, 13989 checks`.
 - Budget check: `guide CSS 42.7 KB / 60 KB, guide JS 5.3 KB gzip / 20 KB`.
-- Root check reports `ok: 178 files checked`; it verifies frontmatter, token
+- Root check reports `ok: 179 files checked`; it verifies frontmatter, token
   references, forbidden values, `ext-*`/`--ext-*` naming, example markup, and
   relative documentation links. The guide output check verifies routes,
   canonical URLs, OG/Twitter metadata, CSP meta, SRI hashes against
@@ -258,11 +259,21 @@ validation completes. The tracked [`CNAME`](public/CNAME) contains
 `design.externa.li`; [`guide/public/.nojekyll`](public/.nojekyll) keeps GitHub
 Pages from running Jekyll.
 
-Live verification after deployment is recorded in `qa/live-verification.json`
-and summarized here once the workflow has completed. Live checks cover HTTPS,
-custom-domain home rendering, all 61 guide routes, all 23 examples, the custom
-404 status, redirect behavior, hosting/asset URLs, robots, sitemap, and search
-index.
+Pages was enabled once by the repository admin with source `gh-pages` at `/`
+and custom domain `design.externa.li`; the successful workflow run
+[51598367370](https://github.com/ExterCode/ExterDesign/actions/runs/51598367370)
+published `guide/dist/` for commit
+`568b709d6caadb8f18899e53d001569c4447cf35`. Live verification in
+[`qa/live-verification.json`](qa/live-verification.json) passed at
+`2026-12-24T13:55:02.706Z`: 61 guide pages, 23 examples, `/404.html`,
+`/definitely-missing-route/` (HTTP `404` custom page with `noindex`), 14 assets
+(`/CNAME`, `/.nojekyll`, `robots.txt`, `sitemap.xml`, search index, guide
+CSS/JS, versioned theme CSS/JS/font, brand icons/OG image), and
+`/components/button` → `/components/button/` (`301`), with `0` failures. Home
+checks confirmed the title, CSP meta, canonical URL, versioned theme CSS, no
+`cdn.externa.li` in the document, custom-domain CNAME, and `.nojekyll`. The
+follow-up QA-evidence commit only updates `guide/QA.md` and `guide/qa/` and
+produces the same static output.
 
 ## Commands run
 
@@ -292,6 +303,7 @@ node "$env:TEMP\opencode\interactions.cjs"    # tabs/modal/toast -> guide/qa/int
 node "$env:TEMP\opencode\smoke2.cjs"          # smoke + screenshots -> guide/qa/smoke-report.json
 node "$env:TEMP\opencode\routes-check.cjs"    # routes/status -> guide/qa/routes.json, routes.txt
 powershell -NoProfile -ExecutionPolicy Bypass -File "$env:TEMP\opencode\run-lighthouse.ps1"
+node "$env:TEMP\opencode\live-verify.cjs" 568b709d6caadb8f18899e53d001569c4447cf35
 ```
 
 The harnesses are not runtime dependencies and are not part of the published
@@ -332,6 +344,8 @@ tokens, or routes change.
 - [`qa/interactions-report.json`](qa/interactions-report.json)
 - [`qa/smoke-report.json`](qa/smoke-report.json)
 - [`qa/routes.json`](qa/routes.json) and [`qa/routes.txt`](qa/routes.txt)
+- [`qa/live-verification.json`](qa/live-verification.json) — live GitHub Pages
+  route, asset, redirect, CNAME, CSP, and custom-404 verification
 - [`qa/lighthouse/`](qa/lighthouse/) — 8 Lighthouse JSON reports
 - [`qa/screenshots/`](qa/screenshots/) — 8 strictly monochrome PNG captures
 - [`guide-site/ACCEPTANCE.md`](../guide-site/ACCEPTANCE.md),
