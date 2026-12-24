@@ -1,0 +1,21 @@
+{
+  "name": "@externali/guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static documentation site for the externali ascii design system, published to design.externa.li on GitHub Pages.",
+  "scripts": {
+    "generate": "node scripts/generate-content.mjs",
+    "dev": "node scripts/generate-content.mjs && astro dev",
+    "build": "node scripts/generate-content.mjs && astro build",
+    "preview": "node scripts/preview.mjs",
+    "check": "node scripts/check-pages-output.mjs"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "devDependencies": {
+    "astro": "^7.5.3",
+    "markdown-it": "^15.2.1"
+  }
+}

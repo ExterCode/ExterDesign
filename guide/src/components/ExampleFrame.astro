@@ -1,0 +1,33 @@
+---
+interface Props {
+  page: any;
+}
+
+const { page } = Astro.props;
+---
+
+<section class="ext-guide-section ext-guide-example" aria-labelledby="live-example">
+  <h2 id="live-example">
+    Live example<a class="ext-guide-anchor" href="#live-example" aria-hidden="true" tabindex="-1">#</a>
+  </h2>
+  <div class="ext-guide-example__meta">
+    <a class="ext-link" href={page.example.url} target="_blank" rel="noopener">
+      Open isolated example <span class="ext-sr-only">(opens in a new tab)</span>
+      <span aria-hidden="true">-&gt;</span>
+    </a>
+    <a class="ext-link ext-link--quiet" href={page.example.sourceUrl}>
+      View source HTML
+    </a>
+  </div>
+  <iframe
+    class="ext-guide-example__frame"
+    src={page.example.url}
+    title={`Live example: ${page.title}`}
+    height="480"
+    loading="lazy"
+  ></iframe>
+  <p class="ext-guide-example__note">
+    Isolated page loading only the versioned design-system CSS and the example
+    assets. It runs no guide layout code.
+  </p>
+</section>

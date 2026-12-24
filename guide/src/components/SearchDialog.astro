@@ -1,0 +1,75 @@
+<dialog
+  id="ext-guide-search"
+  class="ext-modal ext-guide-search"
+  aria-labelledby="ext-guide-search-title"
+>
+  <div class="ext-guide-search__head">
+    <h2 class="ext-modal__title" id="ext-guide-search-title">Search the guide</h2>
+    <button
+      class="ext-button ext-button--ghost ext-button--icon"
+      type="button"
+      data-ext-guide-search-close
+      aria-label="Close search"
+    >
+      <span aria-hidden="true">[x]</span>
+    </button>
+  </div>
+  <form
+    class="ext-guide-search__form"
+    role="search"
+    action="/search/"
+    method="get"
+    data-ext-guide-search-form
+  >
+    <label class="ext-sr-only" for="ext-guide-search-input">
+      Search titles, headings, and body text
+    </label>
+    <div class="ext-input-group">
+      <input
+        class="ext-input ext-guide-search__input"
+        id="ext-guide-search-input"
+        name="q"
+        type="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="tokens, button, CSP..."
+        role="combobox"
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="ext-guide-search-results"
+        data-ext-guide-search-input
+      />
+      <button class="ext-button ext-guide-search__submit" type="submit">[ open ]</button>
+    </div>
+  </form>
+  <p
+    class="ext-guide-search__status"
+    role="status"
+    aria-live="polite"
+    data-ext-guide-search-status
+  >
+    Loading search index...
+  </p>
+  <div
+    class="ext-guide-search__results"
+    id="ext-guide-search-results"
+    role="listbox"
+    aria-label="Search results"
+    data-ext-guide-search-results
+  ></div>
+  <div class="ext-guide-search__empty" data-ext-guide-search-empty hidden>
+    <p class="ext-guide-search__empty-title">
+      <span aria-hidden="true">[!]</span> NO RESULTS
+    </p>
+    <p class="ext-guide-search__empty-text" data-ext-guide-search-empty-text>
+      No page matches your query.
+    </p>
+    <button class="ext-button" type="button" data-ext-guide-search-clear>
+      [ clear search ]
+    </button>
+  </div>
+  <p class="ext-guide-search__hint">
+    Press <kbd>/</kbd> to open, arrow keys to move, Enter to open a result,
+    Escape to close.
+  </p>
+</dialog>

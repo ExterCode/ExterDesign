@@ -1,0 +1,37 @@
+---
+interface Props {
+  prev?: { title: string; href: string } | null;
+  next?: { title: string; href: string } | null;
+}
+
+const { prev = null, next = null } = Astro.props;
+---
+
+{
+  (prev || next) && (
+    <nav class="ext-guide-pager" aria-label="Previous and next pages">
+      {prev ? (
+        <a class="ext-guide-pager__link ext-guide-pager__link--prev" href={prev.href} rel="prev">
+          <span class="ext-guide-pager__dir" aria-hidden="true">&lt;-</span>
+          <span class="ext-guide-pager__label">
+            <span class="ext-guide-pager__kicker">Previous</span>
+            <span class="ext-guide-pager__title">{prev.title}</span>
+          </span>
+        </a>
+      ) : (
+        <span class="ext-guide-pager__spacer" />
+      )}
+      {next ? (
+        <a class="ext-guide-pager__link ext-guide-pager__link--next" href={next.href} rel="next">
+          <span class="ext-guide-pager__label">
+            <span class="ext-guide-pager__kicker">Next</span>
+            <span class="ext-guide-pager__title">{next.title}</span>
+          </span>
+          <span class="ext-guide-pager__dir" aria-hidden="true">-&gt;</span>
+        </a>
+      ) : (
+        <span class="ext-guide-pager__spacer" />
+      )}
+    </nav>
+  )
+}

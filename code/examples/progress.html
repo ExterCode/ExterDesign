@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="../../assets/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Progress — externali ascii</title>
+    <link rel="stylesheet" href="../src/css/externali-ascii.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / PROGRESS</p>
+        <h1 class="ex__title">Progress</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="determinate-title">
+        <h2 id="determinate-title">DETERMINATE</h2>
+        <div class="ex__stack">
+          <div class="ext-progress">
+            <div class="ext-progress__head">
+              <span class="ext-progress__label">UPLOADING</span>
+              <span class="ext-progress__value">42%</span>
+            </div>
+            <progress class="ext-progress__bar" value="42" max="100">
+              42%
+            </progress>
+            <pre class="ext-progress__ascii" aria-hidden="true">[####------] 42%</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="complete-title">
+        <h2 id="complete-title">COMPLETE</h2>
+        <div class="ex__stack">
+          <div class="ext-progress">
+            <div class="ext-progress__head">
+              <span class="ext-progress__label">UPLOADING</span>
+              <span class="ext-progress__value">100%</span>
+            </div>
+            <progress class="ext-progress__bar" value="100" max="100">
+              100%
+            </progress>
+            <pre class="ext-progress__ascii" aria-hidden="true">[##########] 100%</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="indeterminate-title">
+        <h2 id="indeterminate-title">INDETERMINATE</h2>
+        <div class="ex__stack">
+          <div class="ext-progress">
+            <div class="ext-progress__head">
+              <span class="ext-progress__label">PREPARING...</span>
+            </div>
+            <progress class="ext-progress__bar">Preparing</progress>
+            <pre class="ext-progress__ascii" aria-hidden="true">[----------] ...</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="quota-title">
+        <h2 id="quota-title">QUOTA</h2>
+        <div class="ex__stack">
+          <div class="ext-progress">
+            <div class="ext-progress__head">
+              <span class="ext-progress__label">STORAGE USED</span>
+              <span class="ext-progress__value">9.4 GB of 10 GB</span>
+            </div>
+            <progress class="ext-progress__bar" value="94" max="100">
+              94%
+            </progress>
+            <pre class="ext-progress__ascii" aria-hidden="true">[#########-] 94%</pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="../src/js/externali-ascii-cursor.js"></script>
+    <script type="module" src="example.js"></script>
+  </body>
+</html>

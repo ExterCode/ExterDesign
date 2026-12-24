@@ -1,0 +1,20 @@
+{
+  "name": "@externali/ascii",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable ASCII design system for externa.li services.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "node scripts/serve.mjs",
+    "examples": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "lightningcss": "^1.29.0"
+  }
+}

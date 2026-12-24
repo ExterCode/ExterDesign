@@ -1,0 +1,49 @@
+---
+import { site } from "../lib/site";
+
+interface Props {
+  currentRoute?: string;
+  showMenu?: boolean;
+}
+
+const { currentRoute = "", showMenu = false } = Astro.props;
+---
+
+<header class="ext-header ext-guide-header">
+  <a class="ext-brand ext-guide-brand" href="/">
+    <span class="ext-brand__mark">externa.li</span><span class="ext-guide-brand__suffix">/design</span>
+  </a>
+  <div class="ext-guide-header__actions">
+    <a
+      class="ext-guide-header__action ext-guide-search-trigger"
+      href="/search/"
+      data-ext-guide-search-open
+      aria-haspopup="dialog"
+      aria-label="Search the guide"
+    >
+      <span class="ext-guide-search-trigger__full" aria-hidden="true">[ search ]</span>
+      <span class="ext-guide-search-trigger__short" aria-hidden="true">[ / ]</span>
+    </a>
+    <a
+      class="ext-badge ext-badge--status ext-guide-version"
+      href="/resources/changelog/"
+    >
+      v{site.version}<span class="ext-sr-only"> — design system version, changelog</span>
+    </a>
+    {
+      showMenu && (
+        <button
+          class="ext-button ext-button--ghost ext-guide-menu-button"
+          type="button"
+          data-ext-guide-menu-open
+          aria-haspopup="dialog"
+          aria-controls="ext-guide-menu"
+          hidden
+        >
+          <span aria-hidden="true">[=]</span> menu
+        </button>
+      )
+    }
+  </div>
+  <span class="ext-sr-only" data-ext-guide-current-route>{currentRoute}</span>
+</header>

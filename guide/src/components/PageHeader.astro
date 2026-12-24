@@ -1,0 +1,86 @@
+---
+interface Props {
+  page: any;
+}
+
+const { page } = Astro.props;
+const showBreadcrumb =
+  page.sectionKey === "components" || page.sectionKey === "patterns";
+const summaryEn =
+  page.summaryEn && page.summaryEn !== page.summaryFr ? page.summaryEn : "";
+const summaryFr = page.summaryFr || "";
+const deprecated = page.status === "deprecated";
+const draft = page.status === "draft";
+---
+
+<header class="ext-guide-pagehead">
+  {
+    showBreadcrumb && (
+      <nav class="ext-breadcrumb" aria-label="Breadcrumb">
+        <ol class="ext-breadcrumb__list">
+          <li class="ext-breadcrumb__item">
+            <a class="ext-link ext-link--quiet" href="/">Overview</a>
+            <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+          </li>
+          <li class="ext-breadcrumb__item">
+            <a class="ext-link ext-link--quiet" href={`/${page.sectionKey}/`}>
+              {page.sectionTitle}
+            </a>
+            <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+          </li>
+          <li class="ext-breadcrumb__item">
+            <span aria-current="page">{page.title}</span>
+          </li>
+        </ol>
+      </nav>
+    )
+  }
+  <p class="ext-guide-eyebrow">{page.eyebrow}</p>
+  <h1 class="ext-guide-title">{page.title}</h1>
+  <p class="ext-guide-meta">
+    {
+      deprecated ? (
+        <span class="ext-badge ext-badge--warning">
+          <span aria-hidden="true">[!]</span> DEPRECATED
+        </span>
+      ) : (
+        <span class:list={["ext-badge", draft ? "ext-badge--warning" : "ext-badge--status"]}>
+          <span aria-hidden="true">{draft ? "[!]" : "[ok]"}</span>
+          {page.statusLabel}
+        </span>
+      )
+    }
+    <a
+      class="ext-badge ext-guide-meta__version"
+      href="/resources/changelog/"
+    >
+      {page.kind === "component" ? `since v${page.version}` : `v${page.version}`}{" "}
+      <span class="ext-sr-only">— version history</span>
+    </a>
+    {
+      page.sourceUrl && (
+        <a class="ext-link ext-link--quiet ext-guide-meta__source" href={page.sourceUrl}>
+          View source
+        </a>
+      )
+    }
+  </p>
+  {
+    summaryEn ? (
+      <>
+        <p class="ext-guide-lede">{summaryEn}</p>
+        {summaryFr && (
+          <p class="ext-guide-fr" lang="fr">
+            {summaryFr}
+          </p>
+        )}
+      </>
+    ) : (
+      summaryFr && (
+        <p class="ext-guide-lede" lang="fr">
+          {summaryFr}
+        </p>
+      )
+    )
+  }
+</header>

@@ -1,0 +1,37 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../lib/site";
+
+const title = "404 — externali ascii";
+---
+
+<BaseLayout
+  title={title}
+  description={site.notFound.summaryEn}
+  variant="plain"
+  noindex={true}
+>
+  <section class="ext-guide-notfound" aria-labelledby="notfound-title">
+    <p class="ext-guide-eyebrow">EXTERNALI ASCII / ERROR</p>
+    <div
+      class="ext-wordmark ext-wordmark--stacked ext-guide-wordmark-stacked ext-guide-notfound__wordmark"
+      aria-hidden="true"
+    >
+      <span class="ext-wordmark__art">{site.notFound.wordmark}</span>
+    </div>
+    <h1 class="ext-guide-title" id="notfound-title">404 / NOT FOUND</h1>
+    <p class="ext-guide-lede">{site.notFound.summaryEn}</p>
+    <p class="ext-guide-fr" lang="fr">{site.notFound.summaryFr}</p>
+    <p class="ext-guide-notfound__actions">
+      <a class="ext-button ext-button--primary" href="/">[ return home ]</a>
+      <a class="ext-button" href="/search/">[ search the guide ]</a>
+    </p>
+    <nav class="ext-guide-notfound__nav" aria-label="Main sections">
+      <a class="ext-link" href="/foundations/">Foundations</a>
+      <a class="ext-link" href="/components/">Components</a>
+      <a class="ext-link" href="/patterns/">Patterns</a>
+      <a class="ext-link" href="/ai/">AI usage</a>
+      <a class="ext-link" href="/about/">About</a>
+    </nav>
+  </section>
+</BaseLayout>

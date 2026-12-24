@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://assets.externa.li/themes/ascii/v1.0.0/tokens.schema.json",
+  "title": "externali ascii design tokens",
+  "type": "object",
+  "required": ["name", "version", "tokens"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "description": { "type": "string" },
+    "tokens": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^--ext-[a-z0-9-]+$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["value", "type", "group", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "value": { "type": ["string", "number"] },
+          "type": {
+            "enum": [
+              "color",
+              "dimension",
+              "fontFamily",
+              "number",
+              "duration",
+              "cubicBezier"
+            ]
+          },
+          "group": {
+            "enum": [
+              "color",
+              "typography",
+              "space",
+              "layout",
+              "border",
+              "motion",
+              "z",
+              "effect"
+            ]
+          },
+          "description": { "type": "string", "minLength": 1 },
+          "deprecated": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

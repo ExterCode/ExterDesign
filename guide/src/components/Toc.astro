@@ -1,0 +1,37 @@
+---
+interface Props {
+  items: Array<{ level: number; text: string; id: string }>;
+  variant?: "aside" | "mobile";
+}
+
+const { items, variant = "aside" } = Astro.props;
+---
+
+<ul
+  class:list={[
+    "ext-guide-toc__list",
+    variant === "mobile" && "ext-guide-toc__list--mobile",
+  ]}
+>
+  {
+    items.map((item) => (
+      <li
+        class:list={[
+          "ext-guide-toc__item",
+          item.level === 3 && "ext-guide-toc__item--nested",
+        ]}
+      >
+        <a
+          class:list={[
+            "ext-guide-toc__link",
+            item.level === 3 && "ext-guide-toc__link--nested",
+          ]}
+          href={`#${item.id}`}
+          data-ext-guide-toc-link
+        >
+          {item.text}
+        </a>
+      </li>
+    ))
+  }
+</ul>

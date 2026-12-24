@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="../../assets/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Pagination — externali ascii</title>
+    <link rel="stylesheet" href="../src/css/externali-ascii.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / PAGINATION</p>
+        <h1 class="ex__title">Pagination</h1>
+        <p class="ex__note">
+          Previous and next carry words as well as arrows. The current page is
+          text with aria-current="page".
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="middle-title">
+        <h2 id="middle-title">MIDDLE PAGE</h2>
+        <nav class="ext-pagination" aria-label="Pagination">
+          <a class="ext-pagination__link" href="#middle-title" rel="prev">
+            <span aria-hidden="true">&lt;</span> prev
+          </a>
+          <a class="ext-pagination__link" href="#middle-title">1</a>
+          <span class="ext-pagination__current" aria-current="page">[ 2 ]</span>
+          <a class="ext-pagination__link" href="#middle-title">3</a>
+          <span class="ext-pagination__gap" aria-hidden="true">...</span>
+          <a class="ext-pagination__link" href="#middle-title">9</a>
+          <a class="ext-pagination__link" href="#middle-title" rel="next">
+            next <span aria-hidden="true">&gt;</span>
+          </a>
+        </nav>
+      </section>
+
+      <section class="ex__section" aria-labelledby="edge-title">
+        <h2 id="edge-title">FIRST PAGE</h2>
+        <nav class="ext-pagination" aria-label="Pagination first page example">
+          <span class="ext-pagination__current" aria-current="page">[ 1 ]</span>
+          <a class="ext-pagination__link" href="#edge-title">2</a>
+          <a class="ext-pagination__link" href="#edge-title">3</a>
+          <span class="ext-pagination__gap" aria-hidden="true">...</span>
+          <a class="ext-pagination__link" href="#edge-title">9</a>
+          <a class="ext-pagination__link" href="#edge-title" rel="next">
+            next <span aria-hidden="true">&gt;</span>
+          </a>
+        </nav>
+      </section>
+    </main>
+
+    <script type="module" src="../src/js/externali-ascii-cursor.js"></script>
+    <script type="module" src="example.js"></script>
+  </body>
+</html>

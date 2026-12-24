@@ -1,0 +1,182 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../lib/site";
+
+const homePage = site.pages.find((page: any) => page.route === "/");
+const home = site.home;
+const title = "externali ascii — design system";
+const canonical = `${site.site}/`;
+---
+
+<BaseLayout
+  title={title}
+  description={homePage.description}
+  canonical={canonical}
+  route="/"
+  variant="home"
+>
+  <article class="ext-guide-home">
+    <header class="ext-guide-hero">
+      <p class="ext-guide-eyebrow">{homePage.eyebrow}</p>
+      <h1 class="ext-guide-hero__title" id="home-title">
+        <span class="ext-sr-only">externali ascii — design system</span>
+        <span class="ext-wordmark ext-guide-wordmark-wide" aria-hidden="true">
+          <span class="ext-wordmark__art">{home.wordmark}</span>
+        </span>
+        <span
+          class="ext-wordmark ext-wordmark--stacked ext-guide-wordmark-stacked"
+          aria-hidden="true"
+        >
+          <span class="ext-wordmark__art">{home.wordmarkStacked}</span>
+        </span>
+      </h1>
+      <p class="ext-guide-hero__mission">{home.mission}</p>
+      <p class="ext-guide-fr" lang="fr">{homePage.summaryFr}</p>
+      <p class="ext-guide-hero__actions">
+        <a class="ext-button ext-button--primary" href="/foundations/">[ start reading ]</a>
+        <a class="ext-button" href="#quick-start">[ quick start ]</a>
+        <a class="ext-button ext-button--ghost" href="/ai/">[ use with an AI agent ]</a>
+      </p>
+      <p class="ext-guide-hero__meta">
+        <span class="ext-badge ext-badge--status">
+          <span aria-hidden="true">[ok]</span> v{site.version} / stable
+        </span>
+        <a class="ext-link ext-guide-hero__link" href="/resources/changelog/">Changelog</a>
+        <a class="ext-link ext-guide-hero__link" href="/resources/cdn/">CDN</a>
+        <a class="ext-link ext-guide-hero__link" href="/resources/csp/">CSP and SRI</a>
+        <a class="ext-link ext-guide-hero__link" href={site.repoUrl} rel="noreferrer">
+          GitHub source
+        </a>
+      </p>
+    </header>
+
+    <section class="ext-guide-section" aria-labelledby="quick-start">
+      <h2 id="quick-start">
+        Quick start<a
+          class="ext-guide-anchor"
+          href="#quick-start"
+          aria-hidden="true"
+          tabindex="-1">#</a>
+      </h2>
+      <div class="ext-guide-prose">
+        <ol class="ext-guide-steps">
+          <li>
+            <strong>Install or vendor the built assets.</strong> Publish
+            <code>code/dist/</code> under the versioned theme path on
+            <code>assets.externa.li</code>, or copy it next to your app.
+          </li>
+          <li>
+            <strong>Set the theme on the root element.</strong>
+            <code>&lt;html lang="en" data-ext-theme="ascii"&gt;</code> selects the
+            tokens and the monochrome base styles.
+          </li>
+          <li>
+            <strong>Link the versioned stylesheet with SRI.</strong> The hash comes
+            from <code>manifest.json</code>; no other stylesheet is required.
+          </li>
+          <li>
+            <strong>Add the cursor and backdrop modules when appropriate.</strong>
+            Both are optional enhancements; the page stays readable without
+            JavaScript.
+          </li>
+        </ol>
+        <div class="ext-guide-quickstart-code" set:html={home.quickStartHtml} />
+        <details class="ext-guide-details">
+          <summary class="ext-guide-details__summary">Build and check from source</summary>
+          <div class="ext-guide-details__body" set:html={home.localBuildHtml} />
+        </details>
+      </div>
+    </section>
+
+    <section class="ext-guide-section" aria-labelledby="explore">
+      <h2 id="explore">
+        Explore the system<a
+          class="ext-guide-anchor"
+          href="#explore"
+          aria-hidden="true"
+          tabindex="-1">#</a>
+      </h2>
+      <div class="ext-guide-prose">
+        <div class="ext-guide-home-grid">
+          {
+            home.cards.map((card: any) => (
+              <article class="ext-panel ext-guide-home-card">
+                <p class="ext-guide-home-card__glyph" aria-hidden="true">
+                  {card.glyph}
+                </p>
+                <div class="ext-guide-home-card__body">
+                  <p class="ext-guide-card__meta">
+                    <span class="ext-badge">{card.count}</span>
+                  </p>
+                  <h3 class="ext-guide-home-card__title">
+                    <a href={card.href}>{card.title}</a>
+                  </h3>
+                  <p class="ext-guide-home-card__summary">{card.summary}</p>
+                  <p>
+                    <a class="ext-link" href={card.href}>
+                      Open {card.title} <span aria-hidden="true">-&gt;</span>
+                    </a>
+                  </p>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+        <dl class="ext-guide-stats">
+          <div class="ext-guide-stats__item">
+            <dt>Foundations</dt>
+            <dd>{site.counts.foundations}</dd>
+          </div>
+          <div class="ext-guide-stats__item">
+            <dt>Components</dt>
+            <dd>{site.counts.components}</dd>
+          </div>
+          <div class="ext-guide-stats__item">
+            <dt>Patterns</dt>
+            <dd>{site.counts.patterns}</dd>
+          </div>
+          <div class="ext-guide-stats__item">
+            <dt>Tokens</dt>
+            <dd>{site.counts.tokens}</dd>
+          </div>
+          <div class="ext-guide-stats__item">
+            <dt>Isolated examples</dt>
+            <dd>{site.counts.examples}</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="ext-guide-section" aria-labelledby="read-first">
+      <h2 id="read-first">
+        Read this first<a
+          class="ext-guide-anchor"
+          href="#read-first"
+          aria-hidden="true"
+          tabindex="-1">#</a>
+      </h2>
+      <div class="ext-guide-prose">
+        <p>
+          Working with an AI agent? Load the contract before touching code or copy,
+          and stop instead of inventing a missing token or component.
+        </p>
+        <ol class="ext-guide-readorder">
+          {
+            home.readOrder.map(([label, href]: [string, string]) => (
+              <li>
+                <a class="ext-link" href={href}>
+                  <code>{label}</code>
+                </a>
+              </li>
+            ))
+          }
+        </ol>
+        <p>
+          <a class="ext-button ext-button--primary" href="/ai/">
+            [ open the AI usage guide ]
+          </a>
+        </p>
+      </div>
+    </section>
+  </article>
+</BaseLayout>

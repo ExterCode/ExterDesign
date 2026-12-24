@@ -1,0 +1,18 @@
+# Dependencies
+/node_modules/
+/guide/node_modules/
+
+# Generated design-system outputs
+/code/dist/
+/manifest.json
+/tokens/tokens.css
+
+# Generated guide outputs and caches
+/guide/dist/
+/guide/.astro/
+/guide/.generated/
+
+# Local tooling
+.DS_Store
+Thumbs.db
+*.log

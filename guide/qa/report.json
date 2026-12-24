@@ -1,0 +1,743 @@
+{
+  "schema": "design.externa.li/qa-report/v1",
+  "generatedAt": "2026-12-24T13:46:33.633Z",
+  "site": "https://design.externa.li",
+  "designSystemVersion": "1.0.0",
+  "guideDesignSystemVersion": "1.0.0",
+  "versionMatches": true,
+  "commit": "pending",
+  "sourceCommit": "pending",
+  "evidenceCommit": null,
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "win32 10.0.26300",
+    "npm": "11.20.0",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "axe": "axe-core 4.14.1",
+    "lighthouse": "13.9.1",
+    "screenshots": "Microsoft Edge headless with --disable-lcd-text to avoid ClearType subpixel antialiasing"
+  },
+  "overall": {
+    "passed": true,
+    "failedChecks": []
+  },
+  "build": {
+    "pages": 61,
+    "examples": 23,
+    "searchEntries": 60,
+    "tokens": 79,
+    "htmlPages": 109,
+    "sitePages": 62,
+    "examplePages": 23,
+    "sourceViews": 24,
+    "outputFiles": 198,
+    "outputBytes": 3298348,
+    "budgets": {
+      "guideCssBytes": 43737,
+      "guideCssKb": 42.7,
+      "guideCssBudgetKb": 60,
+      "guideCssPassed": true,
+      "guideJsBytes": 20682,
+      "guideJsGzipBytes": 5423,
+      "guideJsGzipKb": 5.3,
+      "guideJsBudgetKb": 20,
+      "guideJsPassed": true
+    }
+  },
+  "checks": {
+    "axe": {
+      "passed": true,
+      "tool": "axe-core 4.14.1",
+      "auditedPages": 85,
+      "guidePages": 61,
+      "examples": 23,
+      "notFoundPage": 1,
+      "seriousCriticalViolations": 0,
+      "pagesWithSeriousCritical": 0,
+      "totalViolationNodes": 0,
+      "incompleteNodes": 573,
+      "cspViolations": 0,
+      "pageErrors": 0,
+      "evidence": "qa/axe-report.json"
+    },
+    "smoke": {
+      "passed": true,
+      "total": 46,
+      "passedCount": 46,
+      "failedCount": 0,
+      "consoleErrors": {
+        "unexpected": 0,
+        "expected404ResourceErrors": 1,
+        "cspErrors": 0
+      },
+      "cspViolationPages": 0,
+      "sameOriginRequestsOnly": true,
+      "evidence": "qa/smoke-report.json"
+    },
+    "interactions": {
+      "passed": true,
+      "total": 16,
+      "passedCount": 16,
+      "failedCount": 0,
+      "consoleErrors": 0,
+      "cspViolations": 0,
+      "coverage": [
+        "tabs keyboard/pointer",
+        "modal native dialog focus/cancel/Escape",
+        "toast polite status/close/stack/auto-dismiss"
+      ],
+      "evidence": "qa/interactions-report.json"
+    },
+    "keyboard": {
+      "passed": true,
+      "templatesPassed": 15,
+      "templatesFailed": 0,
+      "templates": [
+        {
+          "name": "home",
+          "route": "/",
+          "focusStops": 32,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "section-index",
+          "route": "/components/",
+          "focusStops": 103,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "foundation",
+          "route": "/foundations/color/",
+          "focusStops": 83,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "component",
+          "route": "/components/button/",
+          "focusStops": 98,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "pattern",
+          "route": "/patterns/upload/",
+          "focusStops": 89,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "rule",
+          "route": "/rules/must/",
+          "focusStops": 78,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "content",
+          "route": "/content/voice/",
+          "focusStops": 79,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "resource",
+          "route": "/resources/csp/",
+          "focusStops": 91,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "changelog",
+          "route": "/resources/changelog/",
+          "focusStops": 78,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "tokens",
+          "route": "/resources/tokens/",
+          "focusStops": 245,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "ai",
+          "route": "/ai/",
+          "focusStops": 100,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "about",
+          "route": "/about/",
+          "focusStops": 79,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "search-fallback",
+          "route": "/search/",
+          "focusStops": 134,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "not-found",
+          "route": "/definitely-missing-route/",
+          "focusStops": 17,
+          "cycleComplete": true,
+          "skipLinkFirst": true,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        },
+        {
+          "name": "example",
+          "route": "/examples/tabs/",
+          "focusStops": 2,
+          "cycleComplete": true,
+          "skipLinkFirst": false,
+          "skipLinkVisible": true,
+          "focusVisiblePass": true,
+          "ringIssues": 0,
+          "ok": true
+        }
+      ],
+      "evidence": "qa/keyboard-touch-report.json"
+    },
+    "touch": {
+      "passed": true,
+      "routesPassed": 85,
+      "routesFailed": 0,
+      "pointer": "coarse emulation at 390x844 CSS px",
+      "note": "Inline prose links follow the WCAG 2.5.8 inline-link exception; standalone controls must be at least 44x44 CSS px.",
+      "evidence": "qa/keyboard-touch-report.json"
+    },
+    "routes": {
+      "passed": true,
+      "guidePages": 61,
+      "examples": 23,
+      "staticFiles": 1,
+      "unknownRoutes": 1,
+      "totalRoutes": 86,
+      "assets": 14,
+      "redirects": 1,
+      "failed": 0,
+      "evidence": [
+        "qa/routes.json",
+        "qa/routes.txt"
+      ]
+    },
+    "lighthouse": {
+      "passed": true,
+      "threshold": {
+        "performance": ">=95",
+        "accessibility": "=100",
+        "bestPractices": ">=95",
+        "seo": "=100"
+      },
+      "reports": [
+        {
+          "route": "/ai/",
+          "page": "ai",
+          "mode": "desktop",
+          "file": "qa/lighthouse/ai-desktop.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:43:09.711Z",
+          "requestedUrl": "http://127.0.0.1:4330/ai/",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 364.449,
+            "lcpDisplay": "0.4 s",
+            "cls": 0,
+            "clsDisplay": "0",
+            "tbtMs": 0,
+            "tbtDisplay": "0 ms",
+            "fcpDisplay": "0.4 s",
+            "speedIndexDisplay": "0.4 s"
+          }
+        },
+        {
+          "route": "/ai/",
+          "page": "ai",
+          "mode": "mobile",
+          "file": "qa/lighthouse/ai-mobile.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:42:11.147Z",
+          "requestedUrl": "http://127.0.0.1:4330/ai/",
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 1506.4897730620037,
+            "lcpDisplay": "1.5 s",
+            "cls": 0,
+            "clsDisplay": "0",
+            "tbtMs": 109,
+            "tbtDisplay": "110 ms",
+            "fcpDisplay": "1.5 s",
+            "speedIndexDisplay": "1.5 s"
+          }
+        },
+        {
+          "route": "/components/button/",
+          "page": "button",
+          "mode": "desktop",
+          "file": "qa/lighthouse/button-desktop.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:42:41.788Z",
+          "requestedUrl": "http://127.0.0.1:4330/components/button/",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 404.2074,
+            "lcpDisplay": "0.4 s",
+            "cls": 0.00012598132653827,
+            "clsDisplay": "0",
+            "tbtMs": 0,
+            "tbtDisplay": "0 ms",
+            "fcpDisplay": "0.4 s",
+            "speedIndexDisplay": "0.4 s"
+          }
+        },
+        {
+          "route": "/components/button/",
+          "page": "button",
+          "mode": "mobile",
+          "file": "qa/lighthouse/button-mobile.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:41:38.866Z",
+          "requestedUrl": "http://127.0.0.1:4330/components/button/",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 1507.5709586047453,
+            "lcpDisplay": "1.5 s",
+            "cls": 0.0000202775184515161,
+            "clsDisplay": "0",
+            "tbtMs": 19,
+            "tbtDisplay": "20 ms",
+            "fcpDisplay": "1.5 s",
+            "speedIndexDisplay": "1.5 s"
+          }
+        },
+        {
+          "route": "/",
+          "page": "home",
+          "mode": "desktop",
+          "file": "qa/lighthouse/home-desktop.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:42:27.351Z",
+          "requestedUrl": "http://127.0.0.1:4330/",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 367.7581,
+            "lcpDisplay": "0.4 s",
+            "cls": 0,
+            "clsDisplay": "0",
+            "tbtMs": 0,
+            "tbtDisplay": "0 ms",
+            "fcpDisplay": "0.4 s",
+            "speedIndexDisplay": "0.4 s"
+          }
+        },
+        {
+          "route": "/",
+          "page": "home",
+          "mode": "mobile",
+          "file": "qa/lighthouse/home-mobile.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:41:22.177Z",
+          "requestedUrl": "http://127.0.0.1:4330/",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 1506.2813,
+            "lcpDisplay": "1.5 s",
+            "cls": 0,
+            "clsDisplay": "0",
+            "tbtMs": 38,
+            "tbtDisplay": "40 ms",
+            "fcpDisplay": "1.5 s",
+            "speedIndexDisplay": "1.5 s"
+          }
+        },
+        {
+          "route": "/resources/tokens/",
+          "page": "tokens",
+          "mode": "desktop",
+          "file": "qa/lighthouse/tokens-desktop.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:42:55.452Z",
+          "requestedUrl": "http://127.0.0.1:4330/resources/tokens/",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 404.8276000000001,
+            "lcpDisplay": "0.4 s",
+            "cls": 0,
+            "clsDisplay": "0",
+            "tbtMs": 0,
+            "tbtDisplay": "0 ms",
+            "fcpDisplay": "0.4 s",
+            "speedIndexDisplay": "0.4 s"
+          }
+        },
+        {
+          "route": "/resources/tokens/",
+          "page": "tokens",
+          "mode": "mobile",
+          "file": "qa/lighthouse/tokens-mobile.json",
+          "lighthouseVersion": "13.9.1",
+          "fetchTime": "2026-12-24T13:41:54.479Z",
+          "requestedUrl": "http://127.0.0.1:4330/resources/tokens/",
+          "scores": {
+            "performance": 98,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100,
+            "agentic-browsing": 100
+          },
+          "thresholdPassed": true,
+          "metrics": {
+            "lcpMs": 1806.5775514647512,
+            "lcpDisplay": "1.8 s",
+            "cls": 0,
+            "clsDisplay": "0",
+            "tbtMs": 121.5,
+            "tbtDisplay": "120 ms",
+            "fcpDisplay": "1.8 s",
+            "speedIndexDisplay": "1.8 s"
+          }
+        }
+      ],
+      "evidence": "qa/lighthouse/*.json"
+    },
+    "visual": {
+      "screenshotsMonochrome": true,
+      "expectedViewports": [
+        "1440x900",
+        "390x844",
+        "320x568",
+        "print (1440x900)",
+        "200% zoom (1280x900 capture)"
+      ],
+      "screenshots": [
+        {
+          "file": "qa/screenshots/404-390x844.png",
+          "bytes": 21304,
+          "width": 390,
+          "height": 844,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/ai-390x844.png",
+          "bytes": 33162,
+          "width": 390,
+          "height": 844,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/button-zoom200-640x450.png",
+          "bytes": 57116,
+          "width": 1280,
+          "height": 900,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/components-320x568.png",
+          "bytes": 19922,
+          "width": 320,
+          "height": 568,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/copy-success-1440x900.png",
+          "bytes": 47421,
+          "width": 1440,
+          "height": 900,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/home-1440x900.png",
+          "bytes": 345387,
+          "width": 1440,
+          "height": 900,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/print-button.png",
+          "bytes": 41008,
+          "width": 1440,
+          "height": 900,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        },
+        {
+          "file": "qa/screenshots/tokens-320x568.png",
+          "bytes": 19842,
+          "width": 320,
+          "height": 568,
+          "nonGrayPixels": 0,
+          "maxChannelDiff": 0,
+          "monochrome": true
+        }
+      ],
+      "evidence": "qa/screenshots/*.png"
+    }
+  },
+  "designSystem": {
+    "version": "1.0.0",
+    "guideVersion": "1.0.0",
+    "versionMatches": true,
+    "tokens": 79,
+    "examples": 23,
+    "canonical": "https://design.externa.li",
+    "workflow": ".github/workflows/pages.yml"
+  },
+  "evidence": {
+    "buildLog": "qa/build-log.txt",
+    "report": "qa/report.json",
+    "files": [
+      {
+        "path": "qa/build-log.txt",
+        "bytes": 5107,
+        "sha256": "2ab0ef3b33b796bfe6bc7bf7f38126e76e4b32b970528f41c744f5c1baddc948"
+      },
+      {
+        "path": "qa/axe-report.json",
+        "bytes": 28387,
+        "sha256": "980566ac8cdf0de90dda339435834dc6b30794e924dc0c6b3316564b46f43a2a"
+      },
+      {
+        "path": "qa/smoke-report.json",
+        "bytes": 798897,
+        "sha256": "0ff0069ab09799df58db01b9f64325194a482b3ab91335c461e75ad55f143897"
+      },
+      {
+        "path": "qa/interactions-report.json",
+        "bytes": 4091,
+        "sha256": "4d4cf56463c2fc389410ffc4dfdfde7fa7cdb6803ed126b3b1b7a95beb3b231c"
+      },
+      {
+        "path": "qa/keyboard-touch-report.json",
+        "bytes": 28768,
+        "sha256": "ae96b3bb6e4eb92d042772f6af6ceb3721427ac05a0b9f796e61ede86b8352f8"
+      },
+      {
+        "path": "qa/routes.json",
+        "bytes": 22593,
+        "sha256": "f6dc5ed688b3de5c01be88a839fbba5c2d74b70b8b6c2c89010fc56a2006b4ca"
+      },
+      {
+        "path": "qa/routes.txt",
+        "bytes": 4793,
+        "sha256": "1fc103fad1fa3e7f8abd8fc7f317b2874ea6c294069f09743cd54acae2fb58c0"
+      },
+      {
+        "path": "qa/lighthouse/ai-desktop.json",
+        "bytes": 682536,
+        "sha256": "e92606576bf93942cafbdef1fff4911370d6854e36675a499857508c40295593"
+      },
+      {
+        "path": "qa/lighthouse/ai-mobile.json",
+        "bytes": 699903,
+        "sha256": "0c30faf5243c3f97d9fbd4456a2b569b672135aeeae99ab229b471a5439f3095"
+      },
+      {
+        "path": "qa/lighthouse/button-desktop.json",
+        "bytes": 705329,
+        "sha256": "f5a6dd3d2f73a466ce54aed999e911f05fa241611f57cfd34f4f8ebc93318753"
+      },
+      {
+        "path": "qa/lighthouse/button-mobile.json",
+        "bytes": 677118,
+        "sha256": "5cf2e70a4c652e18a64bce44091c91ed233db46fcbf1f59f710dd8634bec3b52"
+      },
+      {
+        "path": "qa/lighthouse/home-desktop.json",
+        "bytes": 733625,
+        "sha256": "f0abfb3d82dfca22bd67678f170b94973eff7e2c933cd26e56e38a5e3ab104e1"
+      },
+      {
+        "path": "qa/lighthouse/home-mobile.json",
+        "bytes": 667894,
+        "sha256": "af93ee3fb3eabe6eb7276a50e4bbdbc517ea543359b7e22db8388b235b296950"
+      },
+      {
+        "path": "qa/lighthouse/tokens-desktop.json",
+        "bytes": 835892,
+        "sha256": "78e47485ab45a7319807dfd7e845703f227e158c17d163226f9f1c9bdd43911d"
+      },
+      {
+        "path": "qa/lighthouse/tokens-mobile.json",
+        "bytes": 755672,
+        "sha256": "d0c54e3843dfdec25ddc7dac5b08b6a62f7839ec9c57ca0d9c99efea3866b3f5"
+      },
+      {
+        "path": "qa/screenshots/404-390x844.png",
+        "bytes": 21304,
+        "sha256": "2184c6fb26f43fa364e720daa9518284aad96e679d00464d91de799c6cbedde3"
+      },
+      {
+        "path": "qa/screenshots/ai-390x844.png",
+        "bytes": 33162,
+        "sha256": "bdefe3d807f4ab9b0c67f26a562065b1bd5da6072a2c40a88289bf94d00c14e0"
+      },
+      {
+        "path": "qa/screenshots/button-zoom200-640x450.png",
+        "bytes": 57116,
+        "sha256": "44195334f82eb086839dc74eb1282dcc23c2485ea42c55c956133bb51827e680"
+      },
+      {
+        "path": "qa/screenshots/components-320x568.png",
+        "bytes": 19922,
+        "sha256": "d34738e35b072740900ba8176ad4e814c0ac994894e857da6ddbcbb0b310eb40"
+      },
+      {
+        "path": "qa/screenshots/copy-success-1440x900.png",
+        "bytes": 47421,
+        "sha256": "29dbffb1ed4f1c4bccab6c268ab5525aac229b66289aff1d8e23eee1ff715086"
+      },
+      {
+        "path": "qa/screenshots/home-1440x900.png",
+        "bytes": 345387,
+        "sha256": "0eeff66caae013e41095b23f9a1bd5c264a4baec6edae410967791e0fd44e736"
+      },
+      {
+        "path": "qa/screenshots/print-button.png",
+        "bytes": 41008,
+        "sha256": "37cb2917ebb42cfa7038320070e65f39f8c9aaa9dc6beab08d91a2e430321fd3"
+      },
+      {
+        "path": "qa/screenshots/tokens-320x568.png",
+        "bytes": 19842,
+        "sha256": "dc413f6908b0575386fd70d46f5731d9fae8ddd8be31a30d328a48bb767cc210"
+      }
+    ]
+  },
+  "limitations": [
+    "GitHub Pages serves static files only and cannot set custom response headers; CSP is delivered via meta http-equiv, and frame-ancestors, HSTS, and custom Cache-Control remain zone or proxy responsibilities.",
+    "assets.externa.li R2 publishing is optional and outside this deployment; the guide is self-hosted under /themes/ascii/v1.0.0/.",
+    "Inline prose and source-reference links inside sentences and table cells rely on the WCAG 2.5.8 inline-link exception; standalone controls and navigation targets are audited at >=44x44 CSS px.",
+    "Screenshots are captured with Edge --disable-lcd-text so Windows ClearType subpixel antialiasing cannot introduce colored fringes into monochrome verification.",
+    "Lighthouse performance is 98 on /resources/tokens/ mobile and 99 on /ai/ mobile; the other six runs score 100. All eight runs meet the >=95 performance threshold and score 100 for accessibility, best practices, and SEO."
+  ],
+  "deployment": {
+    "verified": false,
+    "status": "pending",
+    "note": "Live verification is recorded in qa/live-verification.json after the GitHub Pages workflow publishes."
+  }
+}

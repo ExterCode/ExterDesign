@@ -1,0 +1,20 @@
+---
+import { site } from "../lib/site";
+---
+
+<footer class="ext-footer ext-guide-footer">
+  <p class="ext-guide-footer__status">
+    <span class="ext-guide-footer__glyph" aria-hidden="true">[ok]</span>
+    <span>v{site.version} / stable</span>
+    <span class="ext-guide-footer__sep" aria-hidden="true">|</span>
+    <span>(c) externa.li</span>
+  </p>
+  <nav class="ext-footer__nav" aria-label="Footer">
+    <a href="/foundations/">Foundations</a>
+    <a href="/components/">Components</a>
+    <a href="/patterns/">Patterns</a>
+    <a href="/ai/">AI usage</a>
+    <a href="/about/">About</a>
+    <a href={site.repoUrl} rel="noreferrer">GitHub</a>
+  </nav>
+</footer>

@@ -1,0 +1,204 @@
+---
+import SidebarNav from "../components/SidebarNav.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import Toc from "../components/Toc.astro";
+import SearchDialog from "../components/SearchDialog.astro";
+import { site } from "../lib/site";
+
+interface TocItem {
+  level: number;
+  text: string;
+  id: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  route?: string;
+  noindex?: boolean;
+  toc?: TocItem[];
+  variant?: "home" | "doc" | "plain";
+  sectionTitle?: string;
+  pageTitle?: string;
+}
+
+const {
+  title,
+  description,
+  canonical,
+  route = "",
+  noindex = false,
+  toc = [],
+  variant = "doc",
+  sectionTitle = "",
+  pageTitle = "",
+} = Astro.props;
+
+const isDoc = variant === "doc";
+const isHome = variant === "home";
+const hasToc = isDoc && toc.length > 0;
+const showSubheader = isDoc && Boolean(pageTitle);
+const subheaderHasSection = Boolean(sectionTitle) && sectionTitle !== pageTitle;
+const ogImage = `${site.site}${site.brand.ogImage}`;
+const ogUrl = canonical || site.site;
+---
+
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta http-equiv="Content-Security-Policy" content={site.csp} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="icon" href={site.brand.favicon} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={site.brand.appleTouchIcon} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="externali ascii" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={ogUrl} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content={String(site.brand.ogWidth)} />
+    <meta property="og:image:height" content={String(site.brand.ogHeight)} />
+    <meta property="og:image:alt" content="externali ascii wordmark on black" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link
+      rel="preload"
+      href={`/${site.assetPrefix}/fonts/ascii-mono.woff2`}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="stylesheet"
+      href={`/${site.assetPrefix}/css/externali-ascii.min.css`}
+      integrity={site.sri.css}
+    />
+    <link rel="stylesheet" href="/styles/externali-guide.css" />
+    <script
+      type="module"
+      src={`/${site.assetPrefix}/js/externali-ascii-cursor.min.js`}
+      integrity={site.sri.cursor}
+    ></script>
+    {
+      isHome && (
+        <script
+          type="module"
+          src={`/${site.assetPrefix}/js/externali-ascii-backdrop.min.js`}
+          integrity={site.sri.backdrop}
+        ></script>
+      )
+    }
+    <script type="module" src="/scripts/externali-guide.js"></script>
+  </head>
+  <body>
+    <a class="ext-skip-link" href="#main">Skip to content</a>
+    {
+      isHome && (
+        <div class="ext-backdrop" data-ext-backdrop="ambient" aria-hidden="true"></div>
+      )
+    }
+    <div class="ext-shell ext-guide-shell">
+      <SiteHeader currentRoute={route} showMenu={isDoc} />
+      {
+        showSubheader && (
+          <p class="ext-guide-subheader">
+            {subheaderHasSection && (
+              <>
+                <span class="ext-guide-subheader__section">{sectionTitle}</span>
+                <span aria-hidden="true"> / </span>
+              </>
+            )}
+            <span class="ext-guide-subheader__title">{pageTitle}</span>
+          </p>
+        )
+      }
+      {
+        isDoc ? (
+          <div class:list={["ext-guide-body", hasToc && "ext-guide-body--toc"]}>
+            <aside class="ext-guide-sidebar" aria-label="Guide sections">
+              <nav class="ext-guide-sidebar__nav" aria-label="Guide">
+                <SidebarNav currentRoute={route} />
+              </nav>
+            </aside>
+            <main id="main" class="ext-main ext-guide-main" tabindex="-1">
+              <div class="ext-guide-main__inner">
+                {hasToc && (
+                  <details class="ext-guide-toc-mobile">
+                    <summary class="ext-guide-toc-mobile__summary">On this page</summary>
+                    <nav aria-label="On this page (mobile)">
+                      <Toc items={toc} variant="mobile" />
+                    </nav>
+                  </details>
+                )}
+                <slot />
+              </div>
+            </main>
+            {hasToc && (
+              <aside class="ext-guide-toc" aria-label="On this page">
+                <nav class="ext-guide-toc__nav" aria-label="On this page">
+                  <p class="ext-guide-toc__title">On this page</p>
+                  <Toc items={toc} />
+                </nav>
+              </aside>
+            )}
+          </div>
+        ) : (
+          <main
+            id="main"
+            class="ext-main ext-guide-main ext-guide-main--wide"
+            tabindex="-1"
+          >
+            <div
+              class:list={[
+                "ext-guide-main__inner",
+                variant === "plain" && "ext-guide-main__inner--narrow",
+              ]}
+            >
+              <slot />
+            </div>
+          </main>
+        )
+      }
+      <SiteFooter />
+    </div>
+    {
+      isDoc && (
+        <dialog
+          id="ext-guide-menu"
+          class="ext-modal ext-guide-drawer"
+          aria-labelledby="ext-guide-menu-title"
+        >
+          <div class="ext-guide-drawer__head">
+            <h2 class="ext-modal__title" id="ext-guide-menu-title">
+              Guide
+            </h2>
+            <button
+              class="ext-button ext-button--ghost ext-button--icon"
+              type="button"
+              data-ext-guide-menu-close
+              aria-label="Close navigation"
+            >
+              <span aria-hidden="true">[x]</span>
+            </button>
+          </div>
+          <nav class="ext-guide-drawer__nav" aria-label="Guide (menu)">
+            <SidebarNav currentRoute={route} />
+          </nav>
+        </dialog>
+      )
+    }
+    <SearchDialog />
+    <p class="ext-sr-only" role="status" aria-live="polite" data-ext-guide-announcer>
+    </p>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="../../assets/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Breadcrumb — externali ascii</title>
+    <link rel="stylesheet" href="../src/css/externali-ascii.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / BREADCRUMB</p>
+        <h1 class="ex__title">Breadcrumb</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="default-title">
+        <h2 id="default-title">DEFAULT</h2>
+        <nav class="ext-breadcrumb" aria-label="Breadcrumb">
+          <ol class="ext-breadcrumb__list">
+            <li class="ext-breadcrumb__item">
+              <a class="ext-link ext-link--quiet" href="#default-title">
+                externa.li
+              </a>
+              <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+            </li>
+            <li class="ext-breadcrumb__item">
+              <a class="ext-link ext-link--quiet" href="#default-title">share</a>
+              <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+            </li>
+            <li class="ext-breadcrumb__item">
+              <span aria-current="page">photo-2026-12-21.png</span>
+            </li>
+          </ol>
+        </nav>
+      </section>
+
+      <section class="ex__section" aria-labelledby="deep-title">
+        <h2 id="deep-title">DEEP PATH</h2>
+        <nav class="ext-breadcrumb" aria-label="Breadcrumb deep example">
+          <ol class="ext-breadcrumb__list">
+            <li class="ext-breadcrumb__item">
+              <a class="ext-link ext-link--quiet" href="#deep-title">
+                externa.li
+              </a>
+              <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+            </li>
+            <li class="ext-breadcrumb__item">
+              <a class="ext-link ext-link--quiet" href="#deep-title">share</a>
+              <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+            </li>
+            <li class="ext-breadcrumb__item">
+              <a class="ext-link ext-link--quiet" href="#deep-title">files</a>
+              <span class="ext-breadcrumb__sep" aria-hidden="true">/</span>
+            </li>
+            <li class="ext-breadcrumb__item">
+              <span aria-current="page">photo-2026-12-21.png</span>
+            </li>
+          </ol>
+        </nav>
+        <p class="ex__note">
+          The current page is plain text, not a link, and carries
+          aria-current="page".
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="../src/js/externali-ascii-cursor.js"></script>
+    <script type="module" src="example.js"></script>
+  </body>
+</html>

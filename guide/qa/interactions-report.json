@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-12-24T13:39:53.544Z",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "baseUrl": "http://127.0.0.1:4330",
+  "passed": 16,
+  "failed": 0,
+  "results": [
+    {
+      "name": "tabs initial state selects details only",
+      "ok": true,
+      "detail": {
+        "count": 3,
+        "selected": [
+          "tab-details"
+        ],
+        "tabbable": [
+          "tab-details"
+        ],
+        "visiblePanels": [
+          "panel-details"
+        ]
+      }
+    },
+    {
+      "name": "tabs ArrowRight moves focus, selection and panel",
+      "ok": true,
+      "detail": {
+        "focused": "tab-settings",
+        "selected": [
+          "tab-settings"
+        ],
+        "tabbable": [
+          "tab-settings"
+        ],
+        "visiblePanels": [
+          "panel-settings"
+        ]
+      }
+    },
+    {
+      "name": "tabs End jumps to last tab",
+      "ok": true,
+      "detail": {
+        "focused": "tab-activity",
+        "selected": "true",
+        "visible": true
+      }
+    },
+    {
+      "name": "tabs pointer click selects settings",
+      "ok": true,
+      "detail": {
+        "selected": [
+          "tab-settings"
+        ],
+        "tabbable": [
+          "tab-settings"
+        ],
+        "visiblePanels": [
+          "panel-settings"
+        ]
+      }
+    },
+    {
+      "name": "modal starts closed",
+      "ok": true,
+      "detail": {
+        "open": false,
+        "focused": "BODY:COMPONENT / MODAL\n        Moda"
+      }
+    },
+    {
+      "name": "modal opens as native modal with focus inside",
+      "ok": true,
+      "detail": {
+        "open": true,
+        "modal": true,
+        "focusedText": "[ cancel ]",
+        "focusedIsClose": true,
+        "focusedIsDanger": false,
+        "activeInside": true,
+        "deleteTabIndex": 0
+      }
+    },
+    {
+      "name": "modal focuses the safe cancel action, not the destructive action",
+      "ok": true,
+      "detail": {
+        "open": true,
+        "modal": true,
+        "focusedText": "[ cancel ]",
+        "focusedIsClose": true,
+        "focusedIsDanger": false,
+        "activeInside": true,
+        "deleteTabIndex": 0
+      }
+    },
+    {
+      "name": "modal Escape closes it and restores focus to opener",
+      "ok": true,
+      "detail": {
+        "open": false,
+        "focusReturned": true,
+        "activeText": "[!] delete file"
+      }
+    },
+    {
+      "name": "modal cancel button closes it and restores focus",
+      "ok": true,
+      "detail": {
+        "open": false,
+        "focusReturned": true
+      }
+    },
+    {
+      "name": "toast region starts live and empty with a static example",
+      "ok": true,
+      "detail": {
+        "regionLive": "polite",
+        "dynamicCount": 0,
+        "staticCount": 1
+      }
+    },
+    {
+      "name": "toast trigger shows polite status toast without stealing focus",
+      "ok": true,
+      "detail": {
+        "exists": true,
+        "role": "status",
+        "message": "UPLOAD COMPLETE",
+        "focusOnTrigger": true,
+        "focusInsideToast": false,
+        "closeAccessibleName": "[x]Dismiss notification"
+      }
+    },
+    {
+      "name": "toast close button dismisses the dynamic toast",
+      "ok": true,
+      "detail": {
+        "dynamicCount": 0
+      }
+    },
+    {
+      "name": "static toast close button dismisses it",
+      "ok": true,
+      "detail": {
+        "staticCount": 0
+      }
+    },
+    {
+      "name": "toast stack is capped at three",
+      "ok": true,
+      "detail": {
+        "count": 3,
+        "messages": [
+          "LINK COPIED",
+          "LINK COPIED",
+          "LINK COPIED"
+        ]
+      }
+    },
+    {
+      "name": "toasts auto-dismiss after five seconds",
+      "ok": true,
+      "detail": {
+        "dynamicCount": 0
+      }
+    },
+    {
+      "name": "interaction pages emit no console errors or CSP violations",
+      "ok": true,
+      "detail": {
+        "errors": [],
+        "csp": []
+      }
+    }
+  ],
+  "consoleErrors": 0,
+  "cspViolations": 0
+}

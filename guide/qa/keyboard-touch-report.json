@@ -1,0 +1,1139 @@
+{
+  "generatedAt": "2026-12-24T13:40:40.352Z",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "baseUrl": "http://127.0.0.1:4330",
+  "keyboard": {
+    "passed": 15,
+    "failed": 0,
+    "templates": [
+      {
+        "name": "home",
+        "route": "/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 32,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "section-index",
+        "route": "/components/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 103,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "foundation",
+        "route": "/foundations/color/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 83,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "component",
+        "route": "/components/button/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 98,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "pattern",
+        "route": "/patterns/upload/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 89,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "rule",
+        "route": "/rules/must/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 78,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "content",
+        "route": "/content/voice/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 79,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "resource",
+        "route": "/resources/csp/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 91,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "changelog",
+        "route": "/resources/changelog/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 78,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "tokens",
+        "route": "/resources/tokens/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 245,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "ai",
+        "route": "/ai/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 100,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "about",
+        "route": "/about/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 79,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "search-fallback",
+        "route": "/search/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 134,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "not-found",
+        "route": "/definitely-missing-route/",
+        "skipLinkRequired": true,
+        "skipLinkFirst": true,
+        "skipLinkVisible": true,
+        "focusStops": 17,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "A",
+          "cls": "ext-skip-link",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      },
+      {
+        "name": "example",
+        "route": "/examples/tabs/",
+        "skipLinkRequired": false,
+        "skipLinkFirst": false,
+        "skipLinkVisible": true,
+        "focusStops": 2,
+        "cycleComplete": true,
+        "focusVisiblePass": true,
+        "ok": true,
+        "ringIssues": [],
+        "firstStop": {
+          "tag": "BUTTON",
+          "cls": "ext-tabs__tab",
+          "text": "details",
+          "href": null
+        }
+      }
+    ]
+  },
+  "touch": {
+    "pointer": "coarse emulation at 390x844 CSS px",
+    "note": "Inline prose links follow the WCAG 2.5.8 inline-link exception; standalone controls must be at least 44x44 CSS px.",
+    "passed": 85,
+    "failed": 0,
+    "routes": [
+      {
+        "name": "home:/",
+        "route": "/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/principles/",
+        "route": "/foundations/principles/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/brand-and-voice/",
+        "route": "/foundations/brand-and-voice/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/color/",
+        "route": "/foundations/color/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/typography/",
+        "route": "/foundations/typography/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/spacing-layout/",
+        "route": "/foundations/spacing-layout/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/borders-surfaces/",
+        "route": "/foundations/borders-surfaces/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/ascii-glyphs/",
+        "route": "/foundations/ascii-glyphs/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/motion/",
+        "route": "/foundations/motion/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "foundation:/foundations/accessibility/",
+        "route": "/foundations/accessibility/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/app-shell/",
+        "route": "/components/app-shell/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/wordmark/",
+        "route": "/components/wordmark/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/footer/",
+        "route": "/components/footer/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/button/",
+        "route": "/components/button/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/link/",
+        "route": "/components/link/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/form-field/",
+        "route": "/components/form-field/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/input/",
+        "route": "/components/input/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/select/",
+        "route": "/components/select/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/checkbox-radio/",
+        "route": "/components/checkbox-radio/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/dropzone/",
+        "route": "/components/dropzone/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/table/",
+        "route": "/components/table/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/card/",
+        "route": "/components/card/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/badge/",
+        "route": "/components/badge/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/progress/",
+        "route": "/components/progress/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/file-preview/",
+        "route": "/components/file-preview/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/alert/",
+        "route": "/components/alert/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/modal/",
+        "route": "/components/modal/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/toast/",
+        "route": "/components/toast/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/empty-state/",
+        "route": "/components/empty-state/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/navigation/",
+        "route": "/components/navigation/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/tabs/",
+        "route": "/components/tabs/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/breadcrumb/",
+        "route": "/components/breadcrumb/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "component:/components/pagination/",
+        "route": "/components/pagination/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "pattern:/patterns/upload/",
+        "route": "/patterns/upload/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "pattern:/patterns/file-view/",
+        "route": "/patterns/file-view/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "pattern:/patterns/gallery/",
+        "route": "/patterns/gallery/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "pattern:/patterns/auth/",
+        "route": "/patterns/auth/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "pattern:/patterns/admin/",
+        "route": "/patterns/admin/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "pattern:/patterns/error-pages/",
+        "route": "/patterns/error-pages/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "rule:/rules/must/",
+        "route": "/rules/must/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "rule:/rules/forbidden/",
+        "route": "/rules/forbidden/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "rule:/rules/review-checklist/",
+        "route": "/rules/review-checklist/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 57,
+        "standaloneSmall": [],
+        "inlineProseSmall": 57
+      },
+      {
+        "name": "content:/content/voice/",
+        "route": "/content/voice/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "content:/content/microcopy/",
+        "route": "/content/microcopy/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "content:/content/errors/",
+        "route": "/content/errors/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "content:/content/formats/",
+        "route": "/content/formats/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "resource:/resources/cdn/",
+        "route": "/resources/cdn/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "resource:/resources/csp/",
+        "route": "/resources/csp/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "resource:/resources/deployment/",
+        "route": "/resources/deployment/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "resource:/resources/integration-share/",
+        "route": "/resources/integration-share/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "changelog:/resources/changelog/",
+        "route": "/resources/changelog/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 2,
+        "standaloneSmall": [],
+        "inlineProseSmall": 2
+      },
+      {
+        "name": "index:/foundations/",
+        "route": "/foundations/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 2,
+        "standaloneSmall": [],
+        "inlineProseSmall": 2
+      },
+      {
+        "name": "index:/components/",
+        "route": "/components/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "index:/patterns/",
+        "route": "/patterns/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "index:/resources/",
+        "route": "/resources/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "index:/rules/",
+        "route": "/rules/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "index:/content/",
+        "route": "/content/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "tokens:/resources/tokens/",
+        "route": "/resources/tokens/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "ai:/ai/",
+        "route": "/ai/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 1,
+        "standaloneSmall": [],
+        "inlineProseSmall": 1
+      },
+      {
+        "name": "about:/about/",
+        "route": "/about/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 4,
+        "standaloneSmall": [],
+        "inlineProseSmall": 4
+      },
+      {
+        "name": "search:/search/",
+        "route": "/search/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 57,
+        "standaloneSmall": [],
+        "inlineProseSmall": 57
+      },
+      {
+        "name": "example:app-shell",
+        "route": "/examples/app-shell/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:wordmark",
+        "route": "/examples/wordmark/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:footer",
+        "route": "/examples/footer/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:button",
+        "route": "/examples/button/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:link",
+        "route": "/examples/link/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 1,
+        "standaloneSmall": [],
+        "inlineProseSmall": 1
+      },
+      {
+        "name": "example:form-field",
+        "route": "/examples/form-field/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:input",
+        "route": "/examples/input/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:select",
+        "route": "/examples/select/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:checkbox-radio",
+        "route": "/examples/checkbox-radio/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:dropzone",
+        "route": "/examples/dropzone/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:table",
+        "route": "/examples/table/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:card",
+        "route": "/examples/card/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:badge",
+        "route": "/examples/badge/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:progress",
+        "route": "/examples/progress/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:file-preview",
+        "route": "/examples/file-preview/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:alert",
+        "route": "/examples/alert/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:modal",
+        "route": "/examples/modal/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:toast",
+        "route": "/examples/toast/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:empty-state",
+        "route": "/examples/empty-state/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:navigation",
+        "route": "/examples/navigation/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:tabs",
+        "route": "/examples/tabs/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:breadcrumb",
+        "route": "/examples/breadcrumb/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "example:pagination",
+        "route": "/examples/pagination/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      },
+      {
+        "name": "not-found",
+        "route": "/definitely-missing-route/",
+        "ok": true,
+        "coarse": true,
+        "vw": 390,
+        "totalSmall": 0,
+        "standaloneSmall": [],
+        "inlineProseSmall": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+---
+import { site } from "../lib/site";
+
+interface Props {
+  currentRoute?: string;
+}
+
+const { currentRoute = "" } = Astro.props;
+---
+
+{
+  site.navigation.map((group: any) => (
+    <div class="ext-guide-nav__group">
+      <p class="ext-guide-nav__title">{group.title}</p>
+      <ul class="ext-guide-nav__list">
+        {group.items.map((item: any) => {
+          const active = item.href === currentRoute;
+          return (
+            <li>
+              <a
+                class:list={[
+                  "ext-guide-nav__link",
+                  active && "ext-guide-nav__link--active",
+                ]}
+                href={item.href}
+                aria-current={active ? "page" : undefined}
+              >
+                <span class="ext-guide-nav__glyph" aria-hidden="true">
+                  {active ? ">" : "\u00a0"}
+                </span>
+                <span>{item.title}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  ))
+}

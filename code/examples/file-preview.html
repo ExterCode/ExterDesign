@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="../../assets/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>File preview — externali ascii</title>
+    <link rel="stylesheet" href="../src/css/externali-ascii.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / FILE PREVIEW</p>
+        <h1 class="ex__title">File preview</h1>
+        <p class="ex__note">
+          User content sits inside an opaque bordered frame with reserved
+          dimensions. Every type has a text fallback.
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="image-title">
+        <h2 id="image-title">IMAGE</h2>
+        <figure class="ext-preview">
+          <div class="ext-preview__frame">
+            <img
+              class="ext-preview__media"
+              src="assets/sample-image.svg"
+              alt="A sample grayscale landscape with a moon over mountains"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="ext-preview__meta">
+            <span class="ext-badge">IMG</span>
+            <span>2.4 MB</span>
+            <span aria-hidden="true">|</span>
+            <span>1920x1080</span>
+            <span aria-hidden="true">|</span>
+            <time datetime="2026-12-21">2026-12-21</time>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="ex__section" aria-labelledby="fallback-title">
+        <h2 id="fallback-title">FALLBACKS</h2>
+        <div class="ex__grid">
+          <figure class="ext-preview">
+            <div class="ext-preview__frame">
+              <div class="ex__stack">
+                <span class="ext-badge">PDF</span>
+                <span class="ex__meta">report-2026.pdf</span>
+                <a class="ext-button ext-button--ghost" href="#fallback-title">
+                  [ download ]
+                </a>
+              </div>
+            </div>
+            <figcaption class="ext-preview__meta">
+              <span>1.8 MB</span>
+              <span aria-hidden="true">|</span>
+              <span>PDF</span>
+            </figcaption>
+          </figure>
+
+          <figure class="ext-preview">
+            <div class="ext-preview__frame">
+              <div class="ex__stack">
+                <span class="ext-badge">BIN</span>
+                <span class="ex__meta">backup.tar.gz</span>
+                <a class="ext-button ext-button--ghost" href="#fallback-title">
+                  [ download ]
+                </a>
+              </div>
+            </div>
+            <figcaption class="ext-preview__meta">
+              <span>18.0 MB</span>
+              <span aria-hidden="true">|</span>
+              <span>GZ</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="../src/js/externali-ascii-cursor.js"></script>
+    <script type="module" src="example.js"></script>
+  </body>
+</html>
