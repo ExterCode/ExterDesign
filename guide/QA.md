@@ -18,7 +18,7 @@ summary_fr: Matrice de validation, commandes reproductibles et preuves QA pour d
 | --- | --- |
 | Site | <https://design.externa.li> |
 | Design-system version | `1.0.0` (`VERSION` and `guide/DESIGN_SYSTEM_VERSION` match) |
-| Verified implementation commit | `568b709d6caadb8f18899e53d001569c4447cf35` — workflow run [51598367370](https://github.com/ExterCode/ExterDesign/actions/runs/51598367370) deployed the same build as initial implementation commit `c3c5fe3fe0e7755e4e791b7be7aa897490ec2349` |
+| Verified implementation commit | `5340418da780a47abde493f3158fcd46578be85f` — workflow run [51817928978](https://github.com/ExterCode/ExterDesign/actions/runs/51817928978) deployed this build |
 | Guide output | Static Astro build in ignored `guide/dist/` (109 HTML files: 62 site pages including 404, 23 examples, 24 source views; 198 files total) |
 | Publication workflow | [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) pushes `guide/dist/` to `gh-pages` |
 | Hosting markers | [`guide/public/CNAME`](public/CNAME), [`guide/public/.nojekyll`](public/.nojekyll) |
@@ -27,18 +27,18 @@ summary_fr: Matrice de validation, commandes reproductibles et preuves QA pour d
 
 | Check | Result | Evidence |
 | --- | --- | --- |
-| Root build and check | PASS — `css: 33.7 KB source, 26.4 KB minified`; docs, CSS, examples, and tokens checks pass | `qa/build-log.txt` |
-| Guide build and output check | PASS — 62 pages built, 13,989 output checks pass | `qa/build-log.txt` |
-| Routes and status codes | PASS — 86 routes, 14 assets, 1 redirect, 0 failures | [`routes.txt`](qa/routes.txt), [`routes.json`](qa/routes.json) |
-| Live GitHub Pages verification | PASS — 86 routes, 14 assets, 1 redirect, 0 failures; HTTPS custom domain and custom 404 verified | [`live-verification.json`](qa/live-verification.json) |
-| Axe accessibility audit | PASS — 85 pages, 0 serious/critical violations, 0 total violation nodes | [`axe-report.json`](qa/axe-report.json) |
-| Keyboard-only audit | PASS — 15/15 representative templates, 0 focus-ring issues | [`keyboard-touch-report.json`](qa/keyboard-touch-report.json) |
-| Touch-target audit | PASS — 85/85 routes at 390×844 coarse pointer, 0 standalone targets below 44×44px | [`keyboard-touch-report.json`](qa/keyboard-touch-report.json) |
-| Component interactions | PASS — 16/16 checks for tabs, modal, and toast | [`interactions-report.json`](qa/interactions-report.json) |
-| Browser smoke suite | PASS — 46/46 checks | [`smoke-report.json`](qa/smoke-report.json) |
-| Lighthouse (4 routes × mobile/desktop) | PASS — 8/8 reports meet all thresholds | `qa/lighthouse/*.json` |
-| Visual/monochrome screenshots | PASS — 8 screenshots at 1440×900, 390×844, 320×568, print, and 200% zoom; 0 non-gray pixels | [`screenshots/`](qa/screenshots/) |
-| Design-system budgets | PASS — guide CSS 42.7 KB / 60 KB; guide JS 5.3 KB gzip / 20 KB | `qa/build-log.txt` |
+| Root build and check | PASS - `css: 33.7 KB source, 26.4 KB minified`; docs, CSS, examples, and tokens checks pass (`179 files checked`) | `qa/build-log.txt` |
+| Guide build and output check | PASS - 62 pages built, 15,203 output checks pass | `qa/build-log.txt` |
+| Routes and status codes | PASS - 86 routes, 14 assets, 1 redirect, 0 failures | [`routes.txt`](qa/routes.txt), [`routes.json`](qa/routes.json) |
+| Live GitHub Pages verification | PASS - 86 routes, 14 assets, 1 redirect, 0 failures; HTTPS custom domain, English-only output, `ExterDesign` branding, versioned asset paths, and custom 404 verified | [`live-verification.json`](qa/live-verification.json) |
+| Axe accessibility audit | PASS - 85 pages, 0 serious/critical violations, 0 total violation nodes | [`axe-report.json`](qa/axe-report.json) |
+| Keyboard-only audit | PASS - 15/15 representative templates, 0 focus-ring issues | [`keyboard-touch-report.json`](qa/keyboard-touch-report.json) |
+| Touch-target audit | PASS - 85/85 routes at 390x844 coarse pointer, 0 standalone targets below 44x44px | [`keyboard-touch-report.json`](qa/keyboard-touch-report.json) |
+| Component interactions | PASS - 16/16 checks for tabs, modal, and toast | [`interactions-report.json`](qa/interactions-report.json) |
+| Browser smoke suite | PASS - 46/46 checks | [`smoke-report.json`](qa/smoke-report.json) |
+| Lighthouse (4 routes x mobile/desktop) | PASS - 8/8 reports meet all thresholds | `qa/lighthouse/*.json` |
+| Visual/monochrome screenshots | PASS - 8 screenshots at 1440x900, 390x844, 320x568, print, and 200% zoom; 0 non-gray pixels | [`screenshots/`](qa/screenshots/) |
+| Design-system budgets | PASS - guide CSS 42.3 KB / 60 KB; guide JS 5.3 KB gzip / 20 KB | `qa/build-log.txt` |
 
 All checks are green for the local static build and the live GitHub Pages
 deployment. `qa/report.json` is the machine-readable aggregate of the evidence
@@ -69,22 +69,27 @@ Observed results from the final run:
 - Astro build: `62 page(s) built` (`output: "static"`, no adapter, no client
   framework).
 - Guide output check: `ok: 61 pages, 23 examples, 8334 internal links, 66
-  external links, 62 HTML pages, 13989 checks`.
-- Budget check: `guide CSS 42.7 KB / 60 KB, guide JS 5.3 KB gzip / 20 KB`.
+  external links, 62 HTML pages, 15203 checks`.
+- Budget check: `guide CSS 42.3 KB / 60 KB, guide JS 5.3 KB gzip / 20 KB`.
 - Root check reports `ok: 179 files checked`; it verifies frontmatter, token
   references, forbidden values, `ext-*`/`--ext-*` naming, example markup, and
   relative documentation links. The guide output check verifies routes,
   canonical URLs, OG/Twitter metadata, CSP meta, SRI hashes against
-  `manifest.json`, self-hosted theme assets, examples, sitemap, robots, search
-  index, and budgets.
+  `manifest.json`, self-hosted theme assets under
+  `/assets/themes/ascii/v1.0.0/`, English-only output, `ExterDesign` branding,
+  examples, sitemap, robots, search index, and budgets.
 
 Content acceptance is enforced at build time and checked by the root/guide
 checks: every foundation, component, and pattern page is emitted; every page
-has English summary and French summary line; component pages follow
+has an English summary and English-only rendered content, metadata, search
+index, and public raw source copies; component pages follow
 `components/_template.md`; code blocks are exact copies of real example files;
 token references resolve against [`tokens/tokens.json`](../tokens/tokens.json);
-internal links resolve; no placeholder text is emitted. The route-to-source
-mapping is in [`CONTENT_MAP.md`](CONTENT_MAP.md).
+internal links resolve; no placeholder text is emitted. The guide emits
+versioned asset URLs under `/assets/themes/ascii/v1.0.0/`, uses `ExterDesign`
+homepage and metadata branding with the `design.externa.li` header brand, and
+rejects `lang="fr"`, French accented text, and legacy host/header mentions. The
+route-to-source mapping is in [`CONTENT_MAP.md`](CONTENT_MAP.md).
 
 ## Routes and status codes
 
@@ -98,9 +103,9 @@ and [`routes.json`](qa/routes.json):
 - `/definitely-missing-route/`: `404` with the custom `404 / NOT FOUND` body
   and `robots` `noindex`.
 - 14 checked assets (`/CNAME`, `/.nojekyll`, `/robots.txt`, `/sitemap.xml`,
-  `/search-index.json`, guide CSS/JS, versioned theme CSS/JS/font, brand
-  icons/OG image): `200`.
-- `/components/button` → `/components/button/`: `301`.
+  `/search-index.json`, guide CSS/JS, versioned theme CSS/JS/font under
+  `/assets/themes/ascii/v1.0.0/`, brand icons/OG image): `200`.
+- `/components/button` -> `/components/button/`: `301`.
 
 Summary: `86 routes + 14 assets + 1 redirect checked; failed=0`.
 
@@ -117,7 +122,7 @@ Results in [`axe-report.json`](qa/axe-report.json):
 - Pages with serious/critical violations: `0`.
 - Total violation nodes across all impacts: `0`.
 - CSP violations: `0`; page errors: `0`.
-- Incomplete nodes: `573` (axe manual-review heuristics; these are not
+- Incomplete nodes: `593` (axe manual-review heuristics; these are not
   violations and are supplemented by the keyboard, touch, contrast, and visual
   checks below).
 
@@ -133,10 +138,10 @@ and full records are in [`keyboard-touch-report.json`](qa/keyboard-touch-report.
 
 ### Touch targets
 
-Touch targets were audited at `390×844` CSS px with coarse-pointer emulation on
+Touch targets were audited at `390x844` CSS px with coarse-pointer emulation on
 all 85 routes (all 61 guide pages, all 23 examples, and the custom 404). Every
 standalone control, card/navigation/footer/breadcrumb/token/tab/table target is
-at least `44×44` CSS px; `85/85` routes pass with zero standalone violations.
+at least `44x44` CSS px; `85/85` routes pass with zero standalone violations.
 Inline prose and source-reference links inside sentences or table cells follow
 the WCAG 2.5.8 inline-link exception and are counted separately in
 [`keyboard-touch-report.json`](qa/keyboard-touch-report.json).
@@ -161,13 +166,14 @@ passing checks with no console errors or CSP violations:
 including:
 
 - Home wordmark, ambient backdrop canvas, versioned theme CSS/font loading,
-  one `h1`, and no 1440×900 overflow.
+  one `h1`, and no 1440x900 overflow.
 - Search dialog keyboard open/close and static `/search/` fallback; copy button
   with announced success and disabled no-JS state; mobile drawer modal focus
   trap, Tab/Shift+Tab containment, Escape close, and focus return.
-- No horizontal overflow at 320×568 or 390×844 on home, components, tokens, AI,
-  search, 404, and examples; 200% zoom (640×450 CSS px) has no overflow on home,
-  button, tokens, and AI.
+- No horizontal overflow at 320x568 or 390x844 on home, components, tokens, AI,
+  search, 404, and examples; 200% zoom (640x450 CSS px) has no overflow on home,
+  button, tokens, and AI. The header brand uses the small token size below
+  381px so the 320px header fits without horizontal scroll.
 - Custom 404 HTTP status and noindex; print media hides navigation and uses
   black-on-white system colors; `prefers-reduced-motion: reduce` disables smooth
   scroll while keeping content; `forced-colors: active` remains usable.
@@ -181,17 +187,17 @@ including:
 
 Lighthouse 13.9.1 ran against the local preview on four representative routes
 in mobile and desktop modes. All 8 reports meet the required thresholds
-(performance ≥95, accessibility 100, best practices ≥95, SEO 100):
+(performance >=95, accessibility 100, best practices >=95, SEO 100):
 
 | Route | Mode | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/` | mobile | 100 | 100 | 100 | 100 | 1.5 s | 0 | 40 ms |
+| `/` | mobile | 100 | 100 | 100 | 100 | 1.5 s | 0 | 0 ms |
 | `/` | desktop | 100 | 100 | 100 | 100 | 0.4 s | 0 | 0 ms |
-| `/components/button/` | mobile | 100 | 100 | 100 | 100 | 1.5 s | 0 | 20 ms |
+| `/components/button/` | mobile | 100 | 100 | 100 | 100 | 1.4 s | 0 | 0 ms |
 | `/components/button/` | desktop | 100 | 100 | 100 | 100 | 0.4 s | 0 | 0 ms |
-| `/resources/tokens/` | mobile | 98 | 100 | 100 | 100 | 1.8 s | 0 | 120 ms |
+| `/resources/tokens/` | mobile | 98 | 100 | 100 | 100 | 1.8 s | 0 | 20 ms |
 | `/resources/tokens/` | desktop | 100 | 100 | 100 | 100 | 0.4 s | 0 | 0 ms |
-| `/ai/` | mobile | 99 | 100 | 100 | 100 | 1.5 s | 0 | 110 ms |
+| `/ai/` | mobile | 100 | 100 | 100 | 100 | 1.4 s | 0 | 0 ms |
 | `/ai/` | desktop | 100 | 100 | 100 | 100 | 0.4 s | 0 | 0 ms |
 
 The complete Lighthouse JSON files are in [`qa/lighthouse/`](qa/lighthouse/).
@@ -206,21 +212,21 @@ for colored pixels:
 
 | File | Viewport / state | Non-gray pixels |
 | --- | --- | --- |
-| `home-1440x900.png` | Home overview, 1440×900 | 0 |
-| `copy-success-1440x900.png` | Copy-success state, 1440×900 | 0 |
-| `components-320x568.png` | Components index, 320×568 | 0 |
-| `ai-390x844.png` | AI page, 390×844 | 0 |
-| `tokens-320x568.png` | Token viewer, 320×568 | 0 |
-| `404-390x844.png` | Custom 404, 390×844 | 0 |
-| `print-button.png` | Button page in print media, 1440×900 | 0 |
-| `button-zoom200-640x450.png` | Button page at 200% zoom (1280×900 capture) | 0 |
+| `home-1440x900.png` | Home overview, 1440x900 | 0 |
+| `copy-success-1440x900.png` | Copy-success state, 1440x900 | 0 |
+| `components-320x568.png` | Components index, 320x568 | 0 |
+| `ai-390x844.png` | AI page, 390x844 | 0 |
+| `tokens-320x568.png` | Token viewer, 320x568 | 0 |
+| `404-390x844.png` | Custom 404, 390x844 | 0 |
+| `print-button.png` | Button page in print media, 1440x900 | 0 |
+| `button-zoom200-640x450.png` | Button page at 200% zoom (1280x900 capture) | 0 |
 
 All screenshots report `nonGray: 0`, `maxDiff: 0`, and `transparent: 0` in
 [`smoke-report.json`](qa/smoke-report.json). Visual acceptance is also enforced
 structurally: strictly monochrome tokens, one font family/weight (`Ascii Mono`,
-400), radius 0, no shadows/gradients/glow/blur/emoji, ASCII wordmark on the
-overview and 404, ambient backdrop on the overview only, and opaque content
-surfaces.
+400), radius 0, no shadows/gradients/glow/blur/emoji, ExterDesign ASCII wordmark
+on the overview and 404, ambient backdrop on the overview only, and opaque
+content surfaces.
 
 ## Security and serving
 
@@ -231,7 +237,8 @@ surfaces.
   output check verifies SRI hashes for versioned theme CSS/JS against
   `manifest.json`.
 - All CSS, JS, fonts, example assets, and brand files are self-hosted under
-  `https://design.externa.li`; `cdn.externa.li` is not present in `script-src`.
+  `https://design.externa.li`; the CSP uses `script-src 'self'` and contains no
+  external script origin.
 - All 26 distinct network requests in the smoke run were same-origin; there
   were no external asset requests.
 - External links use `rel="noreferrer"` where appropriate; no external link
@@ -239,9 +246,9 @@ surfaces.
 
 GitHub Pages serves static files and cannot set custom response headers.
 Accordingly, CSP uses the meta `http-equiv` form, while `frame-ancestors`, HSTS,
-and custom `Cache-Control` remain zone/proxy responsibilities. Publishing to
-`assets.externa.li` R2 is optional and outside this deployment; the guide ships
-its own copy under `/themes/ascii/v1.0.0/`. See
+and custom `Cache-Control` remain zone/proxy responsibilities. External media
+origins and R2 publishing are outside this deployment; the guide ships its own
+copy of the versioned theme assets under `/assets/themes/ascii/v1.0.0/`. See
 [`implementation/csp.md`](../implementation/csp.md) and
 [`implementation/deployment.md`](../implementation/deployment.md).
 
@@ -253,7 +260,7 @@ runs on every push to `main` (and manual dispatch): Node 22, `npm ci`, root
 `npm run check`, then force-pushes `guide/dist/` to the generated `gh-pages`
 branch. GitHub Pages repository settings are a one-time repository-admin
 configuration (the workflow `GITHUB_TOKEN` cannot create or administer the
-Pages site): **Source:** Deploy from a branch → `gh-pages` / `/ (root)`,
+Pages site): **Source:** Deploy from a branch -> `gh-pages` / `/ (root)`,
 **Custom domain:** `design.externa.li`, and **Enforce HTTPS** once DNS
 validation completes. The tracked [`CNAME`](public/CNAME) contains
 `design.externa.li`; [`guide/public/.nojekyll`](public/.nojekyll) keeps GitHub
@@ -261,19 +268,21 @@ Pages from running Jekyll.
 
 Pages was enabled once by the repository admin with source `gh-pages` at `/`
 and custom domain `design.externa.li`; the successful workflow run
-[51598367370](https://github.com/ExterCode/ExterDesign/actions/runs/51598367370)
+[51817928978](https://github.com/ExterCode/ExterDesign/actions/runs/51817928978)
 published `guide/dist/` for commit
-`568b709d6caadb8f18899e53d001569c4447cf35`. Live verification in
+`5340418da780a47abde493f3158fcd46578be85f`. Live verification in
 [`qa/live-verification.json`](qa/live-verification.json) passed at
-`2026-12-24T13:55:02.706Z`: 61 guide pages, 23 examples, `/404.html`,
+`2026-12-25T17:07:06.285Z`: 61 guide pages, 23 examples, `/404.html`,
 `/definitely-missing-route/` (HTTP `404` custom page with `noindex`), 14 assets
 (`/CNAME`, `/.nojekyll`, `robots.txt`, `sitemap.xml`, search index, guide
-CSS/JS, versioned theme CSS/JS/font, brand icons/OG image), and
-`/components/button` → `/components/button/` (`301`), with `0` failures. Home
-checks confirmed the title, CSP meta, canonical URL, versioned theme CSS, no
-`cdn.externa.li` in the document, custom-domain CNAME, and `.nojekyll`. The
-follow-up QA-evidence commit only updates `guide/QA.md` and `guide/qa/` and
-produces the same static output.
+CSS/JS, versioned theme CSS/JS/font under `/assets/themes/ascii/v1.0.0/`, and
+brand icons/OG image), and `/components/button` ->
+`/components/button/` (`301`), with `0` failures. Home checks confirmed the
+`ExterDesign` title, header brand `design.externa.li`, footer `(c) ExterDesign`,
+CSP meta, canonical URL, versioned theme CSS under
+`/assets/themes/ascii/v1.0.0/`, English-only markup, no legacy host/header
+mentions, custom-domain CNAME, and `.nojekyll`. The follow-up QA-evidence commit
+only updates `guide/QA.md` and `guide/qa/` and produces the same static output.
 
 ## Commands run
 
@@ -303,7 +312,7 @@ node "$env:TEMP\opencode\interactions.cjs"    # tabs/modal/toast -> guide/qa/int
 node "$env:TEMP\opencode\smoke2.cjs"          # smoke + screenshots -> guide/qa/smoke-report.json
 node "$env:TEMP\opencode\routes-check.cjs"    # routes/status -> guide/qa/routes.json, routes.txt
 powershell -NoProfile -ExecutionPolicy Bypass -File "$env:TEMP\opencode\run-lighthouse.ps1"
-node "$env:TEMP\opencode\live-verify.cjs" 568b709d6caadb8f18899e53d001569c4447cf35
+node "$env:TEMP\opencode\live-verify.cjs" 5340418da780a47abde493f3158fcd46578be85f
 ```
 
 The harnesses are not runtime dependencies and are not part of the published
@@ -323,31 +332,32 @@ tokens, or routes change.
 
 - GitHub Pages cannot provide custom response headers; CSP is meta-delivered, and
   `frame-ancestors`, HSTS, and custom `Cache-Control` are not set by this site.
-- R2 publishing to `assets.externa.li` is optional and out of scope for this
-  publishing workflow; theme assets are self-hosted.
+- External media origins and R2 publishing are outside this deployment; theme
+  assets are self-hosted under `/assets/themes/ascii/v1.0.0/`.
 - Lighthouse audits four representative routes rather than all 61 pages; the
   smoke and output checks cover the full route set.
 - Axe incomplete nodes are manual-review heuristics rather than violations;
   keyboard, touch, token/contrast, and monochrome checks supplement the audit.
 - Inline prose and source-reference links rely on the WCAG 2.5.8 inline-link
   exception; standalone controls and navigation targets are audited at
-  `44×44` CSS px.
+  `44x44` CSS px.
 - Screenshots use Edge `--disable-lcd-text` to avoid ClearType color fringing;
   the strict monochrome pixel check depends on that flag.
 
 ## Evidence index
 
-- [`qa/report.json`](qa/report.json) — machine-readable QA aggregate.
-- `qa/build-log.txt` — final root and guide build/check log.
+- [`qa/report.json`](qa/report.json) - machine-readable QA aggregate.
+- `qa/build-log.txt` - final root and guide build/check log.
 - [`qa/axe-report.json`](qa/axe-report.json)
 - [`qa/keyboard-touch-report.json`](qa/keyboard-touch-report.json)
 - [`qa/interactions-report.json`](qa/interactions-report.json)
 - [`qa/smoke-report.json`](qa/smoke-report.json)
 - [`qa/routes.json`](qa/routes.json) and [`qa/routes.txt`](qa/routes.txt)
-- [`qa/live-verification.json`](qa/live-verification.json) — live GitHub Pages
-  route, asset, redirect, CNAME, CSP, and custom-404 verification
-- [`qa/lighthouse/`](qa/lighthouse/) — 8 Lighthouse JSON reports
-- [`qa/screenshots/`](qa/screenshots/) — 8 strictly monochrome PNG captures
+- [`qa/live-verification.json`](qa/live-verification.json) - live GitHub Pages
+  route, asset, redirect, CNAME, CSP, branding, English-only, and custom-404
+  verification
+- [`qa/lighthouse/`](qa/lighthouse/) - 8 Lighthouse JSON reports
+- [`qa/screenshots/`](qa/screenshots/) - 8 strictly monochrome PNG captures
 - [`guide-site/ACCEPTANCE.md`](../guide-site/ACCEPTANCE.md),
   [`guide-site/PAGES.md`](../guide-site/PAGES.md), and
   [`rules/review-checklist.md`](../rules/review-checklist.md)

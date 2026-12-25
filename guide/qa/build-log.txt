@@ -1,5 +1,5 @@
 design.externa.li build and check log
-generatedAt: 2026-12-25T16:50:08.014Z
+generatedAt: 2026-12-25T17:07:43.544Z
 node: v26.13.1
 npm: 11.20.0
 platform: Microsoft Windows NT 10.0.26300.0
@@ -31,85 +31,85 @@ $ npm.cmd run build
 > node scripts/generate-content.mjs && astro build
 
 guide data: 61 pages, 23 examples, 60 search entries, 79 tokens
-17:50:12 [types] Generated 102ms
-17:50:12 [build] output: "static"
-17:50:12 [build] mode: "static"
-17:50:12 [build] directory: D:\Developments\ExtDesign\guide\dist\
-17:50:12 [build] Collecting build info...
-17:50:12 [build] ✓ Completed in 124ms.
-17:50:12 [build] Building static entrypoints...
-17:50:12 [vite] ✓ built in 173ms
-17:50:12 [vite] ✓ built in 156ms
-17:50:12 [build] Rearranging server assets...
+18:07:47 [types] Generated 103ms
+18:07:47 [build] output: "static"
+18:07:47 [build] mode: "static"
+18:07:47 [build] directory: D:\Developments\ExtDesign\guide\dist\
+18:07:47 [build] Collecting build info...
+18:07:47 [build] ✓ Completed in 121ms.
+18:07:47 [build] Building static entrypoints...
+18:07:48 [vite] ✓ built in 161ms
+18:07:48 [vite] ✓ built in 188ms
+18:07:48 [build] Rearranging server assets...
 
  generating static routes 
-17:50:12   ├─ /404.html (+12ms) 
-17:50:12   ├─ /index.html (+4ms) 
-17:50:12   ├─ /foundations/principles/index.html (+5ms) 
-17:50:12   ├─ /foundations/brand-and-voice/index.html (+3ms) 
-17:50:12   ├─ /foundations/color/index.html (+3ms) 
-17:50:12   ├─ /foundations/typography/index.html (+2ms) 
-17:50:12   ├─ /foundations/spacing-layout/index.html (+2ms) 
-17:50:12   ├─ /foundations/borders-surfaces/index.html (+2ms) 
-17:50:12   ├─ /foundations/ascii-glyphs/index.html (+3ms) 
-17:50:12   ├─ /foundations/motion/index.html (+3ms) 
-17:50:12   ├─ /foundations/accessibility/index.html (+2ms) 
-17:50:12   ├─ /components/app-shell/index.html (+3ms) 
-17:50:12   ├─ /components/wordmark/index.html (+2ms) 
-17:50:12   ├─ /components/footer/index.html (+2ms) 
-17:50:12   ├─ /components/button/index.html (+2ms) 
-17:50:12   ├─ /components/link/index.html (+2ms) 
-17:50:12   ├─ /components/form-field/index.html (+2ms) 
-17:50:12   ├─ /components/input/index.html (+3ms) 
-17:50:12   ├─ /components/select/index.html (+2ms) 
-17:50:12   ├─ /components/checkbox-radio/index.html (+2ms) 
-17:50:12   ├─ /components/dropzone/index.html (+2ms) 
-17:50:12   ├─ /components/table/index.html (+2ms) 
-17:50:12   ├─ /components/card/index.html (+2ms) 
-17:50:12   ├─ /components/badge/index.html (+2ms) 
-17:50:12   ├─ /components/progress/index.html (+3ms) 
-17:50:12   ├─ /components/file-preview/index.html (+2ms) 
-17:50:12   ├─ /components/alert/index.html (+3ms) 
-17:50:12   ├─ /components/modal/index.html (+2ms) 
-17:50:12   ├─ /components/toast/index.html (+2ms) 
-17:50:12   ├─ /components/empty-state/index.html (+2ms) 
-17:50:12   ├─ /components/navigation/index.html (+2ms) 
-17:50:12   ├─ /components/tabs/index.html (+2ms) 
-17:50:12   ├─ /components/breadcrumb/index.html (+2ms) 
-17:50:12   ├─ /components/pagination/index.html (+2ms) 
-17:50:12   ├─ /patterns/upload/index.html (+3ms) 
-17:50:12   ├─ /patterns/file-view/index.html (+2ms) 
-17:50:12   ├─ /patterns/gallery/index.html (+2ms) 
-17:50:12   ├─ /patterns/auth/index.html (+2ms) 
-17:50:12   ├─ /patterns/admin/index.html (+2ms) 
-17:50:12   ├─ /patterns/error-pages/index.html (+2ms) 
-17:50:12   ├─ /rules/must/index.html (+2ms) 
-17:50:12   ├─ /rules/forbidden/index.html (+2ms) 
-17:50:12   ├─ /rules/review-checklist/index.html (+2ms) 
-17:50:12   ├─ /content/voice/index.html (+2ms) 
-17:50:12   ├─ /content/microcopy/index.html (+2ms) 
-17:50:12   ├─ /content/errors/index.html (+2ms) 
-17:50:12   ├─ /content/formats/index.html (+2ms) 
-17:50:12   ├─ /resources/cdn/index.html (+3ms) 
-17:50:12   ├─ /resources/csp/index.html (+2ms) 
-17:50:12   ├─ /resources/deployment/index.html (+3ms) 
-17:50:12   ├─ /resources/integration-share/index.html (+3ms) 
-17:50:12   ├─ /resources/changelog/index.html (+3ms) 
-17:50:12   ├─ /foundations/index.html (+2ms) 
-17:50:12   ├─ /components/index.html (+2ms) 
-17:50:12   ├─ /patterns/index.html (+2ms) 
-17:50:12   ├─ /resources/index.html (+5ms) 
-17:50:12   ├─ /rules/index.html (+2ms) 
-17:50:12   ├─ /content/index.html (+2ms) 
-17:50:12   ├─ /resources/tokens/index.html (+3ms) 
-17:50:12   ├─ /ai/index.html (+2ms) 
-17:50:12   ├─ /about/index.html (+2ms) 
-17:50:12   ├─ /search/index.html (+2ms) 
-17:50:12 ✓ Completed in 184ms.
+18:07:48   ├─ /404.html (+11ms) 
+18:07:48   ├─ /index.html (+4ms) 
+18:07:48   ├─ /foundations/principles/index.html (+4ms) 
+18:07:48   ├─ /foundations/brand-and-voice/index.html (+3ms) 
+18:07:48   ├─ /foundations/color/index.html (+3ms) 
+18:07:48   ├─ /foundations/typography/index.html (+3ms) 
+18:07:48   ├─ /foundations/spacing-layout/index.html (+2ms) 
+18:07:48   ├─ /foundations/borders-surfaces/index.html (+2ms) 
+18:07:48   ├─ /foundations/ascii-glyphs/index.html (+3ms) 
+18:07:48   ├─ /foundations/motion/index.html (+3ms) 
+18:07:48   ├─ /foundations/accessibility/index.html (+2ms) 
+18:07:48   ├─ /components/app-shell/index.html (+3ms) 
+18:07:48   ├─ /components/wordmark/index.html (+2ms) 
+18:07:48   ├─ /components/footer/index.html (+2ms) 
+18:07:48   ├─ /components/button/index.html (+2ms) 
+18:07:48   ├─ /components/link/index.html (+2ms) 
+18:07:48   ├─ /components/form-field/index.html (+3ms) 
+18:07:48   ├─ /components/input/index.html (+3ms) 
+18:07:48   ├─ /components/select/index.html (+2ms) 
+18:07:48   ├─ /components/checkbox-radio/index.html (+2ms) 
+18:07:48   ├─ /components/dropzone/index.html (+2ms) 
+18:07:48   ├─ /components/table/index.html (+3ms) 
+18:07:48   ├─ /components/card/index.html (+2ms) 
+18:07:48   ├─ /components/badge/index.html (+2ms) 
+18:07:48   ├─ /components/progress/index.html (+2ms) 
+18:07:48   ├─ /components/file-preview/index.html (+3ms) 
+18:07:48   ├─ /components/alert/index.html (+2ms) 
+18:07:48   ├─ /components/modal/index.html (+2ms) 
+18:07:48   ├─ /components/toast/index.html (+2ms) 
+18:07:48   ├─ /components/empty-state/index.html (+3ms) 
+18:07:48   ├─ /components/navigation/index.html (+2ms) 
+18:07:48   ├─ /components/tabs/index.html (+2ms) 
+18:07:48   ├─ /components/breadcrumb/index.html (+2ms) 
+18:07:48   ├─ /components/pagination/index.html (+2ms) 
+18:07:48   ├─ /patterns/upload/index.html (+3ms) 
+18:07:48   ├─ /patterns/file-view/index.html (+2ms) 
+18:07:48   ├─ /patterns/gallery/index.html (+2ms) 
+18:07:48   ├─ /patterns/auth/index.html (+2ms) 
+18:07:48   ├─ /patterns/admin/index.html (+2ms) 
+18:07:48   ├─ /patterns/error-pages/index.html (+2ms) 
+18:07:48   ├─ /rules/must/index.html (+3ms) 
+18:07:48   ├─ /rules/forbidden/index.html (+3ms) 
+18:07:48   ├─ /rules/review-checklist/index.html (+2ms) 
+18:07:48   ├─ /content/voice/index.html (+3ms) 
+18:07:48   ├─ /content/microcopy/index.html (+2ms) 
+18:07:48   ├─ /content/errors/index.html (+3ms) 
+18:07:48   ├─ /content/formats/index.html (+3ms) 
+18:07:48   ├─ /resources/cdn/index.html (+3ms) 
+18:07:48   ├─ /resources/csp/index.html (+2ms) 
+18:07:48   ├─ /resources/deployment/index.html (+2ms) 
+18:07:48   ├─ /resources/integration-share/index.html (+2ms) 
+18:07:48   ├─ /resources/changelog/index.html (+2ms) 
+18:07:48   ├─ /foundations/index.html (+2ms) 
+18:07:48   ├─ /components/index.html (+2ms) 
+18:07:48   ├─ /patterns/index.html (+2ms) 
+18:07:48   ├─ /resources/index.html (+5ms) 
+18:07:48   ├─ /rules/index.html (+3ms) 
+18:07:48   ├─ /content/index.html (+2ms) 
+18:07:48   ├─ /resources/tokens/index.html (+3ms) 
+18:07:48   ├─ /ai/index.html (+3ms) 
+18:07:48   ├─ /about/index.html (+2ms) 
+18:07:48   ├─ /search/index.html (+2ms) 
+18:07:48 ✓ Completed in 187ms.
 
-17:50:12 [build] ✓ Completed in 890ms.
-17:50:12 [build] 62 page(s) built in 1.02s
-17:50:12 [build] Complete!
+18:07:48 [build] ✓ Completed in 966ms.
+18:07:48 [build] 62 page(s) built in 1.09s
+18:07:48 [build] Complete!
 exitCode: 0
 
 ## Guide check
