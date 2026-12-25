@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>App shell — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <a class="ext-skip-link" href="#main">Skip to content</a>
+
+    <div class="ext-shell">
+      <div class="ext-backdrop" data-ext-backdrop="ambient" aria-hidden="true"></div>
+
+      <header class="ext-header">
+        <a class="ext-brand" href="/">
+          <span class="ext-brand__mark" aria-hidden="true">externa.li</span>
+          <span class="ext-sr-only">externa.li home</span>
+        </a>
+        <nav class="ext-nav" aria-label="Main">
+          <a class="ext-nav__link" href="/files" aria-current="page">
+            <span class="ext-nav__glyph" aria-hidden="true">&gt;</span>
+            files
+          </a>
+          <a class="ext-nav__link" href="/upload">upload</a>
+        </nav>
+        <a class="ext-header__action" href="/account">[ account ]</a>
+      </header>
+
+      <main class="ext-main" id="main" tabindex="-1">
+        <div class="ext-container">
+          <div class="ex__stack">
+            <p class="ex__label">COMPONENT / APP SHELL</p>
+            <h1 class="ex__title">App shell</h1>
+            <p class="ex__note">
+              The shell provides the page structure: skip link, sticky header,
+              main landmark, and footer. The ambient backdrop stays behind the
+              content and is never focusable.
+            </p>
+
+            <article class="ext-panel">
+              <header class="ext-panel__header">
+                <span class="ext-panel__glyph" aria-hidden="true">+</span>
+                <h2 class="ext-panel__title">FILES</h2>
+              </header>
+              <div class="ext-panel__body">
+                <p class="ext-panel__name">photo-2026-12-21.png</p>
+                <p class="ext-panel__meta">
+                  2.4 MB <span aria-hidden="true">|</span> IMG
+                  <span aria-hidden="true">|</span> expires in 7 days
+                </p>
+              </div>
+              <footer class="ext-panel__actions">
+                <a class="ext-button ext-button--ghost" href="#main">[ open ]</a>
+                <button class="ext-button ext-button--ghost" type="button">
+                  [ copy link ]
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </main>
+
+      <footer class="ext-footer">
+        <span class="ext-footer__note">2026 &copy; externa.li</span>
+        <span class="ext-footer__status">
+          <span aria-hidden="true">[ok]</span> operational
+        </span>
+        <nav class="ext-footer__nav" aria-label="Footer">
+          <a href="/privacy">privacy</a>
+          <a href="/terms">terms</a>
+          <a href="/status">status</a>
+        </nav>
+      </footer>
+    </div>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js" integrity="sha384-f08gQVJblKawG611hbaS+Ked4B//KQXp2ORcuaSHxJjcYLd9dQLf8E185vnE++cm"></script>
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+  </body>
+</html>

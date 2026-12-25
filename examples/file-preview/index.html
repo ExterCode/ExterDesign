@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>File preview — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / FILE PREVIEW</p>
+        <h1 class="ex__title">File preview</h1>
+        <p class="ex__note">
+          User content sits inside an opaque bordered frame with reserved
+          dimensions. Every type has a text fallback.
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="image-title">
+        <h2 id="image-title">IMAGE</h2>
+        <figure class="ext-preview">
+          <div class="ext-preview__frame">
+            <img
+              class="ext-preview__media"
+              src="/examples/assets/sample-image.svg"
+              alt="A sample grayscale landscape with a moon over mountains"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="ext-preview__meta">
+            <span class="ext-badge">IMG</span>
+            <span>2.4 MB</span>
+            <span aria-hidden="true">|</span>
+            <span>1920x1080</span>
+            <span aria-hidden="true">|</span>
+            <time datetime="2026-12-21">2026-12-21</time>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="ex__section" aria-labelledby="fallback-title">
+        <h2 id="fallback-title">FALLBACKS</h2>
+        <div class="ex__grid">
+          <figure class="ext-preview">
+            <div class="ext-preview__frame">
+              <div class="ex__stack">
+                <span class="ext-badge">PDF</span>
+                <span class="ex__meta">report-2026.pdf</span>
+                <a class="ext-button ext-button--ghost" href="#fallback-title">
+                  [ download ]
+                </a>
+              </div>
+            </div>
+            <figcaption class="ext-preview__meta">
+              <span>1.8 MB</span>
+              <span aria-hidden="true">|</span>
+              <span>PDF</span>
+            </figcaption>
+          </figure>
+
+          <figure class="ext-preview">
+            <div class="ext-preview__frame">
+              <div class="ex__stack">
+                <span class="ext-badge">BIN</span>
+                <span class="ex__meta">backup.tar.gz</span>
+                <a class="ext-button ext-button--ghost" href="#fallback-title">
+                  [ download ]
+                </a>
+              </div>
+            </div>
+            <figcaption class="ext-preview__meta">
+              <span>18.0 MB</span>
+              <span aria-hidden="true">|</span>
+              <span>GZ</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

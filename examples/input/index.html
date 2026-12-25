@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Input — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / INPUT</p>
+        <h1 class="ex__title">Input</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="text-title">
+        <h2 id="text-title">TEXT AND SEARCH</h2>
+        <div class="ex__stack">
+          <div class="ext-field">
+            <label class="ext-field__label" for="display-name">DISPLAY NAME</label>
+            <input
+              class="ext-input"
+              id="display-name"
+              name="display-name"
+              type="text"
+              autocomplete="name"
+              placeholder="Your name"
+            />
+          </div>
+
+          <div class="ext-field">
+            <label class="ext-field__label" for="search-files">SEARCH</label>
+            <input
+              class="ext-input"
+              id="search-files"
+              name="q"
+              type="search"
+              placeholder="File name or type"
+              aria-describedby="search-hint"
+            />
+            <p class="ext-field__hint" id="search-hint">
+              Search runs on the current list only.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="password-title">
+        <h2 id="password-title">PASSWORD</h2>
+        <div class="ex__stack">
+          <div class="ext-field">
+            <label class="ext-field__label" for="password">PASSWORD</label>
+            <div class="ext-input-group">
+              <input
+                class="ext-input"
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+              />
+              <button
+                class="ext-button ext-button--ghost"
+                type="button"
+                aria-pressed="false"
+                data-ext-password-toggle="password"
+              >
+                [ show ]
+              </button>
+            </div>
+            <p class="ext-field__hint">
+              Optional. Required to view the file.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="number-title">
+        <h2 id="number-title">NUMBER AND URL</h2>
+        <div class="ex__stack">
+          <div class="ext-field">
+            <label class="ext-field__label" for="download-limit">DOWNLOADS</label>
+            <input
+              class="ext-input"
+              id="download-limit"
+              name="download-limit"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              value="0"
+              aria-describedby="download-hint"
+            />
+            <p class="ext-field__hint" id="download-hint">
+              0 means unlimited.
+            </p>
+          </div>
+
+          <div class="ext-field">
+            <label class="ext-field__label" for="callback">CALLBACK URL</label>
+            <input
+              class="ext-input"
+              id="callback"
+              name="callback"
+              type="url"
+              inputmode="url"
+              placeholder="https://example.com/callback"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

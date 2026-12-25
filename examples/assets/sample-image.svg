@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Sample image: a moon over mountains">
+  <rect width="1920" height="1080" fill="#050505"/>
+  <rect x="0" y="0" width="1920" height="1080" fill="none" stroke="#333333" stroke-width="2"/>
+  <circle cx="1380" cy="280" r="140" fill="none" stroke="#dddddd" stroke-width="3"/>
+  <circle cx="1380" cy="280" r="110" fill="none" stroke="#777777" stroke-width="2"/>
+  <path d="M0 820 L340 560 L640 760 L920 480 L1240 780 L1560 600 L1920 840 L1920 1080 L0 1080 Z" fill="none" stroke="#bbbbbb" stroke-width="3"/>
+  <path d="M0 940 L280 760 L560 900 L840 700 L1180 940 L1500 780 L1920 980 L1920 1080 L0 1080 Z" fill="#111111" stroke="#555555" stroke-width="2"/>
+  <g fill="#dddddd" font-family="monospace" font-size="28">
+    <text x="80" y="120">SAMPLE IMAGE</text>
+    <text x="80" y="160" fill="#777777">1920 x 1080 / grayscale</text>
+  </g>
+  <g fill="#555555" font-family="monospace" font-size="18">
+    <text x="80" y="1020">+--------------------------------------------------------------+</text>
+    <text x="80" y="1044">| user content placeholder                                     |</text>
+    <text x="80" y="1068">+--------------------------------------------------------------+</text>
+  </g>
+</svg>

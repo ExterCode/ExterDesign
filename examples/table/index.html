@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Table — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / TABLE</p>
+        <h1 class="ex__title">Table</h1>
+        <p class="ex__note">
+          Sortable headers are buttons. The scroll region is focusable and
+          labelled, so keyboard users can reach columns on narrow screens.
+        </p>
+      </header>
+
+      <div class="ex__section">
+        <h2 id="files-title">FILES</h2>
+        <div
+          class="ext-table-wrap"
+          role="region"
+          aria-label="Files"
+          tabindex="0"
+        >
+          <table class="ext-table">
+            <caption class="ext-sr-only">
+              Files in your workspace
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" aria-sort="ascending">
+                  <button class="ext-table__sort" type="button">
+                    NAME <span aria-hidden="true">^</span>
+                  </button>
+                </th>
+                <th scope="col">TYPE</th>
+                <th scope="col">SIZE</th>
+                <th scope="col">MODIFIED</th>
+                <th scope="col"><span class="ext-sr-only">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <a class="ext-link" href="#files-title">photo-2026.png</a>
+                </th>
+                <td>IMG</td>
+                <td>2.4 MB</td>
+                <td><time datetime="2026-12-21">2026-12-21</time></td>
+                <td>
+                  <a class="ext-button ext-button--ghost" href="#files-title">
+                    [ open ]
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <a class="ext-link" href="#files-title">notes.txt</a>
+                </th>
+                <td>TXT</td>
+                <td>1.2 KB</td>
+                <td><time datetime="2026-12-20">2026-12-20</time></td>
+                <td>
+                  <a class="ext-button ext-button--ghost" href="#files-title">
+                    [ open ]
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <a class="ext-link" href="#files-title">archive.zip</a>
+                </th>
+                <td>ZIP</td>
+                <td>18.0 MB</td>
+                <td><time datetime="2026-12-19">2026-12-19</time></td>
+                <td>
+                  <a class="ext-button ext-button--ghost" href="#files-title">
+                    [ open ]
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

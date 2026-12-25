@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="../../assets/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Link — externali ascii</title>
+    <link rel="stylesheet" href="../src/css/externali-ascii.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / LINK</p>
+        <h1 class="ex__title">Link</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="inline-title">
+        <h2 id="inline-title">INLINE</h2>
+        <p class="ex__note">
+          Read the <a class="ext-link" href="#inline-title">upload guide</a> before
+          sending a file. The underline is the affordance; there is no color.
+        </p>
+      </section>
+
+      <section class="ex__section" aria-labelledby="variants-title">
+        <h2 id="variants-title">VARIANTS</h2>
+        <div class="ex__stack">
+          <a class="ext-link ext-link--quiet" href="#variants-title">
+            quiet link for metadata
+          </a>
+          <a
+            class="ext-link ext-link--external"
+            href="https://example.com"
+            rel="noreferrer"
+          >
+            documentation <span aria-hidden="true">-&gt;</span>
+          </a>
+          <a class="ext-link ext-link--back" href="#variants-title">
+            <span aria-hidden="true">&lt;-</span> files
+          </a>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="standalone-title">
+        <h2 id="standalone-title">STANDALONE TARGET</h2>
+        <p class="ex__note">
+          A standalone link keeps a 44px touch target, even when its text is
+          short.
+        </p>
+        <a class="ext-link ext-link--back" href="#standalone-title">
+          <span aria-hidden="true">&lt;-</span> back to files
+        </a>
+      </section>
+    </main>
+
+    <script type="module" src="../src/js/externali-ascii-cursor.js"></script>
+    <script type="module" src="example.js"></script>
+  </body>
+</html>

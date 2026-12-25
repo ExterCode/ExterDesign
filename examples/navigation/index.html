@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Navigation — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / NAVIGATION</p>
+        <h1 class="ex__title">Navigation</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="default-title">
+        <h2 id="default-title">DEFAULT</h2>
+        <nav class="ext-nav" aria-label="Main example">
+          <a class="ext-nav__link" href="#default-title" aria-current="page">
+            <span class="ext-nav__glyph" aria-hidden="true">&gt;</span>
+            files
+          </a>
+          <a class="ext-nav__link" href="#default-title">upload</a>
+          <a class="ext-nav__link" href="#default-title">account</a>
+        </nav>
+      </section>
+
+      <section class="ex__section" aria-labelledby="states-title">
+        <h2 id="states-title">STATES</h2>
+        <div class="ex__row">
+          <a class="ext-nav__link" href="#states-title">
+            <span class="ext-nav__glyph" aria-hidden="true">&gt;</span>
+            active
+          </a>
+          <a class="ext-nav__link" href="#states-title">default</a>
+          <a class="ext-nav__link" href="#states-title" aria-disabled="true">
+            disabled
+          </a>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="mobile-title">
+        <h2 id="mobile-title">MOBILE MENU</h2>
+        <p class="ex__note">
+          Below 480px the horizontal list collapses. The current item stays
+          visible and the rest move behind a text menu button.
+        </p>
+        <div class="ex__row">
+          <a class="ext-nav__link" href="#mobile-title" aria-current="page">
+            <span class="ext-nav__glyph" aria-hidden="true">&gt;</span>
+            files
+          </a>
+          <button class="ext-button ext-button--ghost" type="button" aria-expanded="false">
+            [ menu ]
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

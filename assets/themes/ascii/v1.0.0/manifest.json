@@ -1,0 +1,832 @@
+{
+  "name": "externali-ascii",
+  "version": "1.0.0",
+  "entrypoints": {
+    "css": "assets/themes/ascii/v1.0.0/css/externali-ascii.min.css",
+    "cursor": "assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
+    "backdrop": "assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
+    "font": "assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2"
+  },
+  "files": [
+    {
+      "path": "assets/themes/ascii/v1.0.0/css/externali-ascii.css",
+      "bytes": 34495,
+      "integrity": "sha384-yuMj4f9LSH3HraK40euO+gtjTHel8nVigOb8LbIw32XrzeCBfJYSIGKIcW2s3+ZB"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/css/externali-ascii.min.css",
+      "bytes": 27030,
+      "integrity": "sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/fonts/LICENSE",
+      "bytes": 4363,
+      "integrity": "sha384-2Zs4uYC2NFS1Pk4K/DPBLls16SRJBK+BX8wE/Y1KW3Mp/WOEzJw7lTg5pSJXh8O0"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2",
+      "bytes": 14648,
+      "integrity": "sha384-GJkL3EUhOkAtUCvjIYI9Ef7JXdM0MYba+RCBA0Isj2QXl2ljtn58xeJwuc4GkN5X"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.js",
+      "bytes": 11918,
+      "integrity": "sha384-xA38/XTbrOZjN+y7X6dCA8g7uSXwdEt5db/w0evM7YiNeYT8w01Tr8s7ylM1PxxS"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
+      "bytes": 5787,
+      "integrity": "sha384-f08gQVJblKawG611hbaS+Ked4B//KQXp2ORcuaSHxJjcYLd9dQLf8E185vnE++cm"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.js",
+      "bytes": 7285,
+      "integrity": "sha384-ACscUh3qX+PA3S1UOK/pEplqhwFKHUtWHnebMUWJFUNikFukOS6yGswdMFOvTPYf"
+    },
+    {
+      "path": "assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
+      "bytes": 3890,
+      "integrity": "sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"
+    }
+  ],
+  "integrity": {
+    "assets/themes/ascii/v1.0.0/css/externali-ascii.css": "sha384-yuMj4f9LSH3HraK40euO+gtjTHel8nVigOb8LbIw32XrzeCBfJYSIGKIcW2s3+ZB",
+    "assets/themes/ascii/v1.0.0/css/externali-ascii.min.css": "sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc",
+    "assets/themes/ascii/v1.0.0/fonts/LICENSE": "sha384-2Zs4uYC2NFS1Pk4K/DPBLls16SRJBK+BX8wE/Y1KW3Mp/WOEzJw7lTg5pSJXh8O0",
+    "assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2": "sha384-GJkL3EUhOkAtUCvjIYI9Ef7JXdM0MYba+RCBA0Isj2QXl2ljtn58xeJwuc4GkN5X",
+    "assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.js": "sha384-xA38/XTbrOZjN+y7X6dCA8g7uSXwdEt5db/w0evM7YiNeYT8w01Tr8s7ylM1PxxS",
+    "assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js": "sha384-f08gQVJblKawG611hbaS+Ked4B//KQXp2ORcuaSHxJjcYLd9dQLf8E185vnE++cm",
+    "assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.js": "sha384-ACscUh3qX+PA3S1UOK/pEplqhwFKHUtWHnebMUWJFUNikFukOS6yGswdMFOvTPYf",
+    "assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js": "sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"
+  },
+  "docs": [
+    {
+      "id": "asset/brand",
+      "title": "Brand assets",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "assets/brand/README.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "checklist/new-component",
+      "title": "Checklist — new component",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "checklists/new-component.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "checklist/page-review",
+      "title": "Checklist — page review",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "checklists/page-review.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "checklist/release",
+      "title": "Checklist — release",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "checklists/release.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "component/alert",
+      "title": "Alert",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/alert.md",
+      "examples": [
+        "code/examples/alert.html"
+      ],
+      "tokens": [
+        "--ext-line",
+        "--ext-fg",
+        "--ext-fg-muted",
+        "--ext-space-5"
+      ]
+    },
+    {
+      "id": "component/app-shell",
+      "title": "App shell",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/app-shell.md",
+      "examples": [
+        "code/examples/app-shell.html"
+      ],
+      "tokens": [
+        "--ext-bg",
+        "--ext-surface",
+        "--ext-container-xl",
+        "--ext-z-header"
+      ]
+    },
+    {
+      "id": "component/badge",
+      "title": "Badge and status",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/badge.md",
+      "examples": [
+        "code/examples/badge.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-fg-muted",
+        "--ext-line",
+        "--ext-font-size-xs"
+      ]
+    },
+    {
+      "id": "component/breadcrumb",
+      "title": "Breadcrumb",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/breadcrumb.md",
+      "examples": [
+        "code/examples/breadcrumb.html"
+      ],
+      "tokens": [
+        "--ext-fg-muted",
+        "--ext-fg",
+        "--ext-space-3"
+      ]
+    },
+    {
+      "id": "component/button",
+      "title": "Button",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/button.md",
+      "examples": [
+        "code/examples/button.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-line",
+        "--ext-space-3",
+        "--ext-duration-fast"
+      ]
+    },
+    {
+      "id": "component/card",
+      "title": "Card and panel",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/card.md",
+      "examples": [
+        "code/examples/card.html"
+      ],
+      "tokens": [
+        "--ext-line",
+        "--ext-surface",
+        "--ext-space-5",
+        "--ext-radius"
+      ]
+    },
+    {
+      "id": "component/checkbox-radio",
+      "title": "Checkbox and radio",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/checkbox-radio.md",
+      "examples": [
+        "code/examples/checkbox-radio.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-line",
+        "--ext-space-3",
+        "--ext-fg-subtle"
+      ]
+    },
+    {
+      "id": "component/dropzone",
+      "title": "Dropzone",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/dropzone.md",
+      "examples": [
+        "code/examples/dropzone.html"
+      ],
+      "tokens": [
+        "--ext-line",
+        "--ext-line-strong",
+        "--ext-surface",
+        "--ext-space-7"
+      ]
+    },
+    {
+      "id": "component/empty-state",
+      "title": "Empty state",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/empty-state.md",
+      "examples": [
+        "code/examples/empty-state.html"
+      ],
+      "tokens": [
+        "--ext-fg-muted",
+        "--ext-line",
+        "--ext-space-7"
+      ]
+    },
+    {
+      "id": "component/file-preview",
+      "title": "File preview",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/file-preview.md",
+      "examples": [
+        "code/examples/file-preview.html"
+      ],
+      "tokens": [
+        "--ext-line",
+        "--ext-surface",
+        "--ext-fg-muted",
+        "--ext-space-4"
+      ]
+    },
+    {
+      "id": "component/footer",
+      "title": "Footer",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/footer.md",
+      "examples": [
+        "code/examples/footer.html"
+      ],
+      "tokens": [
+        "--ext-fg-muted",
+        "--ext-fg-subtle",
+        "--ext-space-5"
+      ]
+    },
+    {
+      "id": "component/form-field",
+      "title": "Form field",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/form-field.md",
+      "examples": [
+        "code/examples/form-field.html"
+      ],
+      "tokens": [
+        "--ext-fg-muted",
+        "--ext-line",
+        "--ext-space-2",
+        "--ext-fg"
+      ]
+    },
+    {
+      "id": "component/input",
+      "title": "Input",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/input.md",
+      "examples": [
+        "code/examples/input.html"
+      ],
+      "tokens": [
+        "--ext-bg",
+        "--ext-fg",
+        "--ext-line",
+        "--ext-space-3"
+      ]
+    },
+    {
+      "id": "component/link",
+      "title": "Link",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/link.md",
+      "examples": [
+        "code/examples/link.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-fg-muted",
+        "--ext-line-strong"
+      ]
+    },
+    {
+      "id": "component/modal",
+      "title": "Modal",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/modal.md",
+      "examples": [
+        "code/examples/modal.html"
+      ],
+      "tokens": [
+        "--ext-surface-raised",
+        "--ext-surface-overlay",
+        "--ext-z-modal",
+        "--ext-space-6"
+      ]
+    },
+    {
+      "id": "component/navigation",
+      "title": "Navigation",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/navigation.md",
+      "examples": [
+        "code/examples/navigation.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-fg-muted",
+        "--ext-line",
+        "--ext-space-3"
+      ]
+    },
+    {
+      "id": "component/pagination",
+      "title": "Pagination",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/pagination.md",
+      "examples": [
+        "code/examples/pagination.html"
+      ],
+      "tokens": [
+        "--ext-fg-muted",
+        "--ext-fg",
+        "--ext-line",
+        "--ext-space-3"
+      ]
+    },
+    {
+      "id": "component/progress",
+      "title": "Progress",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/progress.md",
+      "examples": [
+        "code/examples/progress.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-line",
+        "--ext-fg-muted",
+        "--ext-font-size-sm"
+      ]
+    },
+    {
+      "id": "component/select",
+      "title": "Select",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/select.md",
+      "examples": [
+        "code/examples/select.html"
+      ],
+      "tokens": [
+        "--ext-bg",
+        "--ext-fg",
+        "--ext-line",
+        "--ext-space-3"
+      ]
+    },
+    {
+      "id": "component/table",
+      "title": "Table",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/table.md",
+      "examples": [
+        "code/examples/table.html"
+      ],
+      "tokens": [
+        "--ext-line",
+        "--ext-fg-muted",
+        "--ext-space-3",
+        "--ext-font-size-sm"
+      ]
+    },
+    {
+      "id": "component/tabs",
+      "title": "Tabs",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/tabs.md",
+      "examples": [
+        "code/examples/tabs.html"
+      ],
+      "tokens": [
+        "--ext-line",
+        "--ext-fg",
+        "--ext-fg-muted",
+        "--ext-space-4"
+      ]
+    },
+    {
+      "id": "component/template",
+      "title": "Component document template",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/_template.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "component/toast",
+      "title": "Toast",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/toast.md",
+      "examples": [
+        "code/examples/toast.html"
+      ],
+      "tokens": [
+        "--ext-surface-raised",
+        "--ext-line-strong",
+        "--ext-z-toast",
+        "--ext-space-4"
+      ]
+    },
+    {
+      "id": "component/wordmark",
+      "title": "Wordmark",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "components/wordmark.md",
+      "examples": [
+        "code/examples/wordmark.html"
+      ],
+      "tokens": [
+        "--ext-fg",
+        "--ext-font-mono",
+        "--ext-line-tight"
+      ]
+    },
+    {
+      "id": "content/errors",
+      "title": "Error messages",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "content/errors.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "content/formats",
+      "title": "Formats",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "content/formats.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "content/microcopy",
+      "title": "Microcopy",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "content/microcopy.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "content/voice",
+      "title": "Voice and tone",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "content/voice.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "contract/agents",
+      "title": "Agent contract",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "AGENTS.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "contract/ai-context",
+      "title": "AI context",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "AI-CONTEXT.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/accessibility",
+      "title": "Accessibility",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/accessibility.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/ascii-glyphs",
+      "title": "ASCII glyphs",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/ascii-glyphs.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/borders-surfaces",
+      "title": "Borders and surfaces",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/borders-surfaces.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/brand-and-voice",
+      "title": "Brand and voice",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/brand-and-voice.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/color",
+      "title": "Color",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/color.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/motion",
+      "title": "Motion",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/motion.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/principles",
+      "title": "Principles",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/principles.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/spacing-layout",
+      "title": "Spacing and layout",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/spacing-layout.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "foundation/typography",
+      "title": "Typography",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "foundations/typography.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide-site/acceptance",
+      "title": "Guide acceptance criteria",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide-site/ACCEPTANCE.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide-site/brief",
+      "title": "design.externa.li brief",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide-site/BRIEF.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide-site/features",
+      "title": "Guide features",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide-site/FEATURES.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide-site/information-architecture",
+      "title": "Guide information architecture",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide-site/INFORMATION-ARCHITECTURE.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide-site/pages",
+      "title": "Guide page specifications",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide-site/PAGES.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide/content-map",
+      "title": "Guide content map",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide/CONTENT_MAP.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide/qa",
+      "title": "Guide QA and evidence",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide/QA.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "guide/readme",
+      "title": "Guide site — design.externa.li",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "guide/README.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "implementation/cdn",
+      "title": "Asset layout and versioning",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "implementation/cdn.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "implementation/csp",
+      "title": "CSP and SRI",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "implementation/csp.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "implementation/deployment",
+      "title": "Deployment",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "implementation/deployment.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "implementation/integration-share",
+      "title": "Integration in share.externa.li",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "implementation/integration-share.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "pattern/admin",
+      "title": "Admin pattern",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "patterns/admin.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "pattern/auth",
+      "title": "Auth pattern",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "patterns/auth.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "pattern/error-pages",
+      "title": "Error pages",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "patterns/error-pages.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "pattern/file-view",
+      "title": "File view pattern",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "patterns/file-view.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "pattern/gallery",
+      "title": "Gallery pattern",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "patterns/gallery.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "pattern/upload",
+      "title": "Upload pattern",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "patterns/upload.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "prompt/build-guide",
+      "title": "Prompt — build design.externa.li",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "prompts/build-guide.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "prompt/implement-component",
+      "title": "Prompt — implement a component",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "prompts/implement-component.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "prompt/migrate-page",
+      "title": "Prompt — migrate a share page",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "prompts/migrate-page.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "prompt/review-ui",
+      "title": "Prompt — review a UI",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "prompts/review-ui.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "rule/forbidden",
+      "title": "Forbidden rules",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "rules/forbidden.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "rule/must",
+      "title": "Mandatory rules",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "rules/must.md",
+      "examples": [],
+      "tokens": []
+    },
+    {
+      "id": "rule/review-checklist",
+      "title": "Review checklist",
+      "status": "stable",
+      "version": "1.0.0",
+      "path": "rules/review-checklist.md",
+      "examples": [],
+      "tokens": []
+    }
+  ]
+}

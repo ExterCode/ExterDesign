@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Alert — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / ALERT</p>
+        <h1 class="ex__title">Alert</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="info-title">
+        <h2 id="info-title">INFO</h2>
+        <div class="ext-alert" role="status">
+          <p class="ext-alert__title">
+            <span class="ext-alert__glyph" aria-hidden="true">[i]</span>
+            EXPIRING SOON
+          </p>
+          <p class="ext-alert__body">
+            This link expires in 2 days. Extend it from the file settings.
+          </p>
+          <div class="ext-alert__actions">
+            <a class="ext-button ext-button--ghost" href="#info-title">
+              [ settings ]
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="success-title">
+        <h2 id="success-title">SUCCESS</h2>
+        <div class="ext-alert" role="status">
+          <p class="ext-alert__title">
+            <span class="ext-alert__glyph" aria-hidden="true">[ok]</span>
+            UPLOAD COMPLETE
+          </p>
+          <p class="ext-alert__body">
+            Two files are ready. Copy the share link from the file list.
+          </p>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="error-title">
+        <h2 id="error-title">ERROR</h2>
+        <div class="ext-alert ext-alert--error" role="alert">
+          <p class="ext-alert__title">
+            <span class="ext-alert__glyph" aria-hidden="true">[!]</span>
+            UPLOAD FAILED
+          </p>
+          <p class="ext-alert__body">
+            The file was not stored. Check your connection and try again.
+          </p>
+          <div class="ext-alert__actions">
+            <button class="ext-button ext-button--ghost" type="button">
+              [ retry ]
+            </button>
+            <button class="ext-button ext-button--ghost" type="button">
+              [ cancel ]
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="warning-title">
+        <h2 id="warning-title">WARNING</h2>
+        <div class="ext-alert ext-alert--warning" role="status">
+          <p class="ext-alert__title">
+            <span class="ext-alert__glyph" aria-hidden="true">[!]</span>
+            STORAGE ALMOST FULL
+          </p>
+          <p class="ext-alert__body">
+            You have used 9.4 GB of 10 GB. Delete unused files to keep
+            uploading.
+          </p>
+          <div class="ext-alert__actions">
+            <a class="ext-button ext-button--ghost" href="#warning-title">
+              [ open files ]
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

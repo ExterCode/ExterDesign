@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="../../assets/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Button — externali ascii</title>
+    <link rel="stylesheet" href="../src/css/externali-ascii.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / BUTTON</p>
+        <h1 class="ex__title">Button</h1>
+        <p class="ex__note">
+          One primary action per view. Secondary and ghost actions stay
+          lowercase; destructive actions carry [!] and the word.
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="variants-title">
+        <h2 id="variants-title">VARIANTS</h2>
+        <div class="ex__row">
+          <button class="ext-button ext-button--primary" type="button">
+            [ UPLOAD ]
+          </button>
+          <button class="ext-button" type="button">[ cancel ]</button>
+          <button class="ext-button ext-button--ghost" type="button">
+            [ copy link ]
+          </button>
+          <button class="ext-button ext-button--danger" type="button">
+            <span aria-hidden="true">[!]</span> delete
+          </button>
+          <button class="ext-button ext-button--icon" type="button">
+            <span aria-hidden="true">[x]</span>
+            <span class="ext-sr-only">Close</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="states-title">
+        <h2 id="states-title">STATES</h2>
+        <div class="ex__row">
+          <button class="ext-button" type="button">default</button>
+          <button class="ext-button" type="button" aria-busy="true" disabled>
+            uploading...
+          </button>
+          <button class="ext-button" type="button" disabled>disabled</button>
+          <button class="ext-button" type="button" aria-disabled="true">
+            aria-disabled
+          </button>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="link-title">
+        <h2 id="link-title">AS A LINK</h2>
+        <p class="ex__note">
+          Navigation uses an anchor with the button classes. Actions use a
+          native button.
+        </p>
+        <a class="ext-button ext-button--primary" href="#link-title">
+          [ OPEN FILES ]
+        </a>
+      </section>
+    </main>
+
+    <script type="module" src="../src/js/externali-ascii-cursor.js"></script>
+    <script type="module" src="example.js"></script>
+  </body>
+</html>

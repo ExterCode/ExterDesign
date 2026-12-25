@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Form field — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / FORM FIELD</p>
+        <h1 class="ex__title">Form field</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="default-title">
+        <h2 id="default-title">DEFAULT</h2>
+        <div class="ex__stack">
+          <div class="ext-field">
+            <label class="ext-field__label" for="file-name">
+              FILE NAME <span aria-hidden="true">*</span>
+            </label>
+            <input
+              class="ext-input"
+              id="file-name"
+              name="file-name"
+              type="text"
+              value="photo-2026-12-21.png"
+              required
+              aria-required="true"
+              aria-describedby="file-name-hint"
+            />
+            <p class="ext-field__hint" id="file-name-hint">
+              Shown on the share page. Keep the extension.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="error-title">
+        <h2 id="error-title">ERROR</h2>
+        <div class="ex__stack">
+          <div class="ext-field">
+            <label class="ext-field__label" for="file-name-error">
+              FILE NAME <span aria-hidden="true">*</span>
+            </label>
+            <input
+              class="ext-input"
+              id="file-name-error"
+              name="file-name-error"
+              type="text"
+              value="photo.heic"
+              required
+              aria-required="true"
+              aria-invalid="true"
+              aria-describedby="file-name-error-hint file-name-error-message"
+            />
+            <p class="ext-field__hint" id="file-name-error-hint">
+              JPG, PNG, WEBP, or GIF. Max 25 MB.
+            </p>
+            <p class="ext-field__error" id="file-name-error-message">
+              <span aria-hidden="true">[!]</span> Use a supported image format.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="disabled-title">
+        <h2 id="disabled-title">DISABLED</h2>
+        <div class="ex__stack">
+          <div class="ext-field">
+            <label class="ext-field__label" for="file-name-disabled">
+              FILE NAME
+            </label>
+            <input
+              class="ext-input"
+              id="file-name-disabled"
+              name="file-name-disabled"
+              type="text"
+              value="photo-2026-12-21.png"
+              disabled
+            />
+            <p class="ext-field__hint">This field is locked while uploading.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

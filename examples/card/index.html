@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Card and panel — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / CARD AND PANEL</p>
+        <h1 class="ex__title">Card and panel</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="default-title">
+        <h2 id="default-title">DEFAULT</h2>
+        <article class="ext-panel">
+          <header class="ext-panel__header">
+            <span class="ext-panel__glyph" aria-hidden="true">+</span>
+            <h3 class="ext-panel__title">FILE</h3>
+          </header>
+          <div class="ext-panel__body">
+            <p class="ext-panel__name">photo-2026-12-21.png</p>
+            <p class="ext-panel__meta">
+              2.4 MB <span aria-hidden="true">|</span> IMG
+              <span aria-hidden="true">|</span> expires in 7 days
+            </p>
+          </div>
+          <footer class="ext-panel__actions">
+            <a class="ext-button ext-button--ghost" href="#default-title">
+              [ open ]
+            </a>
+            <button class="ext-button ext-button--ghost" type="button">
+              [ copy link ]
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <section class="ex__section" aria-labelledby="variants-title">
+        <h2 id="variants-title">RAISED AND COMPACT</h2>
+        <div class="ex__grid">
+          <article class="ext-panel ext-panel--raised">
+            <header class="ext-panel__header">
+              <span class="ext-panel__glyph" aria-hidden="true">+</span>
+              <h3 class="ext-panel__title">RAISED</h3>
+            </header>
+            <div class="ext-panel__body">
+              <p class="ext-panel__meta">Used for overlay bodies and menus.</p>
+            </div>
+          </article>
+
+          <article class="ext-panel ext-panel--compact">
+            <header class="ext-panel__header">
+              <span class="ext-panel__glyph" aria-hidden="true">+</span>
+              <h3 class="ext-panel__title">COMPACT</h3>
+            </header>
+            <div class="ext-panel__body">
+              <p class="ext-panel__meta">Queue item, 12px padding.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

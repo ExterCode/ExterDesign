@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Badge and status — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / BADGE AND STATUS</p>
+        <h1 class="ex__title">Badge and status</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="types-title">
+        <h2 id="types-title">TYPES</h2>
+        <div class="ex__row">
+          <span class="ext-badge">IMG</span>
+          <span class="ext-badge">VID</span>
+          <span class="ext-badge">TXT</span>
+          <span class="ext-badge">ZIP</span>
+          <span class="ext-badge ext-badge--muted">private</span>
+          <span class="ext-badge ext-badge--count" aria-label="12 files">12</span>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="status-title">
+        <h2 id="status-title">STATUS</h2>
+        <div class="ex__row">
+          <span class="ext-badge ext-badge--status">
+            <span aria-hidden="true">[ok]</span> READY
+          </span>
+          <span class="ext-badge ext-badge--warning">
+            <span aria-hidden="true">[!]</span> EXPIRED
+          </span>
+          <span class="ext-badge ext-badge--muted">
+            <span aria-hidden="true">[i]</span> PROCESSING
+          </span>
+        </div>
+        <p class="ex__note">
+          The glyph is hidden from assistive technology; the word carries the
+          meaning.
+        </p>
+      </section>
+
+      <section class="ex__section" aria-labelledby="table-title">
+        <h2 id="table-title">IN CONTEXT</h2>
+        <div class="ext-panel ext-panel--compact">
+          <div class="ext-panel__body ex__row">
+            <span class="ext-badge">IMG</span>
+            <span class="ex__meta">photo-2026-12-21.png</span>
+            <span class="ext-badge ext-badge--status">
+              <span aria-hidden="true">[ok]</span> READY
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

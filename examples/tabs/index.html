@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Tabs — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / TABS</p>
+        <h1 class="ex__title">Tabs</h1>
+        <p class="ex__note">
+          Arrow keys move between tabs, Home and End jump to the edges. Only the
+          selected tab is in the tab order.
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="demo-title">
+        <h2 id="demo-title">FILE DETAIL</h2>
+        <div class="ext-tabs">
+          <div class="ext-tabs__list" role="tablist" aria-label="File sections">
+            <button
+              class="ext-tabs__tab"
+              type="button"
+              role="tab"
+              id="tab-details"
+              aria-selected="true"
+              aria-controls="panel-details"
+              tabindex="0"
+            >
+              details
+            </button>
+            <button
+              class="ext-tabs__tab"
+              type="button"
+              role="tab"
+              id="tab-settings"
+              aria-selected="false"
+              aria-controls="panel-settings"
+              tabindex="-1"
+            >
+              settings
+            </button>
+            <button
+              class="ext-tabs__tab"
+              type="button"
+              role="tab"
+              id="tab-activity"
+              aria-selected="false"
+              aria-controls="panel-activity"
+              tabindex="-1"
+            >
+              activity
+            </button>
+          </div>
+
+          <section
+            class="ext-tabs__panel"
+            role="tabpanel"
+            id="panel-details"
+            aria-labelledby="tab-details"
+            tabindex="0"
+          >
+            <p class="ex__note">
+              photo-2026-12-21.png is 2.4 MB, 1920x1080, uploaded 2026-12-21.
+            </p>
+          </section>
+
+          <section
+            class="ext-tabs__panel"
+            role="tabpanel"
+            id="panel-settings"
+            aria-labelledby="tab-settings"
+            tabindex="0"
+            hidden
+          >
+            <p class="ex__note">
+              Expires in 7 days. Password required. No download limit.
+            </p>
+          </section>
+
+          <section
+            class="ext-tabs__panel"
+            role="tabpanel"
+            id="panel-activity"
+            aria-labelledby="tab-activity"
+            tabindex="0"
+            hidden
+          >
+            <p class="ex__note">Downloaded 12 times since 2026-12-21.</p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

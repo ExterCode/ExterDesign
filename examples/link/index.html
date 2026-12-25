@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Link — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / LINK</p>
+        <h1 class="ex__title">Link</h1>
+      </header>
+
+      <section class="ex__section" aria-labelledby="inline-title">
+        <h2 id="inline-title">INLINE</h2>
+        <p class="ex__note">
+          Read the <a class="ext-link" href="#inline-title">upload guide</a> before
+          sending a file. The underline is the affordance; there is no color.
+        </p>
+      </section>
+
+      <section class="ex__section" aria-labelledby="variants-title">
+        <h2 id="variants-title">VARIANTS</h2>
+        <div class="ex__stack">
+          <a class="ext-link ext-link--quiet" href="#variants-title">
+            quiet link for metadata
+          </a>
+          <a
+            class="ext-link ext-link--external"
+            href="https://example.com"
+            rel="noreferrer"
+          >
+            documentation <span aria-hidden="true">-&gt;</span>
+          </a>
+          <a class="ext-link ext-link--back" href="#variants-title">
+            <span aria-hidden="true">&lt;-</span> files
+          </a>
+        </div>
+      </section>
+
+      <section class="ex__section" aria-labelledby="standalone-title">
+        <h2 id="standalone-title">STANDALONE TARGET</h2>
+        <p class="ex__note">
+          A standalone link keeps a 44px touch target, even when its text is
+          short.
+        </p>
+        <a class="ext-link ext-link--back" href="#standalone-title">
+          <span aria-hidden="true">&lt;-</span> back to files
+        </a>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

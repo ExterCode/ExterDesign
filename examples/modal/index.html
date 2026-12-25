@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Modal — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / MODAL</p>
+        <h1 class="ex__title">Modal</h1>
+        <p class="ex__note">
+          Native dialog, focus trapped by the platform, Escape closes, focus
+          returns to the opener. The destructive action is never focused first.
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="trigger-title">
+        <h2 id="trigger-title">TRIGGER</h2>
+        <div class="ex__row">
+          <button
+            class="ext-button ext-button--primary"
+            type="button"
+            data-ext-open="delete-dialog"
+          >
+            [!] delete file
+          </button>
+        </div>
+      </section>
+
+      <dialog
+        class="ext-modal"
+        id="delete-dialog"
+        aria-labelledby="delete-title"
+        aria-describedby="delete-copy"
+      >
+        <div class="ext-modal__body">
+          <h2 class="ext-modal__title" id="delete-title">DELETE FILE?</h2>
+          <p class="ext-modal__copy" id="delete-copy">
+            The link will stop working immediately. This cannot be undone.
+          </p>
+          <div class="ext-modal__actions">
+            <button class="ext-button ext-button--danger" type="button" data-ext-close>
+              <span aria-hidden="true">[!]</span> delete
+            </button>
+            <button
+              class="ext-button ext-button--ghost"
+              type="button"
+              data-ext-close
+              autofocus
+            >
+              [ cancel ]
+            </button>
+          </div>
+        </div>
+      </dialog>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>

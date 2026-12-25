@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-ext-theme="ascii">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <link rel="icon" href="/brand/externali-favicon.svg" type="image/svg+xml" />
+    <title>Dropzone — externali ascii</title>
+    <link rel="stylesheet" href="/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css" integrity="sha384-jo/CR2cFDHSrmiQLIB7hmisQAFku5wHzUtxTsUKEyfO4ydk6ewHWdGwhW4iQotcc" />
+    <link rel="stylesheet" href="/examples/assets/example.css" />
+  </head>
+  <body>
+    <main class="ex">
+      <header class="ex__head">
+        <p class="ex__label">COMPONENT / DROPZONE</p>
+        <h1 class="ex__title">Dropzone</h1>
+        <p class="ex__note">
+          The label wraps a focusable file input. Click and keyboard are the
+          mandatory paths; drag and drop is an enhancement.
+        </p>
+      </header>
+
+      <section class="ex__section" aria-labelledby="upload-title">
+        <h2 id="upload-title">UPLOAD</h2>
+
+        <label class="ext-dropzone" for="upload-input" data-ext-dropzone>
+          <span class="ext-dropzone__glyph" aria-hidden="true">[ + ]</span>
+          <span class="ext-dropzone__title">DROP FILES HERE</span>
+          <span class="ext-dropzone__hint">
+            or click to choose from your device
+          </span>
+          <span class="ext-dropzone__meta">
+            JPG PNG WEBP GIF <span aria-hidden="true">|</span> max 25 MB per file
+          </span>
+          <input
+            class="ext-dropzone__input"
+            id="upload-input"
+            name="files"
+            type="file"
+            multiple
+            accept="image/jpeg,image/png,image/webp,image/gif"
+          />
+        </label>
+
+        <p
+          class="ext-dropzone__status"
+          role="status"
+          aria-live="polite"
+          data-ext-dropzone-status
+        ></p>
+      </section>
+
+      <section class="ex__section" aria-labelledby="queue-title">
+        <h2 id="queue-title">QUEUE</h2>
+        <ul class="ex__list">
+          <li class="ext-panel ext-panel--compact">
+            <div class="ext-panel__body ex__row">
+              <span class="ext-badge">IMG</span>
+              <span class="ex__meta">photo.png</span>
+              <span class="ex__meta">2.4 MB</span>
+              <button
+                class="ext-button ext-button--ghost ext-button--icon"
+                type="button"
+              >
+                <span aria-hidden="true">[x]</span>
+                <span class="ext-sr-only">Remove photo.png from the queue</span>
+              </button>
+            </div>
+          </li>
+          <li class="ext-panel ext-panel--compact">
+            <div class="ext-panel__body ex__row">
+              <span class="ext-badge">TXT</span>
+              <span class="ex__meta">notes.txt</span>
+              <span class="ex__meta">1.2 KB</span>
+              <button
+                class="ext-button ext-button--ghost ext-button--icon"
+                type="button"
+              >
+                <span aria-hidden="true">[x]</span>
+                <span class="ext-sr-only">Remove notes.txt from the queue</span>
+              </button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <script type="module" src="/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js" integrity="sha384-59ob6WUtM8DzrjxU9jPRYCrxGmbqiE/K5cUSzbleee1cn7hsdLNe8spAEeCNmq3G"></script>
+    <script type="module" src="/examples/assets/example.js"></script>
+  </body>
+</html>
