@@ -1128,7 +1128,8 @@ html[data-ext-theme="ascii"] {
 }
 
 .ext-guide-hero__title {
-  display: block;
+  display: flex;
+  justify-content: center;
   margin: 0;
   color: var(--ext-fg);
   line-height: var(--ext-line-tight);
@@ -1144,8 +1145,11 @@ html[data-ext-theme="ascii"] {
 
 .ext-guide-wordmark-wide,
 .ext-guide-wordmark-stacked {
-  max-width: 100%;
-  overflow: hidden;
+  flex: 0 0 auto;
+  width: max-content;
+  max-width: none;
+  margin: 0;
+  overflow: visible;
 }
 
 .ext-guide-hero__mission {
@@ -1437,8 +1441,10 @@ html[data-ext-theme="ascii"] {
 
 .ext-guide-notfound__wordmark {
   display: block;
-  max-width: 100%;
-  overflow: hidden;
+  width: max-content;
+  max-width: none;
+  margin-inline: auto;
+  overflow: visible;
   color: var(--ext-fg);
 }
 

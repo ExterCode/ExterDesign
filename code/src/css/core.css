@@ -366,6 +366,7 @@
     );
     line-height: 0.8;
     letter-spacing: 0;
+    text-align: left;
     white-space: pre;
   }
 

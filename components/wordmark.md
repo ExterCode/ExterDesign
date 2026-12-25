@@ -48,12 +48,15 @@ The stacked variant replaces the wide one at `max-width: 700px` in portrait.
   );
   line-height: 0.8;
   letter-spacing: 0;
+  text-align: left;
   white-space: pre;
 }
 ```
 
 Set `--ext-cols` and `--ext-rows` on the art element. Do not use a fixed font
-size. Do not stretch the art with `transform: scale()`.
+size. Do not stretch the art with `transform: scale()`. Keep the art
+left-aligned inside its centered wrapper so lines with different lengths stay
+on the same column grid.
 
 ## Accessibility
 
