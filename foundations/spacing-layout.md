@@ -4,6 +4,7 @@ title: Spacing and layout
 status: stable
 version: 1.0.0
 summary_fr: Échelle d’espacement 4px, conteneurs, grille et points de rupture.
+summary_en: 4px spacing scale, containers, grid, and breakpoints.
 ---
 
 # Spacing and layout

@@ -4,6 +4,7 @@ title: Review checklist
 status: stable
 version: 1.0.0
 summary_fr: Grille de revue d’une page ou d’un composant, avec preuves et sévérités.
+summary_en: Review grid for a page or component, with evidence and severities.
 ---
 
 # Review checklist
@@ -106,9 +107,9 @@ summary_fr: Grille de revue d’une page ou d’un composant, avec preuves et s�
 
 ## Security and assets
 
-- [ ] `assets.externa.li` is the only code CDN. (`R-CODE-004`)
-- [ ] `cdn.externa.li` is never in `script-src`. (`R-CODE-005`)
-- [ ] User content is served from `cdn.externa.li`, not the app origin.
+- [ ] Design-system code comes only from `design.externa.li` or the app origin. (`R-CODE-004`)
+- [ ] A separate media origin is never in `script-src`. (`R-CODE-005`)
+- [ ] User content is served from a separate media origin, not the app origin.
 - [ ] No secrets, tokens, or user data in `design/` or logs. (`R-CODE-006`)
 - [ ] `design/` is not copied into `public/`. (`R-CODE-008`)
 - [ ] SRI and CORS are present for external CSS and JS.

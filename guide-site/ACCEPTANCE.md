@@ -22,7 +22,7 @@ summary_fr: Critères d’acceptation vérifiables pour design.externa.li.
 ## Content
 
 - [ ] Every foundation, component, and pattern page is present.
-- [ ] Every page has a summary and a French summary line.
+- [ ] Every page has an English summary; no French text is rendered.
 - [ ] Every component page follows `components/_template.md`.
 - [ ] Every code block is copyable and matches a real example.
 - [ ] Every token referenced exists in `tokens/tokens.json`.
@@ -72,9 +72,10 @@ summary_fr: Critères d’acceptation vérifiables pour design.externa.li.
 
 - [ ] CSP has no violations.
 - [ ] No inline scripts.
-- [ ] `assets.externa.li` is the only code CDN.
-- [ ] `cdn.externa.li` is not in `script-src`.
-- [ ] SRI on external CSS and JS.
+- [ ] Versioned design-system assets are self-hosted under
+      `/assets/themes/ascii/v<version>/`.
+- [ ] A separate media origin is not in `script-src`.
+- [ ] SRI is present on theme CSS and JS.
 - [ ] External links use `rel="noreferrer"` where appropriate.
 
 ## Evidence

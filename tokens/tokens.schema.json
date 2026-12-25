@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://assets.externa.li/themes/ascii/v1.0.0/tokens.schema.json",
+  "$id": "https://design.externa.li/assets/themes/ascii/v1.0.0/tokens.schema.json",
   "title": "externali ascii design tokens",
   "type": "object",
   "required": ["name", "version", "tokens"],

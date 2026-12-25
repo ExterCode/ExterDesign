@@ -4,6 +4,7 @@ title: Accessibility
 status: stable
 version: 1.0.0
 summary_fr: Exigences d’accessibilité pour tous les composants et toutes les pages.
+summary_en: Accessibility requirements for every component and page.
 ---
 
 # Accessibility

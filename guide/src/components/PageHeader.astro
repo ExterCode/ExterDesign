@@ -6,9 +6,7 @@ interface Props {
 const { page } = Astro.props;
 const showBreadcrumb =
   page.sectionKey === "components" || page.sectionKey === "patterns";
-const summaryEn =
-  page.summaryEn && page.summaryEn !== page.summaryFr ? page.summaryEn : "";
-const summaryFr = page.summaryFr || "";
+const summaryEn = page.summaryEn || "";
 const deprecated = page.status === "deprecated";
 const draft = page.status === "draft";
 ---
@@ -65,22 +63,5 @@ const draft = page.status === "draft";
       )
     }
   </p>
-  {
-    summaryEn ? (
-      <>
-        <p class="ext-guide-lede">{summaryEn}</p>
-        {summaryFr && (
-          <p class="ext-guide-fr" lang="fr">
-            {summaryFr}
-          </p>
-        )}
-      </>
-    ) : (
-      summaryFr && (
-        <p class="ext-guide-lede" lang="fr">
-          {summaryFr}
-        </p>
-      )
-    )
-  }
+  {summaryEn && <p class="ext-guide-lede">{summaryEn}</p>}
 </header>

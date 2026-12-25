@@ -4,6 +4,7 @@ title: Principles
 status: stable
 version: 1.0.0
 summary_fr: Les principes fondateurs du langage visuel ASCII d’externa.li.
+summary_en: Foundational principles of the externali ascii visual language.
 ---
 
 # Principles

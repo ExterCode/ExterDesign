@@ -4,6 +4,7 @@ title: Mandatory rules
 status: stable
 version: 1.0.0
 summary_fr: Règles obligatoires avec identifiants stables pour la revue et l’implémentation.
+summary_en: Mandatory rules with stable identifiers for review and implementation.
 ---
 
 # Mandatory rules

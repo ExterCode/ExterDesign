@@ -4,6 +4,7 @@ title: Gallery pattern
 status: stable
 version: 1.0.0
 summary_fr: Grille de fichiers, filtres, tri, pagination et visionneuse.
+summary_en: File grid, filters, sorting, pagination, and viewer.
 ---
 
 # Gallery pattern

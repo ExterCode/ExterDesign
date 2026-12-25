@@ -1,5 +1,5 @@
 # design.externa.li routes and status codes
-# generatedAt: 2026-12-24T13:40:11.456Z
+# generatedAt: 2026-12-25T16:50:41.100Z
 # designSystemVersion: 1.0.0
 # preview: http://127.0.0.1:4330 (static guide/dist)
 
@@ -99,10 +99,10 @@ STATUS EXPECT CATEGORY       ASSET
 200 200  asset         /search-index.json
 200 200  asset         /styles/externali-guide.css
 200 200  asset         /scripts/externali-guide.js
-200 200  asset         /themes/ascii/v1.0.0/css/externali-ascii.min.css
-200 200  asset         /themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js
-200 200  asset         /themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js
-200 200  asset         /themes/ascii/v1.0.0/fonts/ascii-mono.woff2
+200 200  asset         /assets/themes/ascii/v1.0.0/css/externali-ascii.min.css
+200 200  asset         /assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js
+200 200  asset         /assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js
+200 200  asset         /assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2
 200 200  asset         /brand/externali-favicon.svg
 200 200  asset         /brand/externali-apple-touch-icon.png
 200 200  asset         /brand/externali-og-ascii.png

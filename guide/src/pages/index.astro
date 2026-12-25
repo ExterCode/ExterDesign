@@ -4,7 +4,7 @@ import { site } from "../lib/site";
 
 const homePage = site.pages.find((page: any) => page.route === "/");
 const home = site.home;
-const title = "externali ascii — design system";
+const title = "ExterDesign — design system";
 const canonical = `${site.site}/`;
 ---
 
@@ -19,19 +19,23 @@ const canonical = `${site.site}/`;
     <header class="ext-guide-hero">
       <p class="ext-guide-eyebrow">{homePage.eyebrow}</p>
       <h1 class="ext-guide-hero__title" id="home-title">
-        <span class="ext-sr-only">externali ascii — design system</span>
-        <span class="ext-wordmark ext-guide-wordmark-wide" aria-hidden="true">
+        <span class="ext-sr-only">ExterDesign — design system</span>
+        <span
+          class="ext-wordmark ext-guide-wordmark-wide"
+          style={`--ext-cols: ${home.wordmarkCols}; --ext-rows: ${home.wordmarkRows}`}
+          aria-hidden="true"
+        >
           <span class="ext-wordmark__art">{home.wordmark}</span>
         </span>
         <span
           class="ext-wordmark ext-wordmark--stacked ext-guide-wordmark-stacked"
+          style={`--ext-cols: ${home.wordmarkStackedCols}; --ext-rows: ${home.wordmarkStackedRows}`}
           aria-hidden="true"
         >
           <span class="ext-wordmark__art">{home.wordmarkStacked}</span>
         </span>
       </h1>
       <p class="ext-guide-hero__mission">{home.mission}</p>
-      <p class="ext-guide-fr" lang="fr">{homePage.summaryFr}</p>
       <p class="ext-guide-hero__actions">
         <a class="ext-button ext-button--primary" href="/foundations/">[ start reading ]</a>
         <a class="ext-button" href="#quick-start">[ quick start ]</a>
@@ -42,7 +46,7 @@ const canonical = `${site.site}/`;
           <span aria-hidden="true">[ok]</span> v{site.version} / stable
         </span>
         <a class="ext-link ext-guide-hero__link" href="/resources/changelog/">Changelog</a>
-        <a class="ext-link ext-guide-hero__link" href="/resources/cdn/">CDN</a>
+        <a class="ext-link ext-guide-hero__link" href="/resources/cdn/">Asset layout</a>
         <a class="ext-link ext-guide-hero__link" href="/resources/csp/">CSP and SRI</a>
         <a class="ext-link ext-guide-hero__link" href={site.repoUrl} rel="noreferrer">
           GitHub source
@@ -62,8 +66,8 @@ const canonical = `${site.site}/`;
         <ol class="ext-guide-steps">
           <li>
             <strong>Install or vendor the built assets.</strong> Publish
-            <code>code/dist/</code> under the versioned theme path on
-            <code>assets.externa.li</code>, or copy it next to your app.
+            <code>code/dist/</code> under <code>/assets/themes/ascii/v&lt;version&gt;/</code>
+            on <code>design.externa.li</code>, or copy it next to your app.
           </li>
           <li>
             <strong>Set the theme on the root element.</strong>

@@ -4,6 +4,7 @@ title: Auth pattern
 status: stable
 version: 1.0.0
 summary_fr: Connexion, inscription et récupération de compte, formulaire court et clair.
+summary_en: Sign in, sign up, and account recovery with short, clear forms.
 ---
 
 # Auth pattern

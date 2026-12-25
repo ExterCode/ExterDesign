@@ -71,7 +71,7 @@ design.externa.li
 - Desktop: fixed left sidebar, 260px, scrollable, grouped by section.
 - Mobile: a `[ menu ]` button opens a drawer; the current page is always
   visible.
-- Top bar: brand `externa.li/design`, search, version badge.
+- Top bar: brand `design.externa.li`, search, version badge.
 - Right side: table of contents on pages with `h2`/`h3`, sticky below the top
   bar.
 - Breadcrumbs on component and pattern pages.
@@ -102,7 +102,7 @@ related: [link, form-field]
 
 The guide adds:
 
-- `summary_fr` from the source doc;
+- `summary_en` from the source doc;
 - `source` path in the design folder;
 - `examples` list;
 - `tokens` list;
@@ -133,7 +133,7 @@ The guide adds:
 
 ## Content ordering
 
-1. Summary and French summary.
+1. Summary.
 2. Status and version.
 3. Anatomy or example.
 4. Usage rules.

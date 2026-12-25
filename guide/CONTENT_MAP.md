@@ -85,7 +85,7 @@ and examples under `/examples/<id>/` are built from `code/examples/<id>.html`.
 
 | Output | Source |
 | --- | --- |
-| `/themes/ascii/v1.0.0/*` | `code/dist/*` built from `code/src/`, `tokens/tokens.json`, `assets/fonts/` |
+| `/assets/themes/ascii/v1.0.0/*` | `code/dist/*` built from `code/src/`, `tokens/tokens.json`, `assets/fonts/` |
 | `/examples/<id>/` | `code/examples/<id>.html` + `code/examples/assets/` |
 | `/search-index.json` | Generated from all guide pages (60 entries) |
 | `/sitemap.xml`, `/robots.txt` | Generated from indexable routes; excludes `/search/` and 404 |

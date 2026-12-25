@@ -1,5 +1,5 @@
 design.externa.li build and check log
-generatedAt: 2026-12-24T13:55:38.039Z
+generatedAt: 2026-12-25T16:50:08.014Z
 node: v26.13.1
 npm: 11.20.0
 platform: Microsoft Windows NT 10.0.26300.0
@@ -31,85 +31,85 @@ $ npm.cmd run build
 > node scripts/generate-content.mjs && astro build
 
 guide data: 61 pages, 23 examples, 60 search entries, 79 tokens
-14:55:42 [types] Generated 69ms
-14:55:42 [build] output: "static"
-14:55:42 [build] mode: "static"
-14:55:42 [build] directory: D:\Developments\ExtDesign\guide\dist\
-14:55:42 [build] Collecting build info...
-14:55:42 [build] ✓ Completed in 85ms.
-14:55:42 [build] Building static entrypoints...
-14:55:42 [vite] ✓ built in 150ms
-14:55:42 [vite] ✓ built in 177ms
-14:55:43 [build] Rearranging server assets...
+17:50:12 [types] Generated 102ms
+17:50:12 [build] output: "static"
+17:50:12 [build] mode: "static"
+17:50:12 [build] directory: D:\Developments\ExtDesign\guide\dist\
+17:50:12 [build] Collecting build info...
+17:50:12 [build] ✓ Completed in 124ms.
+17:50:12 [build] Building static entrypoints...
+17:50:12 [vite] ✓ built in 173ms
+17:50:12 [vite] ✓ built in 156ms
+17:50:12 [build] Rearranging server assets...
 
  generating static routes 
-14:55:43   ├─ /404.html (+12ms) 
-14:55:43   ├─ /index.html (+5ms) 
-14:55:43   ├─ /foundations/principles/index.html (+5ms) 
-14:55:43   ├─ /foundations/brand-and-voice/index.html (+3ms) 
-14:55:43   ├─ /foundations/color/index.html (+4ms) 
-14:55:43   ├─ /foundations/typography/index.html (+3ms) 
-14:55:43   ├─ /foundations/spacing-layout/index.html (+3ms) 
-14:55:43   ├─ /foundations/borders-surfaces/index.html (+3ms) 
-14:55:43   ├─ /foundations/ascii-glyphs/index.html (+3ms) 
-14:55:43   ├─ /foundations/motion/index.html (+3ms) 
-14:55:43   ├─ /foundations/accessibility/index.html (+2ms) 
-14:55:43   ├─ /components/app-shell/index.html (+4ms) 
-14:55:43   ├─ /components/wordmark/index.html (+3ms) 
-14:55:43   ├─ /components/footer/index.html (+3ms) 
-14:55:43   ├─ /components/button/index.html (+2ms) 
-14:55:43   ├─ /components/link/index.html (+3ms) 
-14:55:43   ├─ /components/form-field/index.html (+3ms) 
-14:55:43   ├─ /components/input/index.html (+2ms) 
-14:55:43   ├─ /components/select/index.html (+3ms) 
-14:55:43   ├─ /components/checkbox-radio/index.html (+3ms) 
-14:55:43   ├─ /components/dropzone/index.html (+3ms) 
-14:55:43   ├─ /components/table/index.html (+2ms) 
-14:55:43   ├─ /components/card/index.html (+2ms) 
-14:55:43   ├─ /components/badge/index.html (+2ms) 
-14:55:43   ├─ /components/progress/index.html (+3ms) 
-14:55:43   ├─ /components/file-preview/index.html (+2ms) 
-14:55:43   ├─ /components/alert/index.html (+3ms) 
-14:55:43   ├─ /components/modal/index.html (+3ms) 
-14:55:43   ├─ /components/toast/index.html (+3ms) 
-14:55:43   ├─ /components/empty-state/index.html (+3ms) 
-14:55:43   ├─ /components/navigation/index.html (+2ms) 
-14:55:43   ├─ /components/tabs/index.html (+3ms) 
-14:55:43   ├─ /components/breadcrumb/index.html (+3ms) 
-14:55:43   ├─ /components/pagination/index.html (+4ms) 
-14:55:43   ├─ /patterns/upload/index.html (+4ms) 
-14:55:43   ├─ /patterns/file-view/index.html (+3ms) 
-14:55:43   ├─ /patterns/gallery/index.html (+5ms) 
-14:55:43   ├─ /patterns/auth/index.html (+3ms) 
-14:55:43   ├─ /patterns/admin/index.html (+3ms) 
-14:55:43   ├─ /patterns/error-pages/index.html (+3ms) 
-14:55:43   ├─ /rules/must/index.html (+3ms) 
-14:55:43   ├─ /rules/forbidden/index.html (+3ms) 
-14:55:43   ├─ /rules/review-checklist/index.html (+3ms) 
-14:55:43   ├─ /content/voice/index.html (+3ms) 
-14:55:43   ├─ /content/microcopy/index.html (+3ms) 
-14:55:43   ├─ /content/errors/index.html (+4ms) 
-14:55:43   ├─ /content/formats/index.html (+4ms) 
-14:55:43   ├─ /resources/cdn/index.html (+3ms) 
-14:55:43   ├─ /resources/csp/index.html (+3ms) 
-14:55:43   ├─ /resources/deployment/index.html (+2ms) 
-14:55:43   ├─ /resources/integration-share/index.html (+3ms) 
-14:55:43   ├─ /resources/changelog/index.html (+2ms) 
-14:55:43   ├─ /foundations/index.html (+2ms) 
-14:55:43   ├─ /components/index.html (+3ms) 
-14:55:43   ├─ /patterns/index.html (+2ms) 
-14:55:43   ├─ /resources/index.html (+2ms) 
-14:55:43   ├─ /rules/index.html (+2ms) 
-14:55:43   ├─ /content/index.html (+2ms) 
-14:55:43   ├─ /resources/tokens/index.html (+3ms) 
-14:55:43   ├─ /ai/index.html (+4ms) 
-14:55:43   ├─ /about/index.html (+6ms) 
-14:55:43   ├─ /search/index.html (+3ms) 
-14:55:43 ✓ Completed in 218ms.
+17:50:12   ├─ /404.html (+12ms) 
+17:50:12   ├─ /index.html (+4ms) 
+17:50:12   ├─ /foundations/principles/index.html (+5ms) 
+17:50:12   ├─ /foundations/brand-and-voice/index.html (+3ms) 
+17:50:12   ├─ /foundations/color/index.html (+3ms) 
+17:50:12   ├─ /foundations/typography/index.html (+2ms) 
+17:50:12   ├─ /foundations/spacing-layout/index.html (+2ms) 
+17:50:12   ├─ /foundations/borders-surfaces/index.html (+2ms) 
+17:50:12   ├─ /foundations/ascii-glyphs/index.html (+3ms) 
+17:50:12   ├─ /foundations/motion/index.html (+3ms) 
+17:50:12   ├─ /foundations/accessibility/index.html (+2ms) 
+17:50:12   ├─ /components/app-shell/index.html (+3ms) 
+17:50:12   ├─ /components/wordmark/index.html (+2ms) 
+17:50:12   ├─ /components/footer/index.html (+2ms) 
+17:50:12   ├─ /components/button/index.html (+2ms) 
+17:50:12   ├─ /components/link/index.html (+2ms) 
+17:50:12   ├─ /components/form-field/index.html (+2ms) 
+17:50:12   ├─ /components/input/index.html (+3ms) 
+17:50:12   ├─ /components/select/index.html (+2ms) 
+17:50:12   ├─ /components/checkbox-radio/index.html (+2ms) 
+17:50:12   ├─ /components/dropzone/index.html (+2ms) 
+17:50:12   ├─ /components/table/index.html (+2ms) 
+17:50:12   ├─ /components/card/index.html (+2ms) 
+17:50:12   ├─ /components/badge/index.html (+2ms) 
+17:50:12   ├─ /components/progress/index.html (+3ms) 
+17:50:12   ├─ /components/file-preview/index.html (+2ms) 
+17:50:12   ├─ /components/alert/index.html (+3ms) 
+17:50:12   ├─ /components/modal/index.html (+2ms) 
+17:50:12   ├─ /components/toast/index.html (+2ms) 
+17:50:12   ├─ /components/empty-state/index.html (+2ms) 
+17:50:12   ├─ /components/navigation/index.html (+2ms) 
+17:50:12   ├─ /components/tabs/index.html (+2ms) 
+17:50:12   ├─ /components/breadcrumb/index.html (+2ms) 
+17:50:12   ├─ /components/pagination/index.html (+2ms) 
+17:50:12   ├─ /patterns/upload/index.html (+3ms) 
+17:50:12   ├─ /patterns/file-view/index.html (+2ms) 
+17:50:12   ├─ /patterns/gallery/index.html (+2ms) 
+17:50:12   ├─ /patterns/auth/index.html (+2ms) 
+17:50:12   ├─ /patterns/admin/index.html (+2ms) 
+17:50:12   ├─ /patterns/error-pages/index.html (+2ms) 
+17:50:12   ├─ /rules/must/index.html (+2ms) 
+17:50:12   ├─ /rules/forbidden/index.html (+2ms) 
+17:50:12   ├─ /rules/review-checklist/index.html (+2ms) 
+17:50:12   ├─ /content/voice/index.html (+2ms) 
+17:50:12   ├─ /content/microcopy/index.html (+2ms) 
+17:50:12   ├─ /content/errors/index.html (+2ms) 
+17:50:12   ├─ /content/formats/index.html (+2ms) 
+17:50:12   ├─ /resources/cdn/index.html (+3ms) 
+17:50:12   ├─ /resources/csp/index.html (+2ms) 
+17:50:12   ├─ /resources/deployment/index.html (+3ms) 
+17:50:12   ├─ /resources/integration-share/index.html (+3ms) 
+17:50:12   ├─ /resources/changelog/index.html (+3ms) 
+17:50:12   ├─ /foundations/index.html (+2ms) 
+17:50:12   ├─ /components/index.html (+2ms) 
+17:50:12   ├─ /patterns/index.html (+2ms) 
+17:50:12   ├─ /resources/index.html (+5ms) 
+17:50:12   ├─ /rules/index.html (+2ms) 
+17:50:12   ├─ /content/index.html (+2ms) 
+17:50:12   ├─ /resources/tokens/index.html (+3ms) 
+17:50:12   ├─ /ai/index.html (+2ms) 
+17:50:12   ├─ /about/index.html (+2ms) 
+17:50:12   ├─ /search/index.html (+2ms) 
+17:50:12 ✓ Completed in 184ms.
 
-14:55:43 [build] ✓ Completed in 969ms.
-14:55:43 [build] 62 page(s) built in 1.06s
-14:55:43 [build] Complete!
+17:50:12 [build] ✓ Completed in 890ms.
+17:50:12 [build] 62 page(s) built in 1.02s
+17:50:12 [build] Complete!
 exitCode: 0
 
 ## Guide check
@@ -118,7 +118,7 @@ $ npm.cmd run check
 > @externali/guide@1.0.0 check
 > node scripts/check-pages-output.mjs
 
-ok: 61 pages, 23 examples, 8334 internal links, 66 external links, 62 HTML pages, 13989 checks
-budgets: guide CSS 42.7 KB / 60 KB, guide JS 5.3 KB gzip / 20 KB
+ok: 61 pages, 23 examples, 8334 internal links, 66 external links, 62 HTML pages, 15203 checks
+budgets: guide CSS 42.3 KB / 60 KB, guide JS 5.3 KB gzip / 20 KB
 exitCode: 0
 

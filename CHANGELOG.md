@@ -27,5 +27,5 @@ project uses [Semantic Versioning](https://semver.org/).
 ### Notes
 
 - The dormant neon theme is intentionally excluded.
-- `assets.externa.li` is reserved for code; `cdn.externa.li` is reserved for
-  user media.
+- Versioned assets are published under `/assets/themes/ascii/v<version>/` on
+  `design.externa.li`; user media belongs on a separate origin.

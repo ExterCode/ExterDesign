@@ -1,35 +1,36 @@
 ---
 id: implementation/cdn
-title: CDN layout and versioning
+title: Asset layout and versioning
 status: stable
 version: 1.0.0
-summary_fr: Arborescence CDN sur assets.externa.li, versionnement SemVer, cache immutable.
+summary_fr: Arborescence des assets versionnés sur design.externa.li, versionnement SemVer, cache immutable.
+summary_en: Versioned asset layout on design.externa.li, SemVer, and immutable cache.
 ---
 
-# CDN layout and versioning
+# Asset layout and versioning
 
-> **FR —** Le code du design system vit sur `assets.externa.li`. Le contenu
-> utilisateur reste sur `cdn.externa.li`. Les versions publiées sont immuables.
+> **FR —** Les assets du design system sont servis sous un chemin versionné sur
+> `design.externa.li`. Les versions publiées sont immuables.
 
 ## Origins
 
 | Origin | Role | CSP |
 | --- | --- | --- |
-| `assets.externa.li` | design-system code: CSS, JS, fonts, manifest | `style-src`, `script-src`, `font-src` |
-| `cdn.externa.li` | user media and uploads | `img-src`, `media-src`, `connect-src` only |
-| `design.externa.li` | documentation site | not referenced by apps |
+| `design.externa.li` | versioned design-system assets and documentation | `style-src`, `script-src`, `font-src` |
+| app origin | application code and user media | `script-src`, `img-src`, `media-src`, `connect-src` |
 
-Never allow `cdn.externa.li` in `script-src` or `style-src`. Never serve
-uploaded files from `assets.externa.li`.
+Serve user uploads from a separate media origin when one exists; never allow a
+media origin in `script-src` or `style-src`. Never serve uploaded files from the
+same origin that serves design-system code.
 
 ## Paths
 
 ```text
-https://assets.externa.li/themes/ascii/v1.0.0/css/externali-ascii.min.css
-https://assets.externa.li/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js
-https://assets.externa.li/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js
-https://assets.externa.li/themes/ascii/v1.0.0/fonts/ascii-mono.woff2
-https://assets.externa.li/themes/ascii/v1.0.0/manifest.json
+https://design.externa.li/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css
+https://design.externa.li/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js
+https://design.externa.li/assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js
+https://design.externa.li/assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2
+https://design.externa.li/assets/themes/ascii/v1.0.0/manifest.json
 ```
 
 Rules:
@@ -64,8 +65,9 @@ Content-Type: text/css; charset=utf-8
 Access-Control-Allow-Origin: https://share.externa.li
 ```
 
-For fonts and files used with `integrity`, CORS is required. Allowlist the known
-consumer origins; do not use `*` if you can avoid it.
+For fonts and files used with `integrity`, CORS is required when they are
+loaded cross-origin. Allowlist the known consumer origins; do not use `*` if
+you can avoid it.
 
 For an alias `v1`:
 
@@ -83,13 +85,13 @@ hashes. Consumers should copy the SRI hash from the manifest into their HTML.
   "name": "externali-ascii",
   "version": "1.0.0",
   "entrypoints": {
-    "css": "themes/ascii/v1.0.0/css/externali-ascii.min.css",
-    "cursor": "themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
-    "backdrop": "themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
-    "font": "themes/ascii/v1.0.0/fonts/ascii-mono.woff2"
+    "css": "assets/themes/ascii/v1.0.0/css/externali-ascii.min.css",
+    "cursor": "assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
+    "backdrop": "assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
+    "font": "assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2"
   },
   "integrity": {
-    "themes/ascii/v1.0.0/css/externali-ascii.min.css": "sha384-..."
+    "assets/themes/ascii/v1.0.0/css/externali-ascii.min.css": "sha384-..."
   }
 }
 ```
@@ -106,5 +108,5 @@ hashes. Consumers should copy the SRI hash from the manifest into their HTML.
 
 ## No directory listing
 
-The bucket root and theme directories must not expose an HTML index. Unknown
+The asset root and theme directories must not expose an HTML index. Unknown
 paths return 404 with no body or a plain text body.

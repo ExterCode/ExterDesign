@@ -17,7 +17,7 @@ const GENERATED = path.join(GUIDE_ROOT, ".generated");
 const GENERATED_PUBLIC = path.join(GENERATED, "public");
 
 const SITE = "https://design.externa.li";
-const SITE_NAME = "externali ascii";
+const SITE_NAME = "ExterDesign";
 const REPO_URL = "https://github.com/ExterCode/ExterDesign";
 const VERSION = (await readFile(path.join(ROOT, "VERSION"), "utf8")).trim();
 const DESIGN_SYSTEM_VERSION = (await readFile(path.join(GUIDE_ROOT, "DESIGN_SYSTEM_VERSION"), "utf8")).trim();
@@ -26,7 +26,7 @@ if (DESIGN_SYSTEM_VERSION !== VERSION) {
     `guide/DESIGN_SYSTEM_VERSION (${DESIGN_SYSTEM_VERSION}) does not match VERSION (${VERSION})`,
   );
 }
-const ASSET_PREFIX = `themes/ascii/v${VERSION}`;
+const ASSET_PREFIX = `assets/themes/ascii/v${VERSION}`;
 
 const CSP = [
   "default-src 'self'",
@@ -234,6 +234,61 @@ async function copyFileToPublic(relativeSource, relativeTarget = relativeSource)
   await cp(from, to, { recursive: true, force: true });
 }
 
+function englishOnlySource(raw) {
+  const normalized = normalizeNewlines(raw);
+  let frontmatter = "";
+  let body = normalized;
+  const match = normalized.match(/^---\n([\s\S]*?)\n---\n?/);
+  if (match) {
+    const kept = match[1]
+      .split("\n")
+      .filter((line) => !/^summary_fr\s*:/.test(line))
+      .join("\n");
+    frontmatter = `---\n${kept}\n---\n`;
+    body = normalized.slice(match[0].length);
+  }
+  const lines = body.split("\n");
+  const headingIndex = lines.findIndex((line) => /^#\s+/.test(line));
+  if (headingIndex !== -1) {
+    let index = headingIndex + 1;
+    while (index < lines.length && !lines[index].trim()) index += 1;
+    if (index < lines.length && /^>\s*\*\*FR\b/.test(lines[index])) {
+      let end = index;
+      while (end < lines.length && /^>/.test(lines[end])) end += 1;
+      while (end < lines.length && !lines[end].trim()) end += 1;
+      lines.splice(headingIndex + 1, end - (headingIndex + 1));
+    }
+  }
+  return `${frontmatter}${lines.join("\n")}`;
+}
+
+async function copyEnglishSource(relativeSource, relativeTarget) {
+  const raw = await readFile(path.join(ROOT, relativeSource), "utf8");
+  const to = path.join(GENERATED_PUBLIC, relativeTarget);
+  await mkdir(path.dirname(to), { recursive: true });
+  await writeFile(to, englishOnlySource(raw), "utf8");
+}
+
+function englishManifest(raw) {
+  const manifest = JSON.parse(raw);
+  if (Array.isArray(manifest.docs)) {
+    manifest.docs = manifest.docs.map((doc) => {
+      const copy = { ...doc };
+      delete copy.summary_fr;
+      return copy;
+    });
+  }
+  return manifest;
+}
+
+async function copyEnglishManifest(relativeSource, relativeTarget) {
+  const raw = await readFile(path.join(ROOT, relativeSource), "utf8");
+  const manifest = englishManifest(raw);
+  const to = path.join(GENERATED_PUBLIC, relativeTarget);
+  await mkdir(path.dirname(to), { recursive: true });
+  await writeFile(to, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
+}
+
 function codeBlockHtml(code, lang = "text") {
   const cleanLang = String(lang).replace(/[^a-z0-9+#-]/gi, "").toLowerCase() || "text";
   return `<div class="ext-guide-code" data-ext-guide-code>
@@ -270,8 +325,39 @@ const SRI = {
   font: integrityFor("fonts/ascii-mono.woff2"),
 };
 
-const wideWordmark = (await readFile(path.join(ROOT, "assets/brand/externali-wordmark-wide.txt"), "utf8")).trimEnd();
-const stackedWordmark = (await readFile(path.join(ROOT, "assets/brand/externali-wordmark-stacked.txt"), "utf8")).trimEnd();
+const BRAND_GLYPHS = {
+  E: ["#####", "#    ", "#    ", "#### ", "#    ", "#    ", "#####"],
+  x: ["     ", "#   #", " # # ", "  #  ", " # # ", "#   #", "     "],
+  t: [" #   ", " #   ", "#####", " #   ", " #   ", " #  #", "  ## "],
+  e: ["     ", " ### ", "#   #", "#####", "#    ", " ### ", "     "],
+  r: ["     ", "# ## ", "##  #", "#    ", "#    ", "#    ", "     "],
+  D: ["#### ", "#   #", "#   #", "#   #", "#   #", "#   #", "#### "],
+  s: ["     ", " ####", "#    ", " ### ", "    #", "#### ", "     "],
+  i: ["  #  ", "     ", "  #  ", "  #  ", "  #  ", "  #  ", "  #  "],
+  g: ["     ", " ####", "#   #", "#   #", " ####", "    #", " ### "],
+  n: ["     ", "# ## ", "##  #", "#   #", "#   #", "#   #", "#   #"],
+};
+function renderAsciiWordmark(text) {
+  const glyphs = [...text].map((char) => {
+    const glyph = BRAND_GLYPHS[char];
+    if (!glyph) throw new Error(`Missing ASCII glyph for ${char}`);
+    return glyph;
+  });
+  return Array.from({ length: 7 }, (_, row) =>
+    glyphs
+      .map((glyph) => glyph[row])
+      .join(" ")
+      .replace(/\s+$/, ""),
+  ).join("\n");
+}
+const wideWordmark = renderAsciiWordmark("ExterDesign");
+const stackedWordmark = `${renderAsciiWordmark("Exter")}\n\n${renderAsciiWordmark("Design")}`;
+const wordmarkMetrics = {
+  wideCols: Math.max(...wideWordmark.split("\n").map((line) => line.length)),
+  wideRows: wideWordmark.split("\n").length,
+  stackedCols: Math.max(...stackedWordmark.split("\n").map((line) => line.length)),
+  stackedRows: stackedWordmark.split("\n").length,
+};
 
 // ---------------------------------------------------------------------------
 // Discover canonical documents
@@ -323,8 +409,7 @@ function registerRawDoc(spec, rawText) {
     navTitle: spec.navTitle || title,
     status: data.status || "stable",
     version: data.version || VERSION,
-    summaryFr: stripInlineCode(spec.summaryFr || data.summary_fr || ""),
-    summaryEn: "",
+    summaryEn: stripInlineCode(spec.summaryEn || data.summary_en || ""),
     description: "",
     eyebrow: spec.eyebrow || `${SECTION_LABELS[spec.sectionKey].toUpperCase()} / ${title.toUpperCase()}`,
     rawBody: body,
@@ -391,7 +476,7 @@ loadedDocs.push(
       slug: "changelog",
       title: "Changelog",
       eyebrow: "RESOURCES / CHANGELOG",
-      summaryFr: "Historique des versions du design system externali ascii.",
+      summaryEn: "Release history for the externali ascii design system.",
     },
     changelogRaw,
   ),
@@ -695,9 +780,12 @@ async function renderStandardDoc(page) {
   const sections = splitDocumentSections(body);
   const preamble = sections.find((section) => !section.heading)?.body || "";
   const pageSections = sections.filter((section) => section.heading);
-  const summaryEn = extractSummaryEn(page, pageSections, preamble);
+  const summaryEn = page.summaryEn || extractSummaryEn(page, pageSections, preamble);
   page.summaryEn = summaryEn;
-  page.description = clip(summaryEn || page.summaryFr, 158);
+  page.description = clip(
+    summaryEn || `${page.title} reference for the externali ascii design system.`,
+    158,
+  );
 
   const doSection = pageSections.find((section) => /^do$/i.test(section.heading.trim()));
   const dontSection = pageSections.find((section) => /^(don't|dont|do not)$/i.test(section.heading.trim()));
@@ -752,12 +840,14 @@ for (const page of loadedDocs) {
     const result = renderRuleDoc(page);
     page.html = result.html;
     page.toc = result.toc;
-    page.summaryEn = "";
-    page.description = clip(page.summaryFr, 158);
+    page.summaryEn = page.summaryEn || `${page.title} for the externali ascii design system.`;
+    page.description = clip(page.summaryEn, 158);
   } else {
     await renderStandardDoc(page);
   }
-  if (!page.summaryEn) page.summaryEn = page.summaryFr;
+  if (!page.summaryEn) {
+    page.summaryEn = `${page.title} reference for the externali ascii design system.`;
+  }
   allPages.push(page);
 }
 
@@ -773,7 +863,6 @@ function baseGeneratedPage(overrides) {
     status: "stable",
     version: VERSION,
     summaryEn: "",
-    summaryFr: "",
     description: "",
     eyebrow: "",
     html: "",
@@ -823,31 +912,21 @@ function tokenTableHtml(names, label = "Design tokens") {
 
 function componentCardHtml(page) {
   const category = COMPONENT_CATEGORIES.find((item) => item.ids.includes(page.slug));
-  const summaryEn = page.summaryEn && page.summaryEn !== page.summaryFr ? page.summaryEn : "";
-  const summaryFrLine = summaryEn
-    ? `<p class="ext-guide-card__fr" lang="fr">${escapeHtml(clip(page.summaryFr, 160))}</p>`
-    : "";
   return `<article class="ext-panel ext-guide-card" data-ext-guide-card data-ext-guide-category="${category.id}">
 <a class="ext-guide-card__thumb" href="${page.route}" tabindex="-1" aria-hidden="true"><span class="ext-guide-card__glyph">${category.glyph}</span><span class="ext-guide-card__thumb-label">${escapeHtml(page.title.toUpperCase())}</span></a>
 <div class="ext-guide-card__body">
 <p class="ext-guide-card__meta"><span class="ext-badge">${escapeHtml(category.title)}</span><span class="ext-badge ext-badge--status"><span aria-hidden="true">[ok]</span> ${escapeHtml(page.status)}</span></p>
 <h2 class="ext-guide-card__title"><a href="${page.route}">${escapeHtml(page.title)}</a></h2>
-<p class="ext-guide-card__summary"${summaryEn ? "" : ' lang="fr"'}>${escapeHtml(clip(summaryEn || page.summaryFr, 150))}</p>
-${summaryFrLine}
+<p class="ext-guide-card__summary">${escapeHtml(clip(page.summaryEn, 150))}</p>
 </div>
 </article>`;
 }
 
 function docCardHtml(page) {
-  const summaryEn = page.summaryEn && page.summaryEn !== page.summaryFr ? page.summaryEn : "";
-  const summaryFrLine = summaryEn
-    ? `<p class="ext-guide-card__fr" lang="fr">${escapeHtml(clip(page.summaryFr, 180))}</p>`
-    : "";
   return `<article class="ext-panel ext-guide-card ext-guide-card--doc"><div class="ext-guide-card__body">
 <p class="ext-guide-card__meta"><span class="ext-badge">${escapeHtml(page.sectionTitle)}</span><span class="ext-badge ext-badge--status"><span aria-hidden="true">[ok]</span> v${escapeHtml(page.version)}</span></p>
 <h2 class="ext-guide-card__title"><a href="${page.route}">${escapeHtml(page.title)}</a></h2>
-<p class="ext-guide-card__summary"${summaryEn ? "" : ' lang="fr"'}>${escapeHtml(clip(summaryEn || page.summaryFr, 190))}</p>
-${summaryFrLine}
+<p class="ext-guide-card__summary">${escapeHtml(clip(page.summaryEn, 190))}</p>
 </div></article>`;
 }
 
@@ -895,7 +974,6 @@ function docsOf(kind, ordered = null) {
       title: "Foundations",
       eyebrow: "FOUNDATIONS",
       summaryEn: "The rules behind the externali ascii language: monochrome color, one typeface, token spacing, ASCII glyphs, restrained motion, and accessibility.",
-      summaryFr: "Les fondations du langage externali ascii : monochrome, typographie unique, espacement par tokens, glyphes ASCII, mouvement sobre et accessibilité.",
       description: "Foundations of the externali ascii design system.",
       html,
       toc,
@@ -934,7 +1012,6 @@ function docsOf(kind, ordered = null) {
       title: "Components",
       eyebrow: "COMPONENTS",
       summaryEn: "Twenty-three text-first components built on native HTML elements. Each component page includes a live isolated example, markup, states, do/don't panels, and accessibility notes.",
-      summaryFr: "Vingt-trois composants pilotés par le texte et le HTML natif, chacun avec exemple isolé, markup, états, panneaux do/don't et notes d’accessibilité.",
       description: "Component index of the externali ascii design system.",
       html,
       toc,
@@ -955,8 +1032,7 @@ function docsOf(kind, ordered = null) {
 <div class="ext-guide-card__body">
 <p class="ext-guide-card__meta"><span class="ext-badge">Pattern</span><span class="ext-badge ext-badge--status"><span aria-hidden="true">[ok]</span> v${escapeHtml(page.version)}</span></p>
 <h2 class="ext-guide-card__title"><a href="${page.route}">${escapeHtml(page.title)}</a></h2>
-<p class="ext-guide-card__summary">${escapeHtml(clip(page.summaryEn || page.summaryFr, 170))}</p>
-<p class="ext-guide-card__fr" lang="fr">${escapeHtml(clip(page.summaryFr, 160))}</p>
+<p class="ext-guide-card__summary">${escapeHtml(clip(page.summaryEn, 170))}</p>
 <p class="ext-guide-pattern-card__link"><a class="ext-link" href="${page.route}">Open pattern <span aria-hidden="true">-&gt;</span></a></p>
 </div>
 </article>`;
@@ -975,7 +1051,6 @@ function docsOf(kind, ordered = null) {
       title: "Patterns",
       eyebrow: "PATTERNS",
       summaryEn: "Composed page flows for upload, file view, gallery, auth, admin, and error pages, assembled from the component vocabulary.",
-      summaryFr: "Assemblages de pages pour upload, vue fichier, galerie, authentification, administration et erreurs.",
       description: "Page patterns of the externali ascii design system.",
       html,
       toc,
@@ -1014,8 +1089,7 @@ function docsOf(kind, ordered = null) {
       label: "Resources",
       title: "Resources",
       eyebrow: "RESOURCES",
-      summaryEn: "CDN layout, CSP and SRI, deployment, the share integration guide, the complete token viewer, and the changelog.",
-      summaryFr: "CDN, CSP et SRI, déploiement, guide d’intégration share, visualiseur de tokens et changelog.",
+      summaryEn: "Versioned assets, CSP and SRI, deployment, the share integration guide, the complete token viewer, and the changelog.",
       description: "Resources and references for the externali ascii design system.",
       html,
       toc,
@@ -1045,7 +1119,6 @@ function docsOf(kind, ordered = null) {
       title: "Rules",
       eyebrow: "RULES",
       summaryEn: "Stable rule identifiers used by the design system. Every rule mention in the guide links back to its definition here.",
-      summaryFr: "Règles stables du design system ; chaque identifiant cité dans le guide renvoie à sa définition.",
       description: "Rule definitions for the externali ascii design system.",
       html,
       toc,
@@ -1075,7 +1148,6 @@ function docsOf(kind, ordered = null) {
       title: "Content",
       eyebrow: "CONTENT",
       summaryEn: "Voice, microcopy, error messages, and formatting rules for every externa.li surface.",
-      summaryFr: "Voix, microcopy, messages d’erreur et règles de formatage pour toutes les surfaces externa.li.",
       description: "Content rules for the externali ascii design system.",
       html,
       toc,
@@ -1129,7 +1201,6 @@ function docsOf(kind, ordered = null) {
       title: "Token viewer",
       eyebrow: "RESOURCES / TOKENS",
       summaryEn: "Every design token generated from tokens.json, grouped by purpose, with its exact value, usage note, and copy action.",
-      summaryFr: "Tous les tokens générés depuis tokens.json, groupés par usage, avec valeur exacte, description et copie en un clic.",
       description: "Complete token reference for the externali ascii design system.",
       html,
       toc,
@@ -1217,7 +1288,6 @@ Hard constraints:
       title: "AI usage",
       eyebrow: "OVERVIEW / AI USAGE",
       summaryEn: "How to use the externali ascii design system with an AI agent: read order, context recipes, a copyable prompt, and the do-not-invent contract.",
-      summaryFr: "Comment utiliser le design system externali ascii avec un agent IA : ordre de lecture, recettes de contexte, prompt copiable et contrat de non-invention.",
       description: "Guide for AI agents using the externali ascii design system.",
       html,
       toc,
@@ -1232,7 +1302,7 @@ Hard constraints:
     generatedSection(
       "brand-architecture",
       "Brand architecture",
-      `<p><code>externa.li</code> is the parent brand. <code>share.externa.li</code> is the file sharing product. <code>design.externa.li</code> is this documentation guide. Code assets are published on <code>assets.externa.li</code>; user media belongs on <code>cdn.externa.li</code>.</p><p>The public design-system identifiers use <code>ext-*</code>, <code>--ext-*</code>, <code>data-ext-*</code>, and <code>externali-*</code>. The prefix <code>externa-*</code> is reserved outside the system and forbidden for design-system identifiers.</p><p>Read the full <a class="ext-link" href="/foundations/brand-and-voice/">brand and voice foundation</a>.</p>`,
+      `<p><code>externa.li</code> is the parent brand. <code>share.externa.li</code> is the file sharing product. <code>design.externa.li</code> is this documentation guide. Versioned code assets are published under <code>https://design.externa.li/assets/themes/</code>; user media belongs on a separate media origin.</p><p>The public design-system identifiers use <code>ext-*</code>, <code>--ext-*</code>, <code>data-ext-*</code>, and <code>externali-*</code>. The prefix <code>externa-*</code> is reserved outside the system and forbidden for design-system identifiers.</p><p>Read the full <a class="ext-link" href="/foundations/brand-and-voice/">brand and voice foundation</a>.</p>`,
       toc,
     ) +
     generatedSection(
@@ -1265,7 +1335,6 @@ Hard constraints:
       title: "About",
       eyebrow: "OVERVIEW / ABOUT",
       summaryEn: "Brand architecture, license, contributing rules, and contact for the externali ascii design system.",
-      summaryFr: "Architecture de marque, licence, contribution et contact du design system externali ascii.",
       description: "About the externali ascii design system.",
       html,
       toc,
@@ -1293,7 +1362,7 @@ Hard constraints:
         return manualSection(
           id,
           title,
-          `<ul class="ext-guide-search-index">${pages.map((page) => `<li><a class="ext-link" href="${page.route}">${escapeHtml(page.title)}</a><span class="ext-subtle"> — ${escapeHtml(clip(page.summaryEn || page.summaryFr, 110))}</span></li>`).join("")}</ul>`,
+          `<ul class="ext-guide-search-index">${pages.map((page) => `<li><a class="ext-link" href="${page.route}">${escapeHtml(page.title)}</a><span class="ext-subtle"> — ${escapeHtml(clip(page.summaryEn, 110))}</span></li>`).join("")}</ul>`,
           toc,
         );
       })
@@ -1310,7 +1379,6 @@ Hard constraints:
       title: "Search",
       eyebrow: "OVERVIEW / SEARCH",
       summaryEn: "Search titles, headings, and body text across the guide. Press / anywhere to open the search dialog.",
-      summaryFr: "Recherche dans les titres, sous-titres et contenus du guide. Appuyez sur / pour ouvrir la recherche.",
       description: "Search the externali ascii guide.",
       html,
       toc,
@@ -1340,10 +1408,9 @@ const homePage = baseGeneratedPage({
   slug: "home",
   label: "Overview",
   title: "Overview",
-  eyebrow: "EXTERNALI ASCII / DESIGN SYSTEM",
+  eyebrow: "EXTERDESIGN / DESIGN SYSTEM",
   summaryEn: "Portable, monochrome, terminal-derived design system for every externa.li service.",
-  summaryFr: "Design system portable, monochrome et inspiré du terminal pour tous les services externa.li.",
-  description: "externali ascii — monochrome terminal-derived design system for externa.li services.",
+  description: "ExterDesign - monochrome terminal-derived design system for externa.li services.",
   noindex: false,
   html: "",
   toc: [],
@@ -1383,7 +1450,7 @@ const navigation = [
     title: "Resources",
     items: [
       { title: "Resources index", href: "/resources/" },
-      { title: "CDN", href: "/resources/cdn/" },
+      { title: "Asset layout", href: "/resources/cdn/" },
       { title: "CSP and SRI", href: "/resources/csp/" },
       { title: "Deployment", href: "/resources/deployment/" },
       { title: "Share integration", href: "/resources/integration-share/" },
@@ -1430,7 +1497,7 @@ const allContentPages = [homePage, ...allPages];
 for (const page of allContentPages) {
   // Absolute source for detail pages, section label, and description fallback.
   if (page.source) page.sourceUrl = `/source/${page.source}`;
-  if (!page.description) page.description = clip(page.summaryEn || page.summaryFr, 158);
+  if (!page.description) page.description = clip(page.summaryEn, 158);
   if (page.kind === "component") page.tokensHtml = tokensUsedList(page);
   page.statusLabel = page.status;
 }
@@ -1439,8 +1506,8 @@ for (const page of allContentPages) {
 // Home data
 // ---------------------------------------------------------------------------
 
-const cdnCssUrl = `https://assets.externa.li/${ASSET_PREFIX}/css/externali-ascii.min.css`;
-const cdnCursorUrl = `https://assets.externa.li/${ASSET_PREFIX}/js/externali-ascii-cursor.min.js`;
+const assetCssUrl = `${SITE}/${ASSET_PREFIX}/css/externali-ascii.min.css`;
+const assetCursorUrl = `${SITE}/${ASSET_PREFIX}/js/externali-ascii-cursor.min.js`;
 const quickStartHtml = `<!doctype html>
 <html lang="en" data-ext-theme="ascii">
   <head>
@@ -1448,7 +1515,7 @@ const quickStartHtml = `<!doctype html>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link
       rel="stylesheet"
-      href="${cdnCssUrl}"
+      href="${assetCssUrl}"
       integrity="${SRI.css}"
       crossorigin="anonymous"
     />
@@ -1457,7 +1524,7 @@ const quickStartHtml = `<!doctype html>
     <main id="main" class="ext-container">...</main>
     <script
       type="module"
-      src="${cdnCursorUrl}"
+      src="${assetCursorUrl}"
       integrity="${SRI.cursor}"
       crossorigin="anonymous"
     ></script>
@@ -1471,6 +1538,10 @@ npm run serve`;
 const home = {
   wordmark: wideWordmark,
   wordmarkStacked: stackedWordmark,
+  wordmarkCols: wordmarkMetrics.wideCols,
+  wordmarkRows: wordmarkMetrics.wideRows,
+  wordmarkStackedCols: wordmarkMetrics.stackedCols,
+  wordmarkStackedRows: wordmarkMetrics.stackedRows,
   mission: "A portable, strictly monochrome, terminal-derived design system for every externa.li service. Text first, native HTML, token-driven, and accessible without JavaScript.",
   quickStartHtml: codeBlockHtml(quickStartHtml, "html"),
   localBuildHtml: codeBlockHtml(localBuildCommands, "sh"),
@@ -1527,7 +1598,7 @@ const searchIndex = allContentPages
       url: page.route,
       title: page.title,
       section: page.sectionTitle,
-      summary: clip(page.summaryEn || page.summaryFr, 220),
+      summary: clip(page.summaryEn, 220),
       headings: (page.toc || []).map((item) => item.text),
       text: stripHtml(text).slice(0, 5000),
     };
@@ -1548,6 +1619,15 @@ await cp(
   path.join(GENERATED_PUBLIC, ASSET_PREFIX),
   { recursive: true, force: true },
 );
+for (const manifestFile of [
+  path.join(GENERATED_PUBLIC, ASSET_PREFIX, "manifest.json"),
+  path.join(GENERATED_PUBLIC, "source", "manifest.json"),
+]) {
+  if (await exists(manifestFile)) {
+    const clean = englishManifest(await readFile(manifestFile, "utf8"));
+    await writeFile(manifestFile, `${JSON.stringify(clean, null, 2)}\n`, "utf8");
+  }
+}
 
 for (const file of [
   "externali-favicon.svg",
@@ -1613,7 +1693,14 @@ const rawFilesToCopy = new Set([
   ...(await readdir(path.join(ROOT, "guide-site"))).filter((file) => file.endsWith(".md")).map((file) => `guide-site/${file}`),
 ]);
 for (const relative of [...rawFilesToCopy].sort()) {
-  if (await exists(path.join(ROOT, relative))) await copyFileToPublic(relative, `source/${relative}`);
+  if (!(await exists(path.join(ROOT, relative)))) continue;
+  if (relative === "manifest.json") {
+    await copyEnglishManifest(relative, `source/${relative}`);
+  } else if (relative.endsWith(".md")) {
+    await copyEnglishSource(relative, `source/${relative}`);
+  } else {
+    await copyFileToPublic(relative, `source/${relative}`);
+  }
 }
 await cp(path.join(ROOT, "code", "examples"), path.join(GENERATED_PUBLIC, "source", "code", "examples"), { recursive: true, force: true });
 await cp(path.join(ROOT, "tokens", "tokens.json"), path.join(GENERATED_PUBLIC, "source", "tokens", "tokens.json"), { force: true });
@@ -1641,10 +1728,6 @@ const siteData = {
   repoUrl: REPO_URL,
   assetPrefix: ASSET_PREFIX,
   sri: SRI,
-  cdn: {
-    css: cdnCssUrl,
-    cursor: cdnCursorUrl,
-  },
   brand: {
     favicon: "/brand/externali-favicon.svg",
     appleTouchIcon: "/brand/externali-apple-touch-icon.png",
@@ -1666,7 +1749,6 @@ const siteData = {
     navTitle: page.navTitle || page.title,
     eyebrow: page.eyebrow,
     summaryEn: page.summaryEn,
-    summaryFr: page.summaryFr,
     description: page.description,
     status: page.status,
     statusLabel: page.statusLabel || page.status,
@@ -1693,8 +1775,9 @@ const siteData = {
   },
   notFound: {
     summaryEn: "The requested route does not exist. Use the links below to return to the guide.",
-    summaryFr: "La route demandée n’existe pas. Utilisez les liens ci-dessous pour revenir au guide.",
     wordmark: stackedWordmark,
+    wordmarkCols: wordmarkMetrics.stackedCols,
+    wordmarkRows: wordmarkMetrics.stackedRows,
   },
 };
 

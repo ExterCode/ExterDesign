@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:40:11.456Z",
+  "generatedAt": "2026-12-25T16:50:41.100Z",
   "previewUrl": "http://127.0.0.1:4330",
   "designSystemVersion": "1.0.0",
   "summary": {
@@ -847,7 +847,7 @@
       "bodyCheck": true
     },
     {
-      "asset": "/themes/ascii/v1.0.0/css/externali-ascii.min.css",
+      "asset": "/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css",
       "status": 200,
       "expectedStatus": 200,
       "ok": true,
@@ -855,7 +855,7 @@
       "bodyCheck": true
     },
     {
-      "asset": "/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
+      "asset": "/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js",
       "status": 200,
       "expectedStatus": 200,
       "ok": true,
@@ -863,7 +863,7 @@
       "bodyCheck": true
     },
     {
-      "asset": "/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
+      "asset": "/assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js",
       "status": 200,
       "expectedStatus": 200,
       "ok": true,
@@ -871,7 +871,7 @@
       "bodyCheck": true
     },
     {
-      "asset": "/themes/ascii/v1.0.0/fonts/ascii-mono.woff2",
+      "asset": "/assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2",
       "status": 200,
       "expectedStatus": 200,
       "ok": true,

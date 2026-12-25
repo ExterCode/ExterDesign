@@ -33,8 +33,8 @@ monochrome.
 - No client framework. Vanilla JavaScript modules for search, copy, drawer,
   filters, and demos.
 - Markdown content generated from this folder at build time.
-- Self-hosted versioned design-system assets built from this folder; the same
-  immutable build is published to `assets.externa.li`.
+- Self-hosted versioned design-system assets built from this folder under
+  `/assets/themes/ascii/v<version>/`.
 - Deploy to GitHub Pages on `design.externa.li` from a generated `gh-pages`
   branch (`CNAME` + `.nojekyll`), published by GitHub Actions.
 
@@ -107,7 +107,7 @@ See `FEATURES.md`:
 
 ## Content rules
 
-- Every page starts with a one-paragraph summary and a French summary line.
+- Every page starts with a one-paragraph English summary.
 - Every component page follows `components/_template.md`.
 - Every code block is copy-paste ready and tested.
 - Every example links to its source file in `code/examples/`.

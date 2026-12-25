@@ -5,7 +5,7 @@
  */
 
 import { createHash } from "node:crypto";
-import { readFile, stat } from "node:fs/promises";
+import { readFile, readdir, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
@@ -14,6 +14,9 @@ const GUIDE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".
 const DIST = path.join(GUIDE_ROOT, "dist");
 const DATA_FILE = path.join(GUIDE_ROOT, ".generated", "site-data.json");
 const SITE = "https://design.externa.li";
+const FRENCH_ACCENT =
+  /[\u00e0\u00e2\u00e4\u00e7\u00e8\u00e9\u00ea\u00eb\u00ee\u00ef\u00f4\u00f6\u00f9\u00fb\u00fc\u00ff\u0153\u00e6]/i;
+const LEGACY_HOST = /(?:assets|cdn)\.externa\.li|externa\.li\/design/i;
 const errors = [];
 const warnings = [];
 let checksRun = 0;
@@ -39,6 +42,20 @@ async function exists(file) {
   } catch {
     return false;
   }
+}
+
+async function listFiles(directory, prefix = "") {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const files = [];
+  for (const entry of entries) {
+    const relative = prefix ? `${prefix}/${entry.name}` : entry.name;
+    if (entry.isDirectory()) {
+      files.push(...(await listFiles(path.join(directory, entry.name), relative)));
+    } else {
+      files.push(relative);
+    }
+  }
+  return files;
 }
 
 function posix(relative) {
@@ -99,6 +116,20 @@ async function main() {
   const themePrefix = `/${site.assetPrefix}`;
   const pages = data.pages;
   const pageRoutes = new Set(pages.map((page) => page.route));
+  check(
+    site.assetPrefix.startsWith("assets/themes/ascii/v"),
+    `assetPrefix must be assets/themes/ascii/v<version> (found ${site.assetPrefix})`,
+  );
+  check(!(await exists(path.join(DIST, "themes"))), "legacy /themes asset directory must not be emitted");
+  check(site.name === "ExterDesign", `site name must be ExterDesign (found ${site.name})`);
+  check(
+    pages.every((page) => typeof page.summaryEn === "string" && page.summaryEn.trim().length > 0),
+    "every page must have an English summary",
+  );
+  check(
+    pages.every((page) => !Object.prototype.hasOwnProperty.call(page, "summaryFr")),
+    "French summaries must not be emitted in site data",
+  );
 
   const htmlCache = new Map();
   async function getHtml(relative) {
@@ -197,6 +228,14 @@ async function main() {
       /<footer\b[^>]*class="ext-footer ext-guide-footer"/.test(html),
       `${label}: missing guide footer`,
     );
+    check(
+      html.includes('<span class="ext-brand__mark">design.externa.li</span>'),
+      `${label}: missing design.externa.li header brand`,
+    );
+    check(html.includes("(c) ExterDesign"), `${label}: missing ExterDesign footer branding`);
+    check(!html.includes('lang="fr"'), `${label}: French language markup found`);
+    check(!FRENCH_ACCENT.test(html), `${label}: French accented text found`);
+    check(!LEGACY_HOST.test(html), `${label}: legacy host or header mention found`);
 
     const cspTags = extractTags(html, "meta").filter(
       (tag) => extractAttr(tag, "http-equiv")?.toLowerCase() === "content-security-policy",
@@ -206,6 +245,7 @@ async function main() {
       check(content === site.csp, `${label}: CSP meta does not match the target policy`);
       check(content?.includes("script-src 'self'"), `${label}: CSP script-src must be 'self'`);
       check(!content?.includes("cdn.externa.li"), `${label}: cdn.externa.li must not be in CSP`);
+      check(!content?.includes("assets.externa.li"), `${label}: assets.externa.li must not be in CSP`);
       check(!content?.includes("unsafe-eval"), `${label}: CSP must not use unsafe-eval`);
     }
     check(!/http-equiv="refresh"/i.test(html), `${label}: no meta refresh allowed`);
@@ -299,7 +339,7 @@ async function main() {
     /* Metadata */
     const titleMatch = html.match(/<title>([^<]*)<\/title>/);
     const title = titleMatch ? titleMatch[1].trim() : "";
-    check(title.length > 0 && title.includes("externali ascii"), `${label}: missing or invalid title`);
+    check(title.length > 0 && title.includes("ExterDesign"), `${label}: missing or invalid title`);
     const description = extractAttr(
       extractTags(html, "meta").find((tag) => extractAttr(tag, "name") === "description") || "",
       "content",
@@ -386,6 +426,12 @@ async function main() {
     check(/<html\b[^>]*\blang="en"/.test(notFoundHtml), "404: missing lang");
     check((notFoundHtml.match(/<h1\b/gi) || []).length === 1, "404: expected one h1");
     check(notFoundHtml.includes("404 / NOT FOUND"), "404: missing 404 / NOT FOUND heading");
+    check(notFoundHtml.includes("<title>404 — ExterDesign</title>"), "404: title must use ExterDesign");
+    check(notFoundHtml.includes("EXTERDESIGN / ERROR"), "404: eyebrow must use ExterDesign");
+    check(notFoundHtml.includes('<span class="ext-brand__mark">design.externa.li</span>'), "404: missing design.externa.li brand");
+    check(!notFoundHtml.includes('lang="fr"'), "404: French language markup found");
+    check(!FRENCH_ACCENT.test(notFoundHtml), "404: French accented text found");
+    check(!LEGACY_HOST.test(notFoundHtml), "404: legacy host or header mention found");
     check(
       /<meta\b[^>]*name="robots"[^>]*content="noindex"/.test(notFoundHtml),
       "404: missing noindex robots meta",
@@ -464,6 +510,9 @@ async function main() {
       (html.match(/<h1\b/gi) || []).length === 1,
       `${page.example.url}: expected exactly one h1`,
     );
+    check(!html.includes('lang="fr"'), `${page.example.url}: French language markup found`);
+    check(!FRENCH_ACCENT.test(html), `${page.example.url}: French accented text found`);
+    check(!LEGACY_HOST.test(html), `${page.example.url}: legacy host or header mention found`);
   }
   for (const asset of ["examples/assets/example.css", "examples/assets/example.js"]) {
     check(await exists(path.join(DIST, asset)), `dist/${asset} is missing`);
@@ -589,11 +638,52 @@ async function main() {
   const searchIndex = JSON.parse(await readFile(path.join(DIST, "search-index.json"), "utf8"));
   check(Array.isArray(searchIndex) && searchIndex.length > 0, "search-index.json must be a non-empty array");
   if (Array.isArray(searchIndex)) {
+    const searchText = JSON.stringify(searchIndex);
+    check(!FRENCH_ACCENT.test(searchText), "search-index.json contains French accented text");
+    check(!LEGACY_HOST.test(searchText), "search-index.json contains legacy host or header mention");
     for (const item of searchIndex) {
       check(Boolean(item.title && item.url && item.section), "search entry missing title/url/section");
+      check(Boolean(item.summary && item.summary.trim()), `search entry missing English summary: ${item.url}`);
       check(Boolean(await exists(path.join(DIST, routeToFile(item.url)))), `search index links to missing route ${item.url}`);
     }
     check(searchIndex.length === pages.length - 1, `search index should cover ${pages.length - 1} pages`);
+  }
+
+  const homeHtml = await getHtml("index.html");
+  if (check(homeHtml !== null, "index.html is missing")) {
+    check(homeHtml.includes("<title>ExterDesign — design system</title>"), "home: title must use ExterDesign");
+    check(homeHtml.includes("EXTERDESIGN / DESIGN SYSTEM"), "home: eyebrow must use ExterDesign");
+    check(homeHtml.includes(">ExterDesign — design system</span>"), "home: accessible wordmark name must use ExterDesign");
+    check(homeHtml.includes(">design.externa.li</span>"), "home: header brand must be design.externa.li");
+    check(homeHtml.includes("(c) ExterDesign"), "home: footer must use ExterDesign");
+    check(
+      homeHtml.includes("https://design.externa.li/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css"),
+      "home: quick start must use design.externa.li/assets/themes URL",
+    );
+    check(!FRENCH_ACCENT.test(homeHtml), "home: French accented text found");
+    check(!LEGACY_HOST.test(homeHtml), "home: legacy host or header mention found");
+  }
+
+  const sourceRoot = path.join(DIST, "source");
+  const sourceFiles = (await exists(sourceRoot)) ? await listFiles(sourceRoot) : [];
+  check(sourceFiles.length > 0, "dist/source is empty");
+  for (const relative of sourceFiles) {
+    if (!/\.(md|html|js|css|json|txt)$/i.test(relative)) continue;
+    const text = await readFile(path.join(sourceRoot, relative), "utf8");
+    check(!FRENCH_ACCENT.test(text), `source/${relative}: French accented text found`);
+    check(!/\*\*FR\b/.test(text), `source/${relative}: French summary block found`);
+    check(!LEGACY_HOST.test(text), `source/${relative}: legacy host or header mention found`);
+    if (relative.endsWith(".md")) {
+      check(!/^summary_fr\s*:/m.test(text), `source/${relative}: summary_fr frontmatter found`);
+    }
+  }
+
+  const allDistFiles = await listFiles(DIST);
+  for (const relative of allDistFiles) {
+    if (!/\.(html|json|md|txt|xml|js|css|svg)$/i.test(relative)) continue;
+    const text = await readFile(path.join(DIST, relative), "utf8");
+    check(!FRENCH_ACCENT.test(text), `dist/${relative}: French accented text found`);
+    check(!LEGACY_HOST.test(text), `dist/${relative}: legacy host or header mention found`);
   }
 
   const sitemap = await readFile(path.join(DIST, "sitemap.xml"), "utf8");

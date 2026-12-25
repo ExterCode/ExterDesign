@@ -4,6 +4,7 @@ title: Brand and voice
 status: stable
 version: 1.0.0
 summary_fr: Identité de marque, nommage des sous-domaines et ton rédactionnel.
+summary_en: Brand identity, subdomain naming, and editorial voice.
 ---
 
 # Brand and voice
@@ -15,7 +16,7 @@ summary_fr: Identité de marque, nommage des sous-domaines et ton rédactionnel.
 ## Brand architecture
 
 - Master brand: `externa.li`.
-- Service brands: `share.externa.li`, `cdn.externa.li`, and future services.
+- Service brands: `share.externa.li` and future services.
 - Display form: `externa.li/share` in prose and breadcrumbs, not
   `share.externa.li` inside the product UI unless the URL matters.
 - The ASCII wordmark belongs to the master brand. Service pages use a compact

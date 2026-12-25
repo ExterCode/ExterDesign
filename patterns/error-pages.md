@@ -4,6 +4,7 @@ title: Error pages
 status: stable
 version: 1.0.0
 summary_fr: Pages 404, 403, 410, 429 et 500, avec wordmark et retour utile.
+summary_en: 404, 403, 410, 429, and 500 pages with wordmark and useful recovery.
 ---
 
 # Error pages

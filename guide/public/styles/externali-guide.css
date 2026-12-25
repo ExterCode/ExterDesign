@@ -38,10 +38,6 @@ html[data-ext-theme="ascii"] {
   font-size: var(--ext-font-size-lg);
 }
 
-.ext-guide-brand__suffix {
-  color: var(--ext-fg-muted);
-}
-
 .ext-guide-header__actions {
   display: flex;
   align-items: center;
@@ -447,14 +443,6 @@ html[data-ext-theme="ascii"] {
   line-height: var(--ext-line-normal);
 }
 
-.ext-guide-fr {
-  max-width: var(--ext-line-length);
-  margin-block-start: var(--ext-space-3);
-  color: var(--ext-fg-muted);
-  font-size: var(--ext-font-size-lg);
-  line-height: var(--ext-line-normal);
-}
-
 .ext-guide-section {
   margin-block-start: var(--ext-space-8);
 }
@@ -567,8 +555,7 @@ html[data-ext-theme="ascii"] {
 }
 
 .ext-guide-prose code,
-.ext-guide-lede code,
-.ext-guide-fr code {
+.ext-guide-lede code {
   font-family: var(--ext-font-mono);
   font-size: 0.95em;
 }
@@ -906,13 +893,6 @@ html[data-ext-theme="ascii"] {
   line-height: var(--ext-line-normal);
 }
 
-.ext-guide-card__fr {
-  margin: 0;
-  color: var(--ext-fg-subtle);
-  font-size: var(--ext-font-size-sm);
-  line-height: var(--ext-line-normal);
-}
-
 .ext-guide-card__meta .ext-badge,
 .ext-guide-pattern-card .ext-badge {
   min-height: var(--ext-space-5);
@@ -1174,10 +1154,6 @@ html[data-ext-theme="ascii"] {
   margin-inline: auto;
   font-size: var(--ext-font-size-2xl);
   line-height: var(--ext-line-normal);
-}
-
-.ext-guide-hero .ext-guide-fr {
-  margin-inline: auto;
 }
 
 .ext-guide-hero__actions {
@@ -1470,13 +1446,8 @@ html[data-ext-theme="ascii"] {
   font-size: var(--ext-font-size-4xl);
 }
 
-.ext-guide-notfound .ext-guide-lede,
-.ext-guide-notfound .ext-guide-fr {
+.ext-guide-notfound .ext-guide-lede {
   margin-block-start: 0;
-}
-
-.ext-guide-notfound .ext-guide-fr {
-  margin-inline: auto;
 }
 
 .ext-guide-notfound__actions,
@@ -1670,10 +1641,6 @@ html[data-ext-theme="ascii"] {
 }
 
 @media (max-width: 480px) {
-  .ext-guide-brand__suffix {
-    display: none;
-  }
-
   .ext-guide-search-trigger__full {
     display: none;
   }
@@ -1695,6 +1662,16 @@ html[data-ext-theme="ascii"] {
   .ext-guide-version,
   .ext-guide-menu-button {
     padding-inline: var(--ext-space-2);
+  }
+}
+
+@media (max-width: 380px) {
+  .ext-guide-header {
+    gap: var(--ext-space-1);
+  }
+
+  .ext-guide-brand .ext-brand__mark {
+    font-size: var(--ext-font-size-sm);
   }
 }
 

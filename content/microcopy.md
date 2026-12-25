@@ -4,6 +4,7 @@ title: Microcopy
 status: stable
 version: 1.0.0
 summary_fr: Libellés, boutons, états et messages courts prêts à l’emploi.
+summary_en: Ready-to-use labels, buttons, states, and short messages.
 ---
 
 # Microcopy

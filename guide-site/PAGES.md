@@ -13,7 +13,7 @@ summary_fr: Spécification page par page du site design.externa.li.
 
 ## `/` — Overview
 
-- ASCII wordmark, one-sentence mission.
+- ExterDesign ASCII wordmark, one-sentence mission.
 - Quick start: install, link the CSS, set `data-ext-theme`, add the cursor.
 - Three cards: Foundations, Components, Patterns.
 - Version badge and changelog link.
@@ -116,7 +116,7 @@ Use `components/_template.md` as the content model. Required:
 ## `/resources/csp/`
 
 - Target CSP for `share`.
-- `assets` vs `cdn` separation.
+- Design-system assets vs separate media origin.
 - SRI and font preload.
 - Checklist.
 
@@ -150,7 +150,7 @@ Use `components/_template.md` as the content model. Required:
 ## Global elements
 
 - Skip link.
-- Header with brand, search, version.
+- Header with `design.externa.li` brand, search, version.
 - Sidebar with active state.
 - Footer with status, copyright, links.
 - Print styles for content pages.

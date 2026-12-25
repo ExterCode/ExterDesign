@@ -4,6 +4,7 @@ title: Borders and surfaces
 status: stable
 version: 1.0.0
 summary_fr: Bordures 1px, angles droits, surfaces opaques et profondeur sans ombre.
+summary_en: 1px borders, square corners, opaque surfaces, and depth without shadows.
 ---
 
 # Borders and surfaces

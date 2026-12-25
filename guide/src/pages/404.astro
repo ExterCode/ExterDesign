@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { site } from "../lib/site";
 
-const title = "404 — externali ascii";
+const title = "404 — ExterDesign";
 ---
 
 <BaseLayout
@@ -12,16 +12,16 @@ const title = "404 — externali ascii";
   noindex={true}
 >
   <section class="ext-guide-notfound" aria-labelledby="notfound-title">
-    <p class="ext-guide-eyebrow">EXTERNALI ASCII / ERROR</p>
+    <p class="ext-guide-eyebrow">EXTERDESIGN / ERROR</p>
     <div
       class="ext-wordmark ext-wordmark--stacked ext-guide-wordmark-stacked ext-guide-notfound__wordmark"
+      style={`--ext-cols: ${site.notFound.wordmarkCols}; --ext-rows: ${site.notFound.wordmarkRows}`}
       aria-hidden="true"
     >
       <span class="ext-wordmark__art">{site.notFound.wordmark}</span>
     </div>
     <h1 class="ext-guide-title" id="notfound-title">404 / NOT FOUND</h1>
     <p class="ext-guide-lede">{site.notFound.summaryEn}</p>
-    <p class="ext-guide-fr" lang="fr">{site.notFound.summaryFr}</p>
     <p class="ext-guide-notfound__actions">
       <a class="ext-button ext-button--primary" href="/">[ return home ]</a>
       <a class="ext-button" href="/search/">[ search the guide ]</a>

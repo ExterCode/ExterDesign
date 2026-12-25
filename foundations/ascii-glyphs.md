@@ -4,6 +4,7 @@ title: ASCII glyphs
 status: stable
 version: 1.0.0
 summary_fr: Vocabulaire des glyphes ASCII et règles d’accessibilité associées.
+summary_en: ASCII glyph vocabulary and its accessibility rules.
 ---
 
 # ASCII glyphs

@@ -4,6 +4,7 @@ title: Checkbox and radio
 status: stable
 version: 1.0.0
 summary_fr: Cases et boutons radio avec glyphes `[ ]` / `[x]`, cibles tactiles complètes.
+summary_en: Checkboxes and radio buttons with [ ] / [x] glyphs and full touch targets.
 tokens: [--ext-fg, --ext-line, --ext-space-3, --ext-fg-subtle]
 examples: [code/examples/checkbox-radio.html]
 ---

@@ -171,7 +171,7 @@ function parseFrontmatter(text) {
 
 async function buildManifest() {
   const version = (await readFile(path.join(root, "VERSION"), "utf8")).trim();
-  const themePath = `themes/ascii/v${version}`;
+  const themePath = `assets/themes/ascii/v${version}`;
 
   const docs = [];
   for (const file of await walk(root)) {

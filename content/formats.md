@@ -4,6 +4,7 @@ title: Formats
 status: stable
 version: 1.0.0
 summary_fr: Formats de dates, tailles, dimensions, pourcentages et noms de fichiers.
+summary_en: Formats for dates, sizes, dimensions, percentages, and file names.
 ---
 
 # Formats

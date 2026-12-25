@@ -4,6 +4,7 @@ title: Forbidden rules
 status: stable
 version: 1.0.0
 summary_fr: Interdictions absolues avec identifiants stables, chacune bloquante en revue.
+summary_en: Absolute prohibitions with stable identifiers; each blocks review.
 ---
 
 # Forbidden rules
@@ -79,8 +80,9 @@ summary_fr: Interdictions absolues avec identifiants stables, chacune bloquante 
 - **R-CODE-002** — `!important` outside the reduced-motion block is forbidden.
 - **R-CODE-003** — Inline styles are forbidden except CSS custom properties for
   dynamic values.
-- **R-CODE-004** — Third-party runtime scripts, trackers, and external fonts are
-  forbidden. Only `assets.externa.li` may serve design-system code.
+- **R-CODE-004** - Third-party runtime scripts, trackers, and external fonts are
+  forbidden. Only `design.externa.li` or the app origin may serve
+  design-system code.
 - **R-CODE-005** — User-uploaded content MUST NOT be served from the same origin
   allowed in `script-src`.
 - **R-CODE-006** — Secrets, tokens, `.env` files, and user data MUST NOT be

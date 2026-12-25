@@ -4,6 +4,7 @@ title: Upload pattern
 status: stable
 version: 1.0.0
 summary_fr: Parcours d’upload complet : dépôt, file d’attente, options, progression, lien.
+summary_en: End-to-end upload flow: drop, queue, options, progress, and link.
 ---
 
 # Upload pattern

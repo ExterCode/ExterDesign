@@ -93,20 +93,20 @@ validates routes, CSP/SRI, links, budgets, and output. A push to `main` runs
 `https://design.externa.li`. See `guide/README.md`, `guide/QA.md`,
 `guide/CONTENT_MAP.md`, and `implementation/deployment.md`.
 
-## CDN
+## Versioned assets
 
-Published assets are immutable and versioned:
+Published assets are immutable and versioned under `design.externa.li`:
 
 ```text
-https://assets.externa.li/themes/ascii/v1.0.0/css/externali-ascii.min.css
-https://assets.externa.li/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js
-https://assets.externa.li/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js
-https://assets.externa.li/themes/ascii/v1.0.0/fonts/ascii-mono.woff2
-https://assets.externa.li/themes/ascii/v1.0.0/manifest.json
+https://design.externa.li/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css
+https://design.externa.li/assets/themes/ascii/v1.0.0/js/externali-ascii-cursor.min.js
+https://design.externa.li/assets/themes/ascii/v1.0.0/js/externali-ascii-backdrop.min.js
+https://design.externa.li/assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2
+https://design.externa.li/assets/themes/ascii/v1.0.0/manifest.json
 ```
 
-`assets.externa.li` is for code. `cdn.externa.li` is for user media. Never allow
-the user-media origin in `script-src`.
+Serve user media from a separate origin; never allow the user-media origin in
+`script-src`.
 
 ## Scope
 

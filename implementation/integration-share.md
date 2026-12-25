@@ -3,7 +3,8 @@ id: implementation/integration-share
 title: Integration in share.externa.li
 status: stable
 version: 1.0.0
-summary_fr: Ordre d’intégration du thème dans share : socle, composants, pages, QA.
+summary_fr: Ordre d'intégration du thème dans share : socle, composants, pages, QA.
+summary_en: Integration order for the theme in share: foundation, components, pages, and QA.
 ---
 
 # Integration in `share.externa.li`
@@ -15,7 +16,8 @@ summary_fr: Ordre d’intégration du thème dans share : socle, composants, pag
 
 - `share` has a staging environment.
 - CSP can be updated and tested.
-- The `assets.externa.li` bucket is deployed with `v1.0.0`.
+- Version `1.0.0` of the assets is published under
+  `https://design.externa.li/assets/themes/ascii/v1.0.0/`, or vendored locally.
 - The share stack is known (framework, router, form library, upload flow).
 
 ## Step 1 — Load the foundation
@@ -23,17 +25,17 @@ summary_fr: Ordre d’intégration du thème dans share : socle, composants, pag
 ```html
 <html lang="en" data-ext-theme="ascii">
   <head>
-    <link rel="preconnect" href="https://assets.externa.li" crossorigin />
+    <link rel="preconnect" href="https://design.externa.li" crossorigin />
     <link
       rel="preload"
-      href="https://assets.externa.li/themes/ascii/v1.0.0/fonts/ascii-mono.woff2"
+      href="https://design.externa.li/assets/themes/ascii/v1.0.0/fonts/ascii-mono.woff2"
       as="font"
       type="font/woff2"
       crossorigin
     />
     <link
       rel="stylesheet"
-      href="https://assets.externa.li/themes/ascii/v1.0.0/css/externali-ascii.min.css"
+      href="https://design.externa.li/assets/themes/ascii/v1.0.0/css/externali-ascii.min.css"
       integrity="sha384-..."
       crossorigin="anonymous"
     />
@@ -94,7 +96,7 @@ Migrate in this order:
 - Add visual regression for the migrated pages.
 - Test 320px, 200% zoom, keyboard, reduced motion, forced colors, no-JS.
 - Verify CSP with no violations in the console.
-- Verify `cdn.externa.li` is not in `script-src`.
+- Verify a separate media origin is not in `script-src`.
 
 ## Do not
 

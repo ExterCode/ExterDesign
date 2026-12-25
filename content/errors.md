@@ -4,6 +4,7 @@ title: Error messages
 status: stable
 version: 1.0.0
 summary_fr: Structure des erreurs : glyphe, titre, cause, sécurité des données, action.
+summary_en: Error structure: glyph, title, cause, data safety, and action.
 ---
 
 # Error messages

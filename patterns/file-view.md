@@ -4,6 +4,7 @@ title: File view pattern
 status: stable
 version: 1.0.0
 summary_fr: Page de fichier partagé : aperçu, métadonnées, téléchargement et signalement.
+summary_en: Shared file page: preview, metadata, download, and report.
 ---
 
 # File view pattern
@@ -80,7 +81,7 @@ externa.li / share / photo-2026-12-21.png
 
 ## Security
 
-- Serve user content from `cdn.externa.li`, not from the code origin.
+- Serve user content from a separate media origin, not from the code origin.
 - Set `Content-Disposition: attachment` for downloads where appropriate.
 - Do not render SVG uploads inline; serve as download or sanitize.
 - Do not expose internal storage paths.

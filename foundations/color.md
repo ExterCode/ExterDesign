@@ -4,6 +4,7 @@ title: Color
 status: stable
 version: 1.0.0
 summary_fr: Palette strictement monochrome, contrastes et hiérarchie sans couleur.
+summary_en: Strictly monochrome palette, contrast, and hierarchy without color.
 ---
 
 # Color

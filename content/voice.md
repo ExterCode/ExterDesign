@@ -4,6 +4,7 @@ title: Voice and tone
 status: stable
 version: 1.0.0
 summary_fr: Ton rédactionnel, casse, ponctuation et règles de clarté.
+summary_en: Editorial tone, case, punctuation, and clarity rules.
 ---
 
 # Voice and tone

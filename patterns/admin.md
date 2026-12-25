@@ -4,6 +4,7 @@ title: Admin pattern
 status: stable
 version: 1.0.0
 summary_fr: Tableaux d’administration, filtres, actions groupées et confirmations destructives.
+summary_en: Admin tables, filters, bulk actions, and destructive confirmations.
 ---
 
 # Admin pattern

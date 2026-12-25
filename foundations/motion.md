@@ -4,6 +4,7 @@ title: Motion
 status: stable
 version: 1.0.0
 summary_fr: Mouvement court, fonctionnel, jamais décoratif au détriment du contenu.
+summary_en: Short, functional motion that never competes with content.
 ---
 
 # Motion

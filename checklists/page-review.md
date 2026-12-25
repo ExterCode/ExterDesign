@@ -51,7 +51,7 @@ summary_fr: Revue visuelle, structurelle, accessible et sécurité avant fusion 
 - [ ] No new runtime dependency.
 - [ ] Images have dimensions and lazy loading below the fold.
 - [ ] No CSP violation.
-- [ ] `cdn.externa.li` is not in `script-src`.
+- [ ] A separate media origin is not in `script-src`.
 - [ ] No secrets or user data in logs.
 
 ## Evidence

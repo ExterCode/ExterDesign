@@ -4,6 +4,7 @@ title: Typography
 status: stable
 version: 1.0.0
 summary_fr: Une seule police monospace, une seule graisse, une hiérarchie par taille et espacement.
+summary_en: One monospace family, one weight, and hierarchy through size and spacing.
 ---
 
 # Typography

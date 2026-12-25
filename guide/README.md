@@ -21,7 +21,7 @@ summary_fr: Sous-projet Astro statique du guide, développement local, contrôle
   `assets/brand/`) and writes `guide/.generated/site-data.json` and
   `guide/.generated/public/`.
 - `.generated/public/` is the Astro `publicDir`: it combines the generated
-  routes' assets (`themes/ascii/v1.0.0/`, `examples/`, `source/`, `brand/`,
+  routes' assets (`assets/themes/ascii/v1.0.0/`, `examples/`, `source/`, `brand/`,
   `search-index.json`, `sitemap.xml`, `robots.txt`) with the tracked files in
   `guide/public/` (`CNAME`, `.nojekyll`, `styles/externali-guide.css`,
   `scripts/externali-guide.js`).
@@ -95,8 +95,7 @@ GitHub Pages does not support custom response headers. The guide ships its CSP
 through `<meta http-equiv="Content-Security-Policy">` (see `BaseLayout.astro`
 and `generate-content.mjs`); `frame-ancestors`, HSTS, and custom `Cache-Control`
 headers belong to the zone/proxy if needed later. All CSS, JS, fonts, and
-example assets are self-hosted under the site origin; `assets.externa.li`
-remains the optional R2 CDN for consumers.
+example assets are self-hosted under the site origin.
 
 ## Files
 
@@ -104,5 +103,5 @@ remains the optional R2 CDN for consumers.
 - [QA.md](QA.md) — validation matrix and evidence
 - [CONTENT_MAP.md](CONTENT_MAP.md) — routes mapped to root sources
 - [BRIEF.md](../guide-site/BRIEF.md) — guide brief
-- [deployment.md](../implementation/deployment.md) — build, R2, and Pages deployment
+- [deployment.md](../implementation/deployment.md) - build, versioned assets, and Pages deployment
 - [csp.md](../implementation/csp.md) — CSP/SRI target and guide meta policy
